@@ -1,0 +1,698 @@
+[
+  {
+    "NAME": "Hickory-Lenoir, NC CSA",
+    "combined statistical area": "280"
+  },
+  {
+    "NAME": "Hot Springs-Malvern, AR CSA",
+    "combined statistical area": "284"
+  },
+  {
+    "NAME": "Houston-The Woodlands, TX CSA",
+    "combined statistical area": "288"
+  },
+  {
+    "NAME": "Huntsville-Decatur-Albertville, AL CSA",
+    "combined statistical area": "290"
+  },
+  {
+    "NAME": "Idaho Falls-Rexburg-Blackfoot, ID CSA",
+    "combined statistical area": "292"
+  },
+  {
+    "NAME": "Indianapolis-Carmel-Muncie, IN CSA",
+    "combined statistical area": "294"
+  },
+  {
+    "NAME": "Ithaca-Cortland, NY CSA",
+    "combined statistical area": "296"
+  },
+  {
+    "NAME": "Jackson-Brownsville, TN CSA",
+    "combined statistical area": "297"
+  },
+  {
+    "NAME": "Jackson-Vicksburg-Brookhaven, MS CSA",
+    "combined statistical area": "298"
+  },
+  {
+    "NAME": "Jacksonville-St. Marys-Palatka, FL-GA CSA",
+    "combined statistical area": "300"
+  },
+  {
+    "NAME": "Johnson City-Kingsport-Bristol, TN-VA CSA",
+    "combined statistical area": "304"
+  },
+  {
+    "NAME": "Johnstown-Somerset, PA CSA",
+    "combined statistical area": "306"
+  },
+  {
+    "NAME": "Jonesboro-Paragould, AR CSA",
+    "combined statistical area": "308"
+  },
+  {
+    "NAME": "Joplin-Miami, MO-OK CSA",
+    "combined statistical area": "309"
+  },
+  {
+    "NAME": "Kalamazoo-Battle Creek-Portage, MI CSA",
+    "combined statistical area": "310"
+  },
+  {
+    "NAME": "Kokomo-Peru, IN CSA",
+    "combined statistical area": "316"
+  },
+  {
+    "NAME": "Lafayette-Opelousas-Morgan City, LA CSA",
+    "combined statistical area": "318"
+  },
+  {
+    "NAME": "Lafayette-West Lafayette-Frankfort, IN CSA",
+    "combined statistical area": "320"
+  },
+  {
+    "NAME": "Lake Charles-Jennings, LA CSA",
+    "combined statistical area": "324"
+  },
+  {
+    "NAME": "Lansing-East Lansing-Owosso, MI CSA",
+    "combined statistical area": "330"
+  },
+  {
+    "NAME": "Las Vegas-Henderson, NV-AZ CSA",
+    "combined statistical area": "332"
+  },
+  {
+    "NAME": "Lexington-Fayette--Richmond--Frankfort, KY CSA",
+    "combined statistical area": "336"
+  },
+  {
+    "NAME": "Lima-Van Wert-Celina, OH CSA",
+    "combined statistical area": "338"
+  },
+  {
+    "NAME": "Lincoln-Beatrice, NE CSA",
+    "combined statistical area": "339"
+  },
+  {
+    "NAME": "Little Rock-North Little Rock, AR CSA",
+    "combined statistical area": "340"
+  },
+  {
+    "NAME": "Longview-Marshall, TX CSA",
+    "combined statistical area": "346"
+  },
+  {
+    "NAME": "Los Angeles-Long Beach, CA CSA",
+    "combined statistical area": "348"
+  },
+  {
+    "NAME": "Louisville/Jefferson County--Elizabethtown--Madison, KY-IN CSA",
+    "combined statistical area": "350"
+  },
+  {
+    "NAME": "Lubbock-Levelland, TX CSA",
+    "combined statistical area": "352"
+  },
+  {
+    "NAME": "Macon-Bibb County--Warner Robins, GA CSA",
+    "combined statistical area": "356"
+  },
+  {
+    "NAME": "Madison-Janesville-Beloit, WI CSA",
+    "combined statistical area": "357"
+  },
+  {
+    "NAME": "Manhattan-Junction City, KS CSA",
+    "combined statistical area": "358"
+  },
+  {
+    "NAME": "Mankato-New Ulm-North Mankato, MN CSA",
+    "combined statistical area": "359"
+  },
+  {
+    "NAME": "Mansfield-Ashland-Bucyrus, OH CSA",
+    "combined statistical area": "360"
+  },
+  {
+    "NAME": "Martin-Union City, TN-KY CSA",
+    "combined statistical area": "362"
+  },
+  {
+    "NAME": "Mayag\u00fcez-San Germ\u00e1n, PR CSA",
+    "combined statistical area": "364"
+  },
+  {
+    "NAME": "McAllen-Edinburg, TX CSA",
+    "combined statistical area": "365"
+  },
+  {
+    "NAME": "Medford-Grants Pass, OR CSA",
+    "combined statistical area": "366"
+  },
+  {
+    "NAME": "Memphis-Forrest City, TN-MS-AR CSA",
+    "combined statistical area": "368"
+  },
+  {
+    "NAME": "Miami-Fort Lauderdale-Port St. Lucie, FL CSA",
+    "combined statistical area": "370"
+  },
+  {
+    "NAME": "Midland-Odessa, TX CSA",
+    "combined statistical area": "372"
+  },
+  {
+    "NAME": "Milwaukee-Racine-Waukesha, WI CSA",
+    "combined statistical area": "376"
+  },
+  {
+    "NAME": "Minneapolis-St. Paul, MN-WI CSA",
+    "combined statistical area": "378"
+  },
+  {
+    "NAME": "Mobile-Daphne-Fairhope, AL CSA",
+    "combined statistical area": "380"
+  },
+  {
+    "NAME": "Modesto-Merced, CA CSA",
+    "combined statistical area": "382"
+  },
+  {
+    "NAME": "Monroe-Ruston-Bastrop, LA CSA",
+    "combined statistical area": "384"
+  },
+  {
+    "NAME": "Morgantown-Fairmont, WV CSA",
+    "combined statistical area": "390"
+  },
+  {
+    "NAME": "Moses Lake-Othello, WA CSA",
+    "combined statistical area": "393"
+  },
+  {
+    "NAME": "Mount Pleasant-Alma, MI CSA",
+    "combined statistical area": "394"
+  },
+  {
+    "NAME": "Kansas City-Overland Park-Kansas City, MO-KS CSA",
+    "combined statistical area": "312"
+  },
+  {
+    "NAME": "Knoxville-Morristown-Sevierville, TN CSA",
+    "combined statistical area": "314"
+  },
+  {
+    "NAME": "Myrtle Beach-Conway, SC-NC CSA",
+    "combined statistical area": "396"
+  },
+  {
+    "NAME": "Nashville-Davidson--Murfreesboro, TN CSA",
+    "combined statistical area": "400"
+  },
+  {
+    "NAME": "New Bern-Morehead City, NC CSA",
+    "combined statistical area": "404"
+  },
+  {
+    "NAME": "New Orleans-Metairie-Hammond, LA-MS CSA",
+    "combined statistical area": "406"
+  },
+  {
+    "NAME": "New York-Newark, NY-NJ-CT-PA CSA",
+    "combined statistical area": "408"
+  },
+  {
+    "NAME": "North Port-Sarasota, FL CSA",
+    "combined statistical area": "412"
+  },
+  {
+    "NAME": "Oklahoma City-Shawnee, OK CSA",
+    "combined statistical area": "416"
+  },
+  {
+    "NAME": "Omaha-Council Bluffs-Fremont, NE-IA CSA",
+    "combined statistical area": "420"
+  },
+  {
+    "NAME": "Orlando-Deltona-Daytona Beach, FL CSA",
+    "combined statistical area": "422"
+  },
+  {
+    "NAME": "Oskaloosa-Pella, IA CSA",
+    "combined statistical area": "423"
+  },
+  {
+    "NAME": "Paducah-Mayfield, KY-IL CSA",
+    "combined statistical area": "424"
+  },
+  {
+    "NAME": "Parkersburg-Marietta-Vienna, WV-OH CSA",
+    "combined statistical area": "425"
+  },
+  {
+    "NAME": "Pensacola-Ferry Pass, FL-AL CSA",
+    "combined statistical area": "426"
+  },
+  {
+    "NAME": "Ponce-Coamo-Santa Isabel, PR CSA",
+    "combined statistical area": "434"
+  },
+  {
+    "NAME": "Peoria-Canton, IL CSA",
+    "combined statistical area": "427"
+  },
+  {
+    "NAME": "Philadelphia-Reading-Camden, PA-NJ-DE-MD CSA",
+    "combined statistical area": "428"
+  },
+  {
+    "NAME": "Pittsburgh-New Castle-Weirton, PA-OH-WV CSA",
+    "combined statistical area": "430"
+  },
+  {
+    "NAME": "Portland-Lewiston-South Portland, ME CSA",
+    "combined statistical area": "438"
+  },
+  {
+    "NAME": "Portland-Vancouver-Salem, OR-WA CSA",
+    "combined statistical area": "440"
+  },
+  {
+    "NAME": "Pueblo-Ca\u00f1on City, CO CSA",
+    "combined statistical area": "444"
+  },
+  {
+    "NAME": "Pullman-Moscow, WA-ID CSA",
+    "combined statistical area": "446"
+  },
+  {
+    "NAME": "Quincy-Hannibal, IL-MO CSA",
+    "combined statistical area": "448"
+  },
+  {
+    "NAME": "Raleigh-Durham-Chapel Hill, NC CSA",
+    "combined statistical area": "450"
+  },
+  {
+    "NAME": "Rapid City-Spearfish, SD CSA",
+    "combined statistical area": "452"
+  },
+  {
+    "NAME": "Redding-Red Bluff, CA CSA",
+    "combined statistical area": "454"
+  },
+  {
+    "NAME": "Reno-Carson City-Fernley, NV CSA",
+    "combined statistical area": "456"
+  },
+  {
+    "NAME": "Richmond-Connersville, IN CSA",
+    "combined statistical area": "458"
+  },
+  {
+    "NAME": "Rochester-Austin, MN CSA",
+    "combined statistical area": "462"
+  },
+  {
+    "NAME": "Rochester-Batavia-Seneca Falls, NY CSA",
+    "combined statistical area": "464"
+  },
+  {
+    "NAME": "Rockford-Freeport-Rochelle, IL CSA",
+    "combined statistical area": "466"
+  },
+  {
+    "NAME": "Rocky Mount-Wilson-Roanoke Rapids, NC CSA",
+    "combined statistical area": "468"
+  },
+  {
+    "NAME": "Rome-Summerville, GA CSA",
+    "combined statistical area": "470"
+  },
+  {
+    "NAME": "Sacramento-Roseville, CA CSA",
+    "combined statistical area": "472"
+  },
+  {
+    "NAME": "Saginaw-Midland-Bay City, MI CSA",
+    "combined statistical area": "474"
+  },
+  {
+    "NAME": "St. Louis-St. Charles-Farmington, MO-IL CSA",
+    "combined statistical area": "476"
+  },
+  {
+    "NAME": "Salt Lake City-Provo-Orem, UT CSA",
+    "combined statistical area": "482"
+  },
+  {
+    "NAME": "San Jose-San Francisco-Oakland, CA CSA",
+    "combined statistical area": "488"
+  },
+  {
+    "NAME": "Seattle-Tacoma, WA CSA",
+    "combined statistical area": "500"
+  },
+  {
+    "NAME": "San Juan-Carolina, PR CSA",
+    "combined statistical area": "490"
+  },
+  {
+    "NAME": "Savannah-Hinesville-Statesboro, GA CSA",
+    "combined statistical area": "496"
+  },
+  {
+    "NAME": "Sioux City-Vermillion, IA-SD-NE CSA",
+    "combined statistical area": "512"
+  },
+  {
+    "NAME": "South Bend-Elkhart-Mishawaka, IN-MI CSA",
+    "combined statistical area": "515"
+  },
+  {
+    "NAME": "Spokane-Spokane Valley-Coeur d'Alene, WA-ID CSA",
+    "combined statistical area": "518"
+  },
+  {
+    "NAME": "Springfield-Branson, MO CSA",
+    "combined statistical area": "520"
+  },
+  {
+    "NAME": "Springfield-Greenfield Town, MA CSA",
+    "combined statistical area": "521"
+  },
+  {
+    "NAME": "Springfield-Jacksonville-Lincoln, IL CSA",
+    "combined statistical area": "522"
+  },
+  {
+    "NAME": "State College-DuBois, PA CSA",
+    "combined statistical area": "524"
+  },
+  {
+    "NAME": "Steamboat Springs-Craig, CO CSA",
+    "combined statistical area": "525"
+  },
+  {
+    "NAME": "Syracuse-Auburn, NY CSA",
+    "combined statistical area": "532"
+  },
+  {
+    "NAME": "Tallahassee-Bainbridge, FL-GA CSA",
+    "combined statistical area": "533"
+  },
+  {
+    "NAME": "Toledo-Port Clinton, OH CSA",
+    "combined statistical area": "534"
+  },
+  {
+    "NAME": "Tucson-Nogales, AZ CSA",
+    "combined statistical area": "536"
+  },
+  {
+    "NAME": "Tulsa-Muskogee-Bartlesville, OK CSA",
+    "combined statistical area": "538"
+  },
+  {
+    "NAME": "Tyler-Jacksonville, TX CSA",
+    "combined statistical area": "540"
+  },
+  {
+    "NAME": "Victoria-Port Lavaca, TX CSA",
+    "combined statistical area": "544"
+  },
+  {
+    "NAME": "Virginia Beach-Norfolk, VA-NC CSA",
+    "combined statistical area": "545"
+  },
+  {
+    "NAME": "Visalia-Porterville-Hanford, CA CSA",
+    "combined statistical area": "546"
+  },
+  {
+    "NAME": "Washington-Baltimore-Arlington, DC-MD-VA-WV-PA CSA",
+    "combined statistical area": "548"
+  },
+  {
+    "NAME": "Wausau-Stevens Point-Wisconsin Rapids, WI CSA",
+    "combined statistical area": "554"
+  },
+  {
+    "NAME": "Wichita-Arkansas City-Winfield, KS CSA",
+    "combined statistical area": "556"
+  },
+  {
+    "NAME": "Williamsport-Lock Haven, PA CSA",
+    "combined statistical area": "558"
+  },
+  {
+    "NAME": "Youngstown-Warren, OH-PA CSA",
+    "combined statistical area": "566"
+  },
+  {
+    "NAME": "Bend-Redmond-Prineville, OR CSA",
+    "combined statistical area": "140"
+  },
+  {
+    "NAME": "Albany-Schenectady, NY CSA",
+    "combined statistical area": "104"
+  },
+  {
+    "NAME": "Albuquerque-Santa Fe-Las Vegas, NM CSA",
+    "combined statistical area": "106"
+  },
+  {
+    "NAME": "Amarillo-Borger, TX CSA",
+    "combined statistical area": "108"
+  },
+  {
+    "NAME": "Appleton-Oshkosh-Neenah, WI CSA",
+    "combined statistical area": "118"
+  },
+  {
+    "NAME": "Asheville-Brevard, NC CSA",
+    "combined statistical area": "120"
+  },
+  {
+    "NAME": "Atlanta--Athens-Clarke County--Sandy Springs, GA CSA",
+    "combined statistical area": "122"
+  },
+  {
+    "NAME": "Birmingham-Hoover-Talladega, AL CSA",
+    "combined statistical area": "142"
+  },
+  {
+    "NAME": "Boise City-Mountain Home-Ontario, ID-OR CSA",
+    "combined statistical area": "147"
+  },
+  {
+    "NAME": "Bloomington-Bedford, IN CSA",
+    "combined statistical area": "144"
+  },
+  {
+    "NAME": "Bloomington-Pontiac, IL CSA",
+    "combined statistical area": "145"
+  },
+  {
+    "NAME": "Bloomsburg-Berwick-Sunbury, PA CSA",
+    "combined statistical area": "146"
+  },
+  {
+    "NAME": "Boston-Worcester-Providence, MA-RI-NH-CT CSA",
+    "combined statistical area": "148"
+  },
+  {
+    "NAME": "Buffalo-Cheektowaga, NY CSA",
+    "combined statistical area": "160"
+  },
+  {
+    "NAME": "Cape Coral-Fort Myers-Naples, FL CSA",
+    "combined statistical area": "162"
+  },
+  {
+    "NAME": "Cape Girardeau-Sikeston, MO-IL CSA",
+    "combined statistical area": "164"
+  },
+  {
+    "NAME": "Cedar Rapids-Iowa City, IA CSA",
+    "combined statistical area": "168"
+  },
+  {
+    "NAME": "Bowling Green-Glasgow, KY CSA",
+    "combined statistical area": "150"
+  },
+  {
+    "NAME": "Brownsville-Harlingen-Raymondville, TX CSA",
+    "combined statistical area": "154"
+  },
+  {
+    "NAME": "Charleston-Huntington-Ashland, WV-OH-KY CSA",
+    "combined statistical area": "170"
+  },
+  {
+    "NAME": "Charlotte-Concord, NC-SC CSA",
+    "combined statistical area": "172"
+  },
+  {
+    "NAME": "Chattanooga-Cleveland-Dalton, TN-GA-AL CSA",
+    "combined statistical area": "174"
+  },
+  {
+    "NAME": "Chicago-Naperville, IL-IN-WI CSA",
+    "combined statistical area": "176"
+  },
+  {
+    "NAME": "Cincinnati-Wilmington-Maysville, OH-KY-IN CSA",
+    "combined statistical area": "178"
+  },
+  {
+    "NAME": "Cleveland-Akron-Canton, OH CSA",
+    "combined statistical area": "184"
+  },
+  {
+    "NAME": "Cleveland-Indianola, MS CSA",
+    "combined statistical area": "185"
+  },
+  {
+    "NAME": "Clovis-Portales, NM CSA",
+    "combined statistical area": "188"
+  },
+  {
+    "NAME": "Columbia-Moberly-Mexico, MO CSA",
+    "combined statistical area": "190"
+  },
+  {
+    "NAME": "Columbia-Orangeburg-Newberry, SC CSA",
+    "combined statistical area": "192"
+  },
+  {
+    "NAME": "Columbus-Auburn-Opelika, GA-AL CSA",
+    "combined statistical area": "194"
+  },
+  {
+    "NAME": "Columbus-Marion-Zanesville, OH CSA",
+    "combined statistical area": "198"
+  },
+  {
+    "NAME": "Dallas-Fort Worth, TX-OK CSA",
+    "combined statistical area": "206"
+  },
+  {
+    "NAME": "Davenport-Moline, IA-IL CSA",
+    "combined statistical area": "209"
+  },
+  {
+    "NAME": "Columbus-West Point, MS CSA",
+    "combined statistical area": "200"
+  },
+  {
+    "NAME": "Corpus Christi-Kingsville-Alice, TX CSA",
+    "combined statistical area": "204"
+  },
+  {
+    "NAME": "Dayton-Springfield-Sidney, OH CSA",
+    "combined statistical area": "212"
+  },
+  {
+    "NAME": "Denver-Aurora, CO CSA",
+    "combined statistical area": "216"
+  },
+  {
+    "NAME": "DeRidder-Fort Polk South, LA CSA",
+    "combined statistical area": "217"
+  },
+  {
+    "NAME": "Des Moines-Ames-West Des Moines, IA CSA",
+    "combined statistical area": "218"
+  },
+  {
+    "NAME": "Dothan-Enterprise-Ozark, AL CSA",
+    "combined statistical area": "222"
+  },
+  {
+    "NAME": "Detroit-Warren-Ann Arbor, MI CSA",
+    "combined statistical area": "220"
+  },
+  {
+    "NAME": "Dixon-Sterling, IL CSA",
+    "combined statistical area": "221"
+  },
+  {
+    "NAME": "Eau Claire-Menomonie, WI CSA",
+    "combined statistical area": "232"
+  },
+  {
+    "NAME": "Edwards-Glenwood Springs, CO CSA",
+    "combined statistical area": "233"
+  },
+  {
+    "NAME": "Elmira-Corning, NY CSA",
+    "combined statistical area": "236"
+  },
+  {
+    "NAME": "El Paso-Las Cruces, TX-NM CSA",
+    "combined statistical area": "238"
+  },
+  {
+    "NAME": "Erie-Meadville, PA CSA",
+    "combined statistical area": "240"
+  },
+  {
+    "NAME": "Fargo-Wahpeton, ND-MN CSA",
+    "combined statistical area": "244"
+  },
+  {
+    "NAME": "Fayetteville-Lumberton-Laurinburg, NC CSA",
+    "combined statistical area": "246"
+  },
+  {
+    "NAME": "Findlay-Tiffin, OH CSA",
+    "combined statistical area": "248"
+  },
+  {
+    "NAME": "Fort Wayne-Huntington-Auburn, IN CSA",
+    "combined statistical area": "258"
+  },
+  {
+    "NAME": "Fresno-Madera, CA CSA",
+    "combined statistical area": "260"
+  },
+  {
+    "NAME": "Gainesville-Lake City, FL CSA",
+    "combined statistical area": "264"
+  },
+  {
+    "NAME": "Grand Rapids-Wyoming-Muskegon, MI CSA",
+    "combined statistical area": "266"
+  },
+  {
+    "NAME": "Green Bay-Shawano, WI CSA",
+    "combined statistical area": "267"
+  },
+  {
+    "NAME": "Greensboro--Winston-Salem--High Point, NC CSA",
+    "combined statistical area": "268"
+  },
+  {
+    "NAME": "Greenville-Spartanburg-Anderson, SC CSA",
+    "combined statistical area": "273"
+  },
+  {
+    "NAME": "Greenville-Washington, NC CSA",
+    "combined statistical area": "274"
+  },
+  {
+    "NAME": "Harrisburg-York-Lebanon, PA CSA",
+    "combined statistical area": "276"
+  },
+  {
+    "NAME": "Harrisonburg-Staunton-Waynesboro, VA CSA",
+    "combined statistical area": "277"
+  },
+  {
+    "NAME": "Hartford-West Hartford, CT CSA",
+    "combined statistical area": "278"
+  }
+]

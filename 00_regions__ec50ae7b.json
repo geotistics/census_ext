@@ -1,0 +1,18 @@
+[
+  {
+    "NAME": "Northeast Region",
+    "region": "1"
+  },
+  {
+    "NAME": "Midwest Region",
+    "region": "2"
+  },
+  {
+    "NAME": "South Region",
+    "region": "3"
+  },
+  {
+    "NAME": "West Region",
+    "region": "4"
+  }
+]

@@ -1,0 +1,2187 @@
+[
+  {
+    "NAME": "Congressional District 1 (113th Congress), Alabama",
+    "state": "01",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Alabama",
+    "state": "01",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Alabama",
+    "state": "01",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Alabama",
+    "state": "01",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), Alabama",
+    "state": "01",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 6 (113th Congress), Alabama",
+    "state": "01",
+    "congressional district": "06"
+  },
+  {
+    "NAME": "Congressional District 7 (113th Congress), Alabama",
+    "state": "01",
+    "congressional district": "07"
+  },
+  {
+    "NAME": "Congressional District (at Large) (113th Congress), Alaska",
+    "state": "02",
+    "congressional district": "00"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Arizona",
+    "state": "04",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Arizona",
+    "state": "04",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 6 (113th Congress), Arizona",
+    "state": "04",
+    "congressional district": "06"
+  },
+  {
+    "NAME": "Congressional District 9 (113th Congress), Arizona",
+    "state": "04",
+    "congressional district": "09"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Arizona",
+    "state": "04",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Arizona",
+    "state": "04",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), Arizona",
+    "state": "04",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 7 (113th Congress), Arizona",
+    "state": "04",
+    "congressional district": "07"
+  },
+  {
+    "NAME": "Congressional District 8 (113th Congress), Arizona",
+    "state": "04",
+    "congressional district": "08"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Arkansas",
+    "state": "05",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Arkansas",
+    "state": "05",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Arkansas",
+    "state": "05",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Arkansas",
+    "state": "05",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 46 (113th Congress), California",
+    "state": "06",
+    "congressional district": "46"
+  },
+  {
+    "NAME": "Congressional District 49 (113th Congress), California",
+    "state": "06",
+    "congressional district": "49"
+  },
+  {
+    "NAME": "Congressional District 51 (113th Congress), California",
+    "state": "06",
+    "congressional district": "51"
+  },
+  {
+    "NAME": "Congressional District 44 (113th Congress), California",
+    "state": "06",
+    "congressional district": "44"
+  },
+  {
+    "NAME": "Congressional District 45 (113th Congress), California",
+    "state": "06",
+    "congressional district": "45"
+  },
+  {
+    "NAME": "Congressional District 47 (113th Congress), California",
+    "state": "06",
+    "congressional district": "47"
+  },
+  {
+    "NAME": "Congressional District 48 (113th Congress), California",
+    "state": "06",
+    "congressional district": "48"
+  },
+  {
+    "NAME": "Congressional District 50 (113th Congress), California",
+    "state": "06",
+    "congressional district": "50"
+  },
+  {
+    "NAME": "Congressional District 52 (113th Congress), California",
+    "state": "06",
+    "congressional district": "52"
+  },
+  {
+    "NAME": "Congressional District 53 (113th Congress), California",
+    "state": "06",
+    "congressional district": "53"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), California",
+    "state": "06",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), California",
+    "state": "06",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), California",
+    "state": "06",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 6 (113th Congress), California",
+    "state": "06",
+    "congressional district": "06"
+  },
+  {
+    "NAME": "Congressional District 8 (113th Congress), California",
+    "state": "06",
+    "congressional district": "08"
+  },
+  {
+    "NAME": "Congressional District 10 (113th Congress), California",
+    "state": "06",
+    "congressional district": "10"
+  },
+  {
+    "NAME": "Congressional District 11 (113th Congress), California",
+    "state": "06",
+    "congressional district": "11"
+  },
+  {
+    "NAME": "Congressional District 13 (113th Congress), California",
+    "state": "06",
+    "congressional district": "13"
+  },
+  {
+    "NAME": "Congressional District 15 (113th Congress), California",
+    "state": "06",
+    "congressional district": "15"
+  },
+  {
+    "NAME": "Congressional District 16 (113th Congress), California",
+    "state": "06",
+    "congressional district": "16"
+  },
+  {
+    "NAME": "Congressional District 18 (113th Congress), California",
+    "state": "06",
+    "congressional district": "18"
+  },
+  {
+    "NAME": "Congressional District 19 (113th Congress), California",
+    "state": "06",
+    "congressional district": "19"
+  },
+  {
+    "NAME": "Congressional District 21 (113th Congress), California",
+    "state": "06",
+    "congressional district": "21"
+  },
+  {
+    "NAME": "Congressional District 23 (113th Congress), California",
+    "state": "06",
+    "congressional district": "23"
+  },
+  {
+    "NAME": "Congressional District 24 (113th Congress), California",
+    "state": "06",
+    "congressional district": "24"
+  },
+  {
+    "NAME": "Congressional District 26 (113th Congress), California",
+    "state": "06",
+    "congressional district": "26"
+  },
+  {
+    "NAME": "Congressional District 28 (113th Congress), California",
+    "state": "06",
+    "congressional district": "28"
+  },
+  {
+    "NAME": "Congressional District 29 (113th Congress), California",
+    "state": "06",
+    "congressional district": "29"
+  },
+  {
+    "NAME": "Congressional District 31 (113th Congress), California",
+    "state": "06",
+    "congressional district": "31"
+  },
+  {
+    "NAME": "Congressional District 33 (113th Congress), California",
+    "state": "06",
+    "congressional district": "33"
+  },
+  {
+    "NAME": "Congressional District 34 (113th Congress), California",
+    "state": "06",
+    "congressional district": "34"
+  },
+  {
+    "NAME": "Congressional District 36 (113th Congress), California",
+    "state": "06",
+    "congressional district": "36"
+  },
+  {
+    "NAME": "Congressional District 37 (113th Congress), California",
+    "state": "06",
+    "congressional district": "37"
+  },
+  {
+    "NAME": "Congressional District 39 (113th Congress), California",
+    "state": "06",
+    "congressional district": "39"
+  },
+  {
+    "NAME": "Congressional District 41 (113th Congress), California",
+    "state": "06",
+    "congressional district": "41"
+  },
+  {
+    "NAME": "Congressional District 42 (113th Congress), California",
+    "state": "06",
+    "congressional district": "42"
+  },
+  {
+    "NAME": "Congressional District 43 (113th Congress), California",
+    "state": "06",
+    "congressional district": "43"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), California",
+    "state": "06",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), California",
+    "state": "06",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 7 (113th Congress), California",
+    "state": "06",
+    "congressional district": "07"
+  },
+  {
+    "NAME": "Congressional District 9 (113th Congress), California",
+    "state": "06",
+    "congressional district": "09"
+  },
+  {
+    "NAME": "Congressional District 12 (113th Congress), California",
+    "state": "06",
+    "congressional district": "12"
+  },
+  {
+    "NAME": "Congressional District 14 (113th Congress), California",
+    "state": "06",
+    "congressional district": "14"
+  },
+  {
+    "NAME": "Congressional District 17 (113th Congress), California",
+    "state": "06",
+    "congressional district": "17"
+  },
+  {
+    "NAME": "Congressional District 20 (113th Congress), California",
+    "state": "06",
+    "congressional district": "20"
+  },
+  {
+    "NAME": "Congressional District 22 (113th Congress), California",
+    "state": "06",
+    "congressional district": "22"
+  },
+  {
+    "NAME": "Congressional District 25 (113th Congress), California",
+    "state": "06",
+    "congressional district": "25"
+  },
+  {
+    "NAME": "Congressional District 27 (113th Congress), California",
+    "state": "06",
+    "congressional district": "27"
+  },
+  {
+    "NAME": "Congressional District 30 (113th Congress), California",
+    "state": "06",
+    "congressional district": "30"
+  },
+  {
+    "NAME": "Congressional District 32 (113th Congress), California",
+    "state": "06",
+    "congressional district": "32"
+  },
+  {
+    "NAME": "Congressional District 35 (113th Congress), California",
+    "state": "06",
+    "congressional district": "35"
+  },
+  {
+    "NAME": "Congressional District 38 (113th Congress), California",
+    "state": "06",
+    "congressional district": "38"
+  },
+  {
+    "NAME": "Congressional District 40 (113th Congress), California",
+    "state": "06",
+    "congressional district": "40"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Colorado",
+    "state": "08",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Colorado",
+    "state": "08",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), Colorado",
+    "state": "08",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 7 (113th Congress), Colorado",
+    "state": "08",
+    "congressional district": "07"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Colorado",
+    "state": "08",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Colorado",
+    "state": "08",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 6 (113th Congress), Colorado",
+    "state": "08",
+    "congressional district": "06"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Connecticut",
+    "state": "09",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Connecticut",
+    "state": "09",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), Connecticut",
+    "state": "09",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Connecticut",
+    "state": "09",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Connecticut",
+    "state": "09",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District (at Large) (113th Congress), Delaware",
+    "state": "10",
+    "congressional district": "00"
+  },
+  {
+    "NAME": "Delegate District (at Large) (113th Congress), District of Columbia",
+    "state": "11",
+    "congressional district": "98"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 6 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "06"
+  },
+  {
+    "NAME": "Congressional District 8 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "08"
+  },
+  {
+    "NAME": "Congressional District 9 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "09"
+  },
+  {
+    "NAME": "Congressional District 11 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "11"
+  },
+  {
+    "NAME": "Congressional District 13 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "13"
+  },
+  {
+    "NAME": "Congressional District 14 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "14"
+  },
+  {
+    "NAME": "Congressional District 16 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "16"
+  },
+  {
+    "NAME": "Congressional District 18 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "18"
+  },
+  {
+    "NAME": "Congressional District 19 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "19"
+  },
+  {
+    "NAME": "Congressional District 20 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "20"
+  },
+  {
+    "NAME": "Congressional District 21 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "21"
+  },
+  {
+    "NAME": "Congressional District 22 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "22"
+  },
+  {
+    "NAME": "Congressional District 23 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "23"
+  },
+  {
+    "NAME": "Congressional District 24 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "24"
+  },
+  {
+    "NAME": "Congressional District 25 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "25"
+  },
+  {
+    "NAME": "Congressional District 26 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "26"
+  },
+  {
+    "NAME": "Congressional District 27 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "27"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 7 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "07"
+  },
+  {
+    "NAME": "Congressional District 10 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "10"
+  },
+  {
+    "NAME": "Congressional District 12 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "12"
+  },
+  {
+    "NAME": "Congressional District 15 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "15"
+  },
+  {
+    "NAME": "Congressional District 17 (113th Congress), Florida",
+    "state": "12",
+    "congressional district": "17"
+  },
+  {
+    "NAME": "Congressional District 8 (113th Congress), Georgia",
+    "state": "13",
+    "congressional district": "08"
+  },
+  {
+    "NAME": "Congressional District 10 (113th Congress), Georgia",
+    "state": "13",
+    "congressional district": "10"
+  },
+  {
+    "NAME": "Congressional District 13 (113th Congress), Georgia",
+    "state": "13",
+    "congressional district": "13"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Georgia",
+    "state": "13",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Georgia",
+    "state": "13",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 6 (113th Congress), Georgia",
+    "state": "13",
+    "congressional district": "06"
+  },
+  {
+    "NAME": "Congressional District 7 (113th Congress), Georgia",
+    "state": "13",
+    "congressional district": "07"
+  },
+  {
+    "NAME": "Congressional District 9 (113th Congress), Georgia",
+    "state": "13",
+    "congressional district": "09"
+  },
+  {
+    "NAME": "Congressional District 11 (113th Congress), Georgia",
+    "state": "13",
+    "congressional district": "11"
+  },
+  {
+    "NAME": "Congressional District 12 (113th Congress), Georgia",
+    "state": "13",
+    "congressional district": "12"
+  },
+  {
+    "NAME": "Congressional District 14 (113th Congress), Georgia",
+    "state": "13",
+    "congressional district": "14"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Georgia",
+    "state": "13",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Georgia",
+    "state": "13",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), Georgia",
+    "state": "13",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Hawaii",
+    "state": "15",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Hawaii",
+    "state": "15",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Idaho",
+    "state": "16",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Idaho",
+    "state": "16",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Illinois",
+    "state": "17",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Illinois",
+    "state": "17",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 6 (113th Congress), Illinois",
+    "state": "17",
+    "congressional district": "06"
+  },
+  {
+    "NAME": "Congressional District 8 (113th Congress), Illinois",
+    "state": "17",
+    "congressional district": "08"
+  },
+  {
+    "NAME": "Congressional District 11 (113th Congress), Illinois",
+    "state": "17",
+    "congressional district": "11"
+  },
+  {
+    "NAME": "Congressional District 13 (113th Congress), Illinois",
+    "state": "17",
+    "congressional district": "13"
+  },
+  {
+    "NAME": "Congressional District 16 (113th Congress), Illinois",
+    "state": "17",
+    "congressional district": "16"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Illinois",
+    "state": "17",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Illinois",
+    "state": "17",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), Illinois",
+    "state": "17",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 7 (113th Congress), Illinois",
+    "state": "17",
+    "congressional district": "07"
+  },
+  {
+    "NAME": "Congressional District 9 (113th Congress), Illinois",
+    "state": "17",
+    "congressional district": "09"
+  },
+  {
+    "NAME": "Congressional District 10 (113th Congress), Illinois",
+    "state": "17",
+    "congressional district": "10"
+  },
+  {
+    "NAME": "Congressional District 12 (113th Congress), Illinois",
+    "state": "17",
+    "congressional district": "12"
+  },
+  {
+    "NAME": "Congressional District 14 (113th Congress), Illinois",
+    "state": "17",
+    "congressional district": "14"
+  },
+  {
+    "NAME": "Congressional District 15 (113th Congress), Illinois",
+    "state": "17",
+    "congressional district": "15"
+  },
+  {
+    "NAME": "Congressional District 17 (113th Congress), Illinois",
+    "state": "17",
+    "congressional district": "17"
+  },
+  {
+    "NAME": "Congressional District 18 (113th Congress), Illinois",
+    "state": "17",
+    "congressional district": "18"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Indiana",
+    "state": "18",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Indiana",
+    "state": "18",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 6 (113th Congress), Indiana",
+    "state": "18",
+    "congressional district": "06"
+  },
+  {
+    "NAME": "Congressional District 9 (113th Congress), Indiana",
+    "state": "18",
+    "congressional district": "09"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Indiana",
+    "state": "18",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Indiana",
+    "state": "18",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), Indiana",
+    "state": "18",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 7 (113th Congress), Indiana",
+    "state": "18",
+    "congressional district": "07"
+  },
+  {
+    "NAME": "Congressional District 8 (113th Congress), Indiana",
+    "state": "18",
+    "congressional district": "08"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Iowa",
+    "state": "19",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Iowa",
+    "state": "19",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Iowa",
+    "state": "19",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Iowa",
+    "state": "19",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Kansas",
+    "state": "20",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Kansas",
+    "state": "20",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Kansas",
+    "state": "20",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Kansas",
+    "state": "20",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Kentucky",
+    "state": "21",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Kentucky",
+    "state": "21",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), Kentucky",
+    "state": "21",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Kentucky",
+    "state": "21",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Kentucky",
+    "state": "21",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 6 (113th Congress), Kentucky",
+    "state": "21",
+    "congressional district": "06"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Louisiana",
+    "state": "22",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), Louisiana",
+    "state": "22",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Louisiana",
+    "state": "22",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Louisiana",
+    "state": "22",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Louisiana",
+    "state": "22",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 6 (113th Congress), Louisiana",
+    "state": "22",
+    "congressional district": "06"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Maine",
+    "state": "23",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Maine",
+    "state": "23",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Maryland",
+    "state": "24",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Maryland",
+    "state": "24",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Maryland",
+    "state": "24",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Maryland",
+    "state": "24",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), Maryland",
+    "state": "24",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 6 (113th Congress), Maryland",
+    "state": "24",
+    "congressional district": "06"
+  },
+  {
+    "NAME": "Congressional District 7 (113th Congress), Maryland",
+    "state": "24",
+    "congressional district": "07"
+  },
+  {
+    "NAME": "Congressional District 8 (113th Congress), Maryland",
+    "state": "24",
+    "congressional district": "08"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Massachusetts",
+    "state": "25",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), Massachusetts",
+    "state": "25",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 8 (113th Congress), Massachusetts",
+    "state": "25",
+    "congressional district": "08"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Massachusetts",
+    "state": "25",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Massachusetts",
+    "state": "25",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Massachusetts",
+    "state": "25",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 6 (113th Congress), Massachusetts",
+    "state": "25",
+    "congressional district": "06"
+  },
+  {
+    "NAME": "Congressional District 7 (113th Congress), Massachusetts",
+    "state": "25",
+    "congressional district": "07"
+  },
+  {
+    "NAME": "Congressional District 9 (113th Congress), Massachusetts",
+    "state": "25",
+    "congressional district": "09"
+  },
+  {
+    "NAME": "Congressional District 13 (113th Congress), Michigan",
+    "state": "26",
+    "congressional district": "13"
+  },
+  {
+    "NAME": "Congressional District 7 (113th Congress), Michigan",
+    "state": "26",
+    "congressional district": "07"
+  },
+  {
+    "NAME": "Congressional District 10 (113th Congress), Michigan",
+    "state": "26",
+    "congressional district": "10"
+  },
+  {
+    "NAME": "Congressional District 11 (113th Congress), Michigan",
+    "state": "26",
+    "congressional district": "11"
+  },
+  {
+    "NAME": "Congressional District 12 (113th Congress), Michigan",
+    "state": "26",
+    "congressional district": "12"
+  },
+  {
+    "NAME": "Congressional District 14 (113th Congress), Michigan",
+    "state": "26",
+    "congressional district": "14"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Michigan",
+    "state": "26",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Michigan",
+    "state": "26",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Michigan",
+    "state": "26",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Michigan",
+    "state": "26",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), Michigan",
+    "state": "26",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 6 (113th Congress), Michigan",
+    "state": "26",
+    "congressional district": "06"
+  },
+  {
+    "NAME": "Congressional District 8 (113th Congress), Michigan",
+    "state": "26",
+    "congressional district": "08"
+  },
+  {
+    "NAME": "Congressional District 9 (113th Congress), Michigan",
+    "state": "26",
+    "congressional district": "09"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Minnesota",
+    "state": "27",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), Minnesota",
+    "state": "27",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 8 (113th Congress), Minnesota",
+    "state": "27",
+    "congressional district": "08"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Minnesota",
+    "state": "27",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Minnesota",
+    "state": "27",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Minnesota",
+    "state": "27",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 6 (113th Congress), Minnesota",
+    "state": "27",
+    "congressional district": "06"
+  },
+  {
+    "NAME": "Congressional District 7 (113th Congress), Minnesota",
+    "state": "27",
+    "congressional district": "07"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Mississippi",
+    "state": "28",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Mississippi",
+    "state": "28",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Mississippi",
+    "state": "28",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Mississippi",
+    "state": "28",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Missouri",
+    "state": "29",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Missouri",
+    "state": "29",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), Missouri",
+    "state": "29",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 7 (113th Congress), Missouri",
+    "state": "29",
+    "congressional district": "07"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Missouri",
+    "state": "29",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Missouri",
+    "state": "29",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 6 (113th Congress), Missouri",
+    "state": "29",
+    "congressional district": "06"
+  },
+  {
+    "NAME": "Congressional District 8 (113th Congress), Missouri",
+    "state": "29",
+    "congressional district": "08"
+  },
+  {
+    "NAME": "Congressional District (at Large) (113th Congress), Montana",
+    "state": "30",
+    "congressional district": "00"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Nebraska",
+    "state": "31",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Nebraska",
+    "state": "31",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Nebraska",
+    "state": "31",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Nevada",
+    "state": "32",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Nevada",
+    "state": "32",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Nevada",
+    "state": "32",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Nevada",
+    "state": "32",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), New Hampshire",
+    "state": "33",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), New Hampshire",
+    "state": "33",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 9 (113th Congress), New Jersey",
+    "state": "34",
+    "congressional district": "09"
+  },
+  {
+    "NAME": "Congressional District 10 (113th Congress), New Jersey",
+    "state": "34",
+    "congressional district": "10"
+  },
+  {
+    "NAME": "Congressional District 12 (113th Congress), New Jersey",
+    "state": "34",
+    "congressional district": "12"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), New Jersey",
+    "state": "34",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), New Jersey",
+    "state": "34",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), New Jersey",
+    "state": "34",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 6 (113th Congress), New Jersey",
+    "state": "34",
+    "congressional district": "06"
+  },
+  {
+    "NAME": "Congressional District 7 (113th Congress), New Jersey",
+    "state": "34",
+    "congressional district": "07"
+  },
+  {
+    "NAME": "Congressional District 8 (113th Congress), New Jersey",
+    "state": "34",
+    "congressional district": "08"
+  },
+  {
+    "NAME": "Congressional District 11 (113th Congress), New Jersey",
+    "state": "34",
+    "congressional district": "11"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), New Jersey",
+    "state": "34",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), New Jersey",
+    "state": "34",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), New Mexico",
+    "state": "35",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), New Mexico",
+    "state": "35",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), New Mexico",
+    "state": "35",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 6 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "06"
+  },
+  {
+    "NAME": "Congressional District 7 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "07"
+  },
+  {
+    "NAME": "Congressional District 8 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "08"
+  },
+  {
+    "NAME": "Congressional District 10 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "10"
+  },
+  {
+    "NAME": "Congressional District 11 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "11"
+  },
+  {
+    "NAME": "Congressional District 13 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "13"
+  },
+  {
+    "NAME": "Congressional District 15 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "15"
+  },
+  {
+    "NAME": "Congressional District 16 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "16"
+  },
+  {
+    "NAME": "Congressional District 18 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "18"
+  },
+  {
+    "NAME": "Congressional District 20 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "20"
+  },
+  {
+    "NAME": "Congressional District 21 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "21"
+  },
+  {
+    "NAME": "Congressional District 23 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "23"
+  },
+  {
+    "NAME": "Congressional District 25 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "25"
+  },
+  {
+    "NAME": "Congressional District 26 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "26"
+  },
+  {
+    "NAME": "Congressional District 9 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "09"
+  },
+  {
+    "NAME": "Congressional District 12 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "12"
+  },
+  {
+    "NAME": "Congressional District 14 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "14"
+  },
+  {
+    "NAME": "Congressional District 17 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "17"
+  },
+  {
+    "NAME": "Congressional District 19 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "19"
+  },
+  {
+    "NAME": "Congressional District 22 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "22"
+  },
+  {
+    "NAME": "Congressional District 24 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "24"
+  },
+  {
+    "NAME": "Congressional District 27 (113th Congress), New York",
+    "state": "36",
+    "congressional district": "27"
+  },
+  {
+    "NAME": "Congressional District 11 (113th Congress), North Carolina",
+    "state": "37",
+    "congressional district": "11"
+  },
+  {
+    "NAME": "Congressional District 12 (113th Congress), North Carolina",
+    "state": "37",
+    "congressional district": "12"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), North Carolina",
+    "state": "37",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), North Carolina",
+    "state": "37",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 6 (113th Congress), North Carolina",
+    "state": "37",
+    "congressional district": "06"
+  },
+  {
+    "NAME": "Congressional District 8 (113th Congress), North Carolina",
+    "state": "37",
+    "congressional district": "08"
+  },
+  {
+    "NAME": "Congressional District 10 (113th Congress), North Carolina",
+    "state": "37",
+    "congressional district": "10"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), North Carolina",
+    "state": "37",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 13 (113th Congress), North Carolina",
+    "state": "37",
+    "congressional district": "13"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), North Carolina",
+    "state": "37",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), North Carolina",
+    "state": "37",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 7 (113th Congress), North Carolina",
+    "state": "37",
+    "congressional district": "07"
+  },
+  {
+    "NAME": "Congressional District 9 (113th Congress), North Carolina",
+    "state": "37",
+    "congressional district": "09"
+  },
+  {
+    "NAME": "Congressional District (at Large) (113th Congress), North Dakota",
+    "state": "38",
+    "congressional district": "00"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Ohio",
+    "state": "39",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Ohio",
+    "state": "39",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), Ohio",
+    "state": "39",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 7 (113th Congress), Ohio",
+    "state": "39",
+    "congressional district": "07"
+  },
+  {
+    "NAME": "Congressional District 9 (113th Congress), Ohio",
+    "state": "39",
+    "congressional district": "09"
+  },
+  {
+    "NAME": "Congressional District 11 (113th Congress), Ohio",
+    "state": "39",
+    "congressional district": "11"
+  },
+  {
+    "NAME": "Congressional District 12 (113th Congress), Ohio",
+    "state": "39",
+    "congressional district": "12"
+  },
+  {
+    "NAME": "Congressional District 14 (113th Congress), Ohio",
+    "state": "39",
+    "congressional district": "14"
+  },
+  {
+    "NAME": "Congressional District 16 (113th Congress), Ohio",
+    "state": "39",
+    "congressional district": "16"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Ohio",
+    "state": "39",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Ohio",
+    "state": "39",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 6 (113th Congress), Ohio",
+    "state": "39",
+    "congressional district": "06"
+  },
+  {
+    "NAME": "Congressional District 8 (113th Congress), Ohio",
+    "state": "39",
+    "congressional district": "08"
+  },
+  {
+    "NAME": "Congressional District 10 (113th Congress), Ohio",
+    "state": "39",
+    "congressional district": "10"
+  },
+  {
+    "NAME": "Congressional District 13 (113th Congress), Ohio",
+    "state": "39",
+    "congressional district": "13"
+  },
+  {
+    "NAME": "Congressional District 15 (113th Congress), Ohio",
+    "state": "39",
+    "congressional district": "15"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Oklahoma",
+    "state": "40",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Oklahoma",
+    "state": "40",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), Oklahoma",
+    "state": "40",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Oklahoma",
+    "state": "40",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Oklahoma",
+    "state": "40",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Oregon",
+    "state": "41",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Oregon",
+    "state": "41",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Oregon",
+    "state": "41",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Oregon",
+    "state": "41",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), Oregon",
+    "state": "41",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 16 (113th Congress), Pennsylvania",
+    "state": "42",
+    "congressional district": "16"
+  },
+  {
+    "NAME": "Congressional District 18 (113th Congress), Pennsylvania",
+    "state": "42",
+    "congressional district": "18"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Pennsylvania",
+    "state": "42",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Pennsylvania",
+    "state": "42",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Pennsylvania",
+    "state": "42",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 6 (113th Congress), Pennsylvania",
+    "state": "42",
+    "congressional district": "06"
+  },
+  {
+    "NAME": "Congressional District 7 (113th Congress), Pennsylvania",
+    "state": "42",
+    "congressional district": "07"
+  },
+  {
+    "NAME": "Congressional District 9 (113th Congress), Pennsylvania",
+    "state": "42",
+    "congressional district": "09"
+  },
+  {
+    "NAME": "Congressional District 11 (113th Congress), Pennsylvania",
+    "state": "42",
+    "congressional district": "11"
+  },
+  {
+    "NAME": "Congressional District 12 (113th Congress), Pennsylvania",
+    "state": "42",
+    "congressional district": "12"
+  },
+  {
+    "NAME": "Congressional District 14 (113th Congress), Pennsylvania",
+    "state": "42",
+    "congressional district": "14"
+  },
+  {
+    "NAME": "Congressional District 17 (113th Congress), Pennsylvania",
+    "state": "42",
+    "congressional district": "17"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Pennsylvania",
+    "state": "42",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), Pennsylvania",
+    "state": "42",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 8 (113th Congress), Pennsylvania",
+    "state": "42",
+    "congressional district": "08"
+  },
+  {
+    "NAME": "Congressional District 10 (113th Congress), Pennsylvania",
+    "state": "42",
+    "congressional district": "10"
+  },
+  {
+    "NAME": "Congressional District 13 (113th Congress), Pennsylvania",
+    "state": "42",
+    "congressional district": "13"
+  },
+  {
+    "NAME": "Congressional District 15 (113th Congress), Pennsylvania",
+    "state": "42",
+    "congressional district": "15"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Rhode Island",
+    "state": "44",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Rhode Island",
+    "state": "44",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), South Carolina",
+    "state": "45",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), South Carolina",
+    "state": "45",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), South Carolina",
+    "state": "45",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 7 (113th Congress), South Carolina",
+    "state": "45",
+    "congressional district": "07"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), South Carolina",
+    "state": "45",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), South Carolina",
+    "state": "45",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 6 (113th Congress), South Carolina",
+    "state": "45",
+    "congressional district": "06"
+  },
+  {
+    "NAME": "Congressional District (at Large) (113th Congress), South Dakota",
+    "state": "46",
+    "congressional district": "00"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Tennessee",
+    "state": "47",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Tennessee",
+    "state": "47",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Tennessee",
+    "state": "47",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Tennessee",
+    "state": "47",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), Tennessee",
+    "state": "47",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 6 (113th Congress), Tennessee",
+    "state": "47",
+    "congressional district": "06"
+  },
+  {
+    "NAME": "Congressional District 7 (113th Congress), Tennessee",
+    "state": "47",
+    "congressional district": "07"
+  },
+  {
+    "NAME": "Congressional District 9 (113th Congress), Tennessee",
+    "state": "47",
+    "congressional district": "09"
+  },
+  {
+    "NAME": "Congressional District 8 (113th Congress), Tennessee",
+    "state": "47",
+    "congressional district": "08"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 6 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "06"
+  },
+  {
+    "NAME": "Congressional District 7 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "07"
+  },
+  {
+    "NAME": "Congressional District 8 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "08"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 9 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "09"
+  },
+  {
+    "NAME": "Congressional District 10 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "10"
+  },
+  {
+    "NAME": "Congressional District 11 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "11"
+  },
+  {
+    "NAME": "Congressional District 12 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "12"
+  },
+  {
+    "NAME": "Congressional District 13 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "13"
+  },
+  {
+    "NAME": "Congressional District 14 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "14"
+  },
+  {
+    "NAME": "Congressional District 15 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "15"
+  },
+  {
+    "NAME": "Congressional District 16 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "16"
+  },
+  {
+    "NAME": "Congressional District 17 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "17"
+  },
+  {
+    "NAME": "Congressional District 18 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "18"
+  },
+  {
+    "NAME": "Congressional District 19 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "19"
+  },
+  {
+    "NAME": "Congressional District 21 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "21"
+  },
+  {
+    "NAME": "Congressional District 22 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "22"
+  },
+  {
+    "NAME": "Congressional District 24 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "24"
+  },
+  {
+    "NAME": "Congressional District 25 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "25"
+  },
+  {
+    "NAME": "Congressional District 26 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "26"
+  },
+  {
+    "NAME": "Congressional District 28 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "28"
+  },
+  {
+    "NAME": "Congressional District 29 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "29"
+  },
+  {
+    "NAME": "Congressional District 31 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "31"
+  },
+  {
+    "NAME": "Congressional District 33 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "33"
+  },
+  {
+    "NAME": "Congressional District 34 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "34"
+  },
+  {
+    "NAME": "Congressional District 36 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "36"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 20 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "20"
+  },
+  {
+    "NAME": "Congressional District 23 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "23"
+  },
+  {
+    "NAME": "Congressional District 27 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "27"
+  },
+  {
+    "NAME": "Congressional District 30 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "30"
+  },
+  {
+    "NAME": "Congressional District 32 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "32"
+  },
+  {
+    "NAME": "Congressional District 35 (113th Congress), Texas",
+    "state": "48",
+    "congressional district": "35"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Utah",
+    "state": "49",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Utah",
+    "state": "49",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Utah",
+    "state": "49",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Utah",
+    "state": "49",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District (at Large) (113th Congress), Vermont",
+    "state": "50",
+    "congressional district": "00"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Virginia",
+    "state": "51",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Virginia",
+    "state": "51",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Virginia",
+    "state": "51",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), Virginia",
+    "state": "51",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 6 (113th Congress), Virginia",
+    "state": "51",
+    "congressional district": "06"
+  },
+  {
+    "NAME": "Congressional District 7 (113th Congress), Virginia",
+    "state": "51",
+    "congressional district": "07"
+  },
+  {
+    "NAME": "Congressional District 8 (113th Congress), Virginia",
+    "state": "51",
+    "congressional district": "08"
+  },
+  {
+    "NAME": "Congressional District 9 (113th Congress), Virginia",
+    "state": "51",
+    "congressional district": "09"
+  },
+  {
+    "NAME": "Congressional District 10 (113th Congress), Virginia",
+    "state": "51",
+    "congressional district": "10"
+  },
+  {
+    "NAME": "Congressional District 11 (113th Congress), Virginia",
+    "state": "51",
+    "congressional district": "11"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Virginia",
+    "state": "51",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Washington",
+    "state": "53",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Washington",
+    "state": "53",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Washington",
+    "state": "53",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), Washington",
+    "state": "53",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 7 (113th Congress), Washington",
+    "state": "53",
+    "congressional district": "07"
+  },
+  {
+    "NAME": "Congressional District 9 (113th Congress), Washington",
+    "state": "53",
+    "congressional district": "09"
+  },
+  {
+    "NAME": "Congressional District 10 (113th Congress), Washington",
+    "state": "53",
+    "congressional district": "10"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Washington",
+    "state": "53",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 6 (113th Congress), Washington",
+    "state": "53",
+    "congressional district": "06"
+  },
+  {
+    "NAME": "Congressional District 8 (113th Congress), Washington",
+    "state": "53",
+    "congressional district": "08"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), West Virginia",
+    "state": "54",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), West Virginia",
+    "state": "54",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), West Virginia",
+    "state": "54",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 4 (113th Congress), Wisconsin",
+    "state": "55",
+    "congressional district": "04"
+  },
+  {
+    "NAME": "Congressional District 5 (113th Congress), Wisconsin",
+    "state": "55",
+    "congressional district": "05"
+  },
+  {
+    "NAME": "Congressional District 6 (113th Congress), Wisconsin",
+    "state": "55",
+    "congressional district": "06"
+  },
+  {
+    "NAME": "Congressional District 7 (113th Congress), Wisconsin",
+    "state": "55",
+    "congressional district": "07"
+  },
+  {
+    "NAME": "Congressional District 1 (113th Congress), Wisconsin",
+    "state": "55",
+    "congressional district": "01"
+  },
+  {
+    "NAME": "Congressional District 3 (113th Congress), Wisconsin",
+    "state": "55",
+    "congressional district": "03"
+  },
+  {
+    "NAME": "Congressional District 8 (113th Congress), Wisconsin",
+    "state": "55",
+    "congressional district": "08"
+  },
+  {
+    "NAME": "Congressional District 2 (113th Congress), Wisconsin",
+    "state": "55",
+    "congressional district": "02"
+  },
+  {
+    "NAME": "Congressional District (at Large) (113th Congress), Wyoming",
+    "state": "56",
+    "congressional district": "00"
+  },
+  {
+    "NAME": "Resident Commissioner District (at Large) (113th Congress), Puerto Rico",
+    "state": "72",
+    "congressional district": "98"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "NAME": "New England Division",
+    "division": "1"
+  },
+  {
+    "NAME": "Middle Atlantic Division",
+    "division": "2"
+  },
+  {
+    "NAME": "East North Central Division",
+    "division": "3"
+  },
+  {
+    "NAME": "West North Central Division",
+    "division": "4"
+  },
+  {
+    "NAME": "South Atlantic Division",
+    "division": "5"
+  },
+  {
+    "NAME": "East South Central Division",
+    "division": "6"
+  },
+  {
+    "NAME": "West South Central Division",
+    "division": "7"
+  },
+  {
+    "NAME": "Mountain Division",
+    "division": "8"
+  },
+  {
+    "NAME": "Pacific Division",
+    "division": "9"
+  }
+]

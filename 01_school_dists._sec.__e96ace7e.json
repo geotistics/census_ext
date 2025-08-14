@@ -1,0 +1,2537 @@
+[
+  {
+    "NAME": "Colorado River Union High School District, Arizona",
+    "state": "04",
+    "school district (secondary)": "00082"
+  },
+  {
+    "NAME": "Agua Fria Union High School District, Arizona",
+    "state": "04",
+    "school district (secondary)": "00450"
+  },
+  {
+    "NAME": "Antelope Union High School District, Arizona",
+    "state": "04",
+    "school district (secondary)": "00720"
+  },
+  {
+    "NAME": "Bicentennial Union High School District, Arizona",
+    "state": "04",
+    "school district (secondary)": "01160"
+  },
+  {
+    "NAME": "Buckeye Union High School District, Arizona",
+    "state": "04",
+    "school district (secondary)": "01410"
+  },
+  {
+    "NAME": "Casa Grande Union High School District, Arizona",
+    "state": "04",
+    "school district (secondary)": "01740"
+  },
+  {
+    "NAME": "Glendale Union High School District, Arizona",
+    "state": "04",
+    "school district (secondary)": "03450"
+  },
+  {
+    "NAME": "Mingus Union High School District, Arizona",
+    "state": "04",
+    "school district (secondary)": "05070"
+  },
+  {
+    "NAME": "Patagonia Union High School District, Arizona",
+    "state": "04",
+    "school district (secondary)": "06030"
+  },
+  {
+    "NAME": "Phoenix Union High School District, Arizona",
+    "state": "04",
+    "school district (secondary)": "06330"
+  },
+  {
+    "NAME": "Santa Cruz Valley Union High School District, Arizona",
+    "state": "04",
+    "school district (secondary)": "07530"
+  },
+  {
+    "NAME": "Tempe Union High School District, Arizona",
+    "state": "04",
+    "school district (secondary)": "08340"
+  },
+  {
+    "NAME": "Tolleson Union High School District, Arizona",
+    "state": "04",
+    "school district (secondary)": "08520"
+  },
+  {
+    "NAME": "Valley Union High School District, Arizona",
+    "state": "04",
+    "school district (secondary)": "08910"
+  },
+  {
+    "NAME": "Yuma Union High School District, Arizona",
+    "state": "04",
+    "school district (secondary)": "09630"
+  },
+  {
+    "NAME": "Remainder of Arizona, Arizona",
+    "state": "04",
+    "school district (secondary)": "99999"
+  },
+  {
+    "NAME": "Kern High School District, California",
+    "state": "06",
+    "school district (secondary)": "19540"
+  },
+  {
+    "NAME": "Yreka Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "43410"
+  },
+  {
+    "NAME": "Remainder of California, California",
+    "state": "06",
+    "school district (secondary)": "99999"
+  },
+  {
+    "NAME": "Exeter Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "06028"
+  },
+  {
+    "NAME": "Tracy Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "06031"
+  },
+  {
+    "NAME": "Perris Union High School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "06034"
+  },
+  {
+    "NAME": "Alhambra Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "06037"
+  },
+  {
+    "NAME": "Healdsburg Unified School District (7-12), California",
+    "state": "06",
+    "school district (secondary)": "06038"
+  },
+  {
+    "NAME": "Gonzales Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "06053"
+  },
+  {
+    "NAME": "Porterville Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "06107"
+  },
+  {
+    "NAME": "South Monterey County Joint Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "19650"
+  },
+  {
+    "NAME": "Gridley Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "99001"
+  },
+  {
+    "NAME": "Caruthers Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "99002"
+  },
+  {
+    "NAME": "Riverdale Joint Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "99003"
+  },
+  {
+    "NAME": "Eureka City Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "99007"
+  },
+  {
+    "NAME": "Sierra Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "99004"
+  },
+  {
+    "NAME": "Orland Joint Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "99005"
+  },
+  {
+    "NAME": "Eureka City Unified School District (7-12), California",
+    "state": "06",
+    "school district (secondary)": "99006"
+  },
+  {
+    "NAME": "Upper Lake Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "99008"
+  },
+  {
+    "NAME": "Antelope Valley Union Joint High School District, California",
+    "state": "06",
+    "school district (secondary)": "02820"
+  },
+  {
+    "NAME": "Washington Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "06018"
+  },
+  {
+    "NAME": "Santa Barbara Unified School District (7-12), California",
+    "state": "06",
+    "school district (secondary)": "06019"
+  },
+  {
+    "NAME": "Lammersville Joint Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "06020"
+  },
+  {
+    "NAME": "Acalanes Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "01650"
+  },
+  {
+    "NAME": "Anaheim Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "02630"
+  },
+  {
+    "NAME": "West Sonoma County Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "02670"
+  },
+  {
+    "NAME": "Anderson Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "02700"
+  },
+  {
+    "NAME": "El Dorado Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "12070"
+  },
+  {
+    "NAME": "El Monte Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "12120"
+  },
+  {
+    "NAME": "Escondido Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "12910"
+  },
+  {
+    "NAME": "Fallbrook Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "13530"
+  },
+  {
+    "NAME": "Fortuna Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "14190"
+  },
+  {
+    "NAME": "Fremont Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "14430"
+  },
+  {
+    "NAME": "Fullerton Joint Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "14760"
+  },
+  {
+    "NAME": "Galt Joint Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "14820"
+  },
+  {
+    "NAME": "Grossmont Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "16230"
+  },
+  {
+    "NAME": "Hanford Joint Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "16500"
+  },
+  {
+    "NAME": "Huntington Beach Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "18060"
+  },
+  {
+    "NAME": "Jefferson Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "18930"
+  },
+  {
+    "NAME": "Julian Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "19110"
+  },
+  {
+    "NAME": "Kingsburg Joint Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "19830"
+  },
+  {
+    "NAME": "Lassen Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "21060"
+  },
+  {
+    "NAME": "Le Grand Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "21270"
+  },
+  {
+    "NAME": "Lemoore Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "21400"
+  },
+  {
+    "NAME": "Liberty Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "21600"
+  },
+  {
+    "NAME": "Los Gatos-Saratoga Joint Union School District, California",
+    "state": "06",
+    "school district (secondary)": "22800"
+  },
+  {
+    "NAME": "Merced Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "24660"
+  },
+  {
+    "NAME": "Modesto City High School District, California",
+    "state": "06",
+    "school district (secondary)": "25150"
+  },
+  {
+    "NAME": "Mountain View-Los Altos Union School District, California",
+    "state": "06",
+    "school district (secondary)": "26310"
+  },
+  {
+    "NAME": "Nevada Joint Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "26880"
+  },
+  {
+    "NAME": "Oroville Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "29130"
+  },
+  {
+    "NAME": "Oxnard Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "29270"
+  },
+  {
+    "NAME": "Perris Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "30210"
+  },
+  {
+    "NAME": "Yosemite Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "06001"
+  },
+  {
+    "NAME": "Twin Rivers Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "06003"
+  },
+  {
+    "NAME": "Twin Rivers Unified School District (7-12), California",
+    "state": "06",
+    "school district (secondary)": "06004"
+  },
+  {
+    "NAME": "Scott Valley Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "06005"
+  },
+  {
+    "NAME": "Trinity Alps Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "06006"
+  },
+  {
+    "NAME": "Turlock Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "06013"
+  },
+  {
+    "NAME": "Santa Cruz City High School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "06015"
+  },
+  {
+    "NAME": "Dinuba Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "06016"
+  },
+  {
+    "NAME": "Bishop Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "06021"
+  },
+  {
+    "NAME": "Santa Paula Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "06022"
+  },
+  {
+    "NAME": "Hamilton Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "06025"
+  },
+  {
+    "NAME": "Woodlake Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "06026"
+  },
+  {
+    "NAME": "Northern Humboldt Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "03030"
+  },
+  {
+    "NAME": "Brawley Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "05820"
+  },
+  {
+    "NAME": "Bret Harte Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "05940"
+  },
+  {
+    "NAME": "Campbell Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "07230"
+  },
+  {
+    "NAME": "Centinela Valley Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "07920"
+  },
+  {
+    "NAME": "Central Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "08010"
+  },
+  {
+    "NAME": "Chaffey Joint Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "08160"
+  },
+  {
+    "NAME": "Chowchilla Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "08550"
+  },
+  {
+    "NAME": "Corning Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "09810"
+  },
+  {
+    "NAME": "Coast Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "99009"
+  },
+  {
+    "NAME": "Paso Robles Joint Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "99010"
+  },
+  {
+    "NAME": "Santa Cruz City High School District (6-12), California",
+    "state": "06",
+    "school district (secondary)": "99011"
+  },
+  {
+    "NAME": "Hughson Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "99012"
+  },
+  {
+    "NAME": "Oakdale Joint Unified School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "99013"
+  },
+  {
+    "NAME": "Nevada Joint Union High School District (9-12), California",
+    "state": "06",
+    "school district (secondary)": "99014"
+  },
+  {
+    "NAME": "Petaluma Joint Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "30250"
+  },
+  {
+    "NAME": "Placer Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "30750"
+  },
+  {
+    "NAME": "Point Arena Joint Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "31230"
+  },
+  {
+    "NAME": "Red Bluff Joint Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "32010"
+  },
+  {
+    "NAME": "Roseville Joint Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "33630"
+  },
+  {
+    "NAME": "Salinas Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "33980"
+  },
+  {
+    "NAME": "San Benito High School District, California",
+    "state": "06",
+    "school district (secondary)": "34140"
+  },
+  {
+    "NAME": "San Dieguito Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "34380"
+  },
+  {
+    "NAME": "San Mateo Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "34980"
+  },
+  {
+    "NAME": "San Rafael City High School District, California",
+    "state": "06",
+    "school district (secondary)": "35110"
+  },
+  {
+    "NAME": "Santa Cruz City High School District, California",
+    "state": "06",
+    "school district (secondary)": "35600"
+  },
+  {
+    "NAME": "Santa Maria Joint Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "35670"
+  },
+  {
+    "NAME": "Santa Rosa High School District, California",
+    "state": "06",
+    "school district (secondary)": "35830"
+  },
+  {
+    "NAME": "Santa Ynez Valley Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "35850"
+  },
+  {
+    "NAME": "Sequoia Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "36390"
+  },
+  {
+    "NAME": "Shasta Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "36600"
+  },
+  {
+    "NAME": "Siskiyou Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "36940"
+  },
+  {
+    "NAME": "Victor Valley Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "36972"
+  },
+  {
+    "NAME": "Sonora Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "37260"
+  },
+  {
+    "NAME": "Summerville Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "38280"
+  },
+  {
+    "NAME": "Sutter Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "38610"
+  },
+  {
+    "NAME": "Sweetwater Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "38640"
+  },
+  {
+    "NAME": "Taft Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "38730"
+  },
+  {
+    "NAME": "Tamalpais Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "38790"
+  },
+  {
+    "NAME": "Tulare Joint Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "39930"
+  },
+  {
+    "NAME": "Wasco Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "41430"
+  },
+  {
+    "NAME": "Wheatland Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "42350"
+  },
+  {
+    "NAME": "Whittier Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "42480"
+  },
+  {
+    "NAME": "William S. Hart Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "42510"
+  },
+  {
+    "NAME": "Delano Joint Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "10860"
+  },
+  {
+    "NAME": "Dunsmuir Joint Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "11700"
+  },
+  {
+    "NAME": "East Nicolaus Joint Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "11780"
+  },
+  {
+    "NAME": "East Side Union High School District, California",
+    "state": "06",
+    "school district (secondary)": "11820"
+  },
+  {
+    "NAME": "Regional High School District 19, Connecticut",
+    "state": "09",
+    "school district (secondary)": "00005"
+  },
+  {
+    "NAME": "Regional High School District 11, Connecticut",
+    "state": "09",
+    "school district (secondary)": "03570"
+  },
+  {
+    "NAME": "Regional High School District 01, Connecticut",
+    "state": "09",
+    "school district (secondary)": "03600"
+  },
+  {
+    "NAME": "Regional High School District 04, Connecticut",
+    "state": "09",
+    "school district (secondary)": "03630"
+  },
+  {
+    "NAME": "Regional High School District 05, Connecticut",
+    "state": "09",
+    "school district (secondary)": "03660"
+  },
+  {
+    "NAME": "Regional High School District 07, Connecticut",
+    "state": "09",
+    "school district (secondary)": "03720"
+  },
+  {
+    "NAME": "Regional High School District 08, Connecticut",
+    "state": "09",
+    "school district (secondary)": "03750"
+  },
+  {
+    "NAME": "Regional High School District 09, Connecticut",
+    "state": "09",
+    "school district (secondary)": "03780"
+  },
+  {
+    "NAME": "Remainder of Connecticut, Connecticut",
+    "state": "09",
+    "school district (secondary)": "99999"
+  },
+  {
+    "NAME": "Chattahoochee County for Fort Benning, Georgia",
+    "state": "13",
+    "school district (secondary)": "13053"
+  },
+  {
+    "NAME": "Muscogee County for Fort Benning, Georgia",
+    "state": "13",
+    "school district (secondary)": "13215"
+  },
+  {
+    "NAME": "Remainder of Georgia, Georgia",
+    "state": "13",
+    "school district (secondary)": "99999"
+  },
+  {
+    "NAME": "Gardner-South Wilmington Township High School District, Illinois",
+    "state": "17",
+    "school district (secondary)": "16260"
+  },
+  {
+    "NAME": "Glenbard Township High School District 87, Illinois",
+    "state": "17",
+    "school district (secondary)": "16830"
+  },
+  {
+    "NAME": "Grant Community High School District 124, Illinois",
+    "state": "17",
+    "school district (secondary)": "17340"
+  },
+  {
+    "NAME": "Grayslake Community High School District 127, Illinois",
+    "state": "17",
+    "school district (secondary)": "17550"
+  },
+  {
+    "NAME": "Hall High School District 502, Illinois",
+    "state": "17",
+    "school district (secondary)": "18030"
+  },
+  {
+    "NAME": "Township High School District 113, Illinois",
+    "state": "17",
+    "school district (secondary)": "19080"
+  },
+  {
+    "NAME": "Hinsdale Township High School District 86, Illinois",
+    "state": "17",
+    "school district (secondary)": "19320"
+  },
+  {
+    "NAME": "Homewood-Flossmoor Community High School District 233, Illinois",
+    "state": "17",
+    "school district (secondary)": "19560"
+  },
+  {
+    "NAME": "Hononegah Community High School District 207, Illinois",
+    "state": "17",
+    "school district (secondary)": "19620"
+  },
+  {
+    "NAME": "Joliet Township High School District 204, Illinois",
+    "state": "17",
+    "school district (secondary)": "20610"
+  },
+  {
+    "NAME": "Lake Forest Community High School District 115, Illinois",
+    "state": "17",
+    "school district (secondary)": "21780"
+  },
+  {
+    "NAME": "Lake Park Community High School District 108, Illinois",
+    "state": "17",
+    "school district (secondary)": "21840"
+  },
+  {
+    "NAME": "LaSalle-Peru Township High School District 120, Illinois",
+    "state": "17",
+    "school district (secondary)": "22110"
+  },
+  {
+    "NAME": "Lemont Township High School District 210, Illinois",
+    "state": "17",
+    "school district (secondary)": "22500"
+  },
+  {
+    "NAME": "Leyden Community High School District 212, Illinois",
+    "state": "17",
+    "school district (secondary)": "22740"
+  },
+  {
+    "NAME": "Libertyville Community High School District 128, Illinois",
+    "state": "17",
+    "school district (secondary)": "22830"
+  },
+  {
+    "NAME": "Limestone Community High School District 310, Illinois",
+    "state": "17",
+    "school district (secondary)": "22950"
+  },
+  {
+    "NAME": "Lincoln Community High School District 404, Illinois",
+    "state": "17",
+    "school district (secondary)": "23050"
+  },
+  {
+    "NAME": "Lincoln Way Community High School District 210, Illinois",
+    "state": "17",
+    "school district (secondary)": "23070"
+  },
+  {
+    "NAME": "Lockport Township High School District 205, Illinois",
+    "state": "17",
+    "school district (secondary)": "23350"
+  },
+  {
+    "NAME": "Lyons Township High School District 204, Illinois",
+    "state": "17",
+    "school district (secondary)": "23880"
+  },
+  {
+    "NAME": "Maine Township High School District 207, Illinois",
+    "state": "17",
+    "school district (secondary)": "24090"
+  },
+  {
+    "NAME": "Marengo Community High School District 154, Illinois",
+    "state": "17",
+    "school district (secondary)": "24570"
+  },
+  {
+    "NAME": "McHenry Community High School District 156, Illinois",
+    "state": "17",
+    "school district (secondary)": "25320"
+  },
+  {
+    "NAME": "Mendota Township High School District 280, Illinois",
+    "state": "17",
+    "school district (secondary)": "25650"
+  },
+  {
+    "NAME": "Metamora Township High School District 122, Illinois",
+    "state": "17",
+    "school district (secondary)": "25770"
+  },
+  {
+    "NAME": "Fairfield Community High School District 225, Illinois",
+    "state": "17",
+    "school district (secondary)": "26180"
+  },
+  {
+    "NAME": "Minooka Community High School District 111, Illinois",
+    "state": "17",
+    "school district (secondary)": "26340"
+  },
+  {
+    "NAME": "Morris Community High School District 101, Illinois",
+    "state": "17",
+    "school district (secondary)": "26640"
+  },
+  {
+    "NAME": "J. Sterling Morton High School District 201, Illinois",
+    "state": "17",
+    "school district (secondary)": "26880"
+  },
+  {
+    "NAME": "Mount Vernon Township High School District 201, Illinois",
+    "state": "17",
+    "school district (secondary)": "27360"
+  },
+  {
+    "NAME": "Mundelein Consolidated High School District 120, Illinois",
+    "state": "17",
+    "school district (secondary)": "27570"
+  },
+  {
+    "NAME": "Nashville Community High School District 99, Illinois",
+    "state": "17",
+    "school district (secondary)": "27740"
+  },
+  {
+    "NAME": "New Trier Township High School District 203, Illinois",
+    "state": "17",
+    "school district (secondary)": "28200"
+  },
+  {
+    "NAME": "Newark Community High School District 18, Illinois",
+    "state": "17",
+    "school district (secondary)": "28260"
+  },
+  {
+    "NAME": "Niles Township Community High School District 219, Illinois",
+    "state": "17",
+    "school district (secondary)": "28530"
+  },
+  {
+    "NAME": "Northfield Township High School District 225, Illinois",
+    "state": "17",
+    "school district (secondary)": "29010"
+  },
+  {
+    "NAME": "Oak Lawn Community High School District 229, Illinois",
+    "state": "17",
+    "school district (secondary)": "29220"
+  },
+  {
+    "NAME": "Oak Park and River Forest District 200, Illinois",
+    "state": "17",
+    "school district (secondary)": "29280"
+  },
+  {
+    "NAME": "Ohio Community High School District 505, Illinois",
+    "state": "17",
+    "school district (secondary)": "29730"
+  },
+  {
+    "NAME": "O'Fallon Township High School District 203, Illinois",
+    "state": "17",
+    "school district (secondary)": "29790"
+  },
+  {
+    "NAME": "Ottawa Township High School District 140, Illinois",
+    "state": "17",
+    "school district (secondary)": "30330"
+  },
+  {
+    "NAME": "Township High School District 211, Illinois",
+    "state": "17",
+    "school district (secondary)": "30450"
+  },
+  {
+    "NAME": "Pekin Community High School District 303, Illinois",
+    "state": "17",
+    "school district (secondary)": "31110"
+  },
+  {
+    "NAME": "Pinckneyville Community High School District 101, Illinois",
+    "state": "17",
+    "school district (secondary)": "31620"
+  },
+  {
+    "NAME": "Pontiac Township High School District 90, Illinois",
+    "state": "17",
+    "school district (secondary)": "32220"
+  },
+  {
+    "NAME": "Adlai E. Stevenson High School District 125, Illinois",
+    "state": "17",
+    "school district (secondary)": "32580"
+  },
+  {
+    "NAME": "Princeton High School District 500, Illinois",
+    "state": "17",
+    "school district (secondary)": "32700"
+  },
+  {
+    "NAME": "Proviso Township High School District 209, Illinois",
+    "state": "17",
+    "school district (secondary)": "32910"
+  },
+  {
+    "NAME": "Rantoul Township High School District 193, Illinois",
+    "state": "17",
+    "school district (secondary)": "33240"
+  },
+  {
+    "NAME": "Reavis Township High School District 220, Illinois",
+    "state": "17",
+    "school district (secondary)": "33270"
+  },
+  {
+    "NAME": "Rich Township High School District 227, Illinois",
+    "state": "17",
+    "school district (secondary)": "33420"
+  },
+  {
+    "NAME": "Richmond-Burton Community High School District 157, Illinois",
+    "state": "17",
+    "school district (secondary)": "33510"
+  },
+  {
+    "NAME": "Ridgewood Community High School District 234, Illinois",
+    "state": "17",
+    "school district (secondary)": "33720"
+  },
+  {
+    "NAME": "Riverside Brookfield Township School District 208, Illinois",
+    "state": "17",
+    "school district (secondary)": "34020"
+  },
+  {
+    "NAME": "Rochelle Township High School District 212, Illinois",
+    "state": "17",
+    "school district (secondary)": "34290"
+  },
+  {
+    "NAME": "Rock Falls Township High School District 301, Illinois",
+    "state": "17",
+    "school district (secondary)": "34380"
+  },
+  {
+    "NAME": "Salem Community High School District 600, Illinois",
+    "state": "17",
+    "school district (secondary)": "35190"
+  },
+  {
+    "NAME": "Seneca Township High School District 160, Illinois",
+    "state": "17",
+    "school district (secondary)": "35850"
+  },
+  {
+    "NAME": "St. Anne Community High School District 302, Illinois",
+    "state": "17",
+    "school district (secondary)": "37140"
+  },
+  {
+    "NAME": "St. Joseph-Ogden Community High School District 305, Illinois",
+    "state": "17",
+    "school district (secondary)": "37410"
+  },
+  {
+    "NAME": "Streator Township High School District 40, Illinois",
+    "state": "17",
+    "school district (secondary)": "38100"
+  },
+  {
+    "NAME": "Thornton Fractional Township High School District 215, Illinois",
+    "state": "17",
+    "school district (secondary)": "38940"
+  },
+  {
+    "NAME": "Thornton Township High School District 205, Illinois",
+    "state": "17",
+    "school district (secondary)": "38970"
+  },
+  {
+    "NAME": "Illini West High School District 307, Illinois",
+    "state": "17",
+    "school district (secondary)": "01384"
+  },
+  {
+    "NAME": "Anna Jonesboro Community High School District 81, Illinois",
+    "state": "17",
+    "school district (secondary)": "03780"
+  },
+  {
+    "NAME": "Antioch Community High School District 117, Illinois",
+    "state": "17",
+    "school district (secondary)": "03870"
+  },
+  {
+    "NAME": "Argo Community High School District 217, Illinois",
+    "state": "17",
+    "school district (secondary)": "04020"
+  },
+  {
+    "NAME": "Township High School District 214, Illinois",
+    "state": "17",
+    "school district (secondary)": "04170"
+  },
+  {
+    "NAME": "Armstrong Township High School District 225, Illinois",
+    "state": "17",
+    "school district (secondary)": "04230"
+  },
+  {
+    "NAME": "Central Community High School District 71, Illinois",
+    "state": "17",
+    "school district (secondary)": "04770"
+  },
+  {
+    "NAME": "Belleville Township High School District 201, Illinois",
+    "state": "17",
+    "school district (secondary)": "05640"
+  },
+  {
+    "NAME": "Benton Consolidated High School District 103, Illinois",
+    "state": "17",
+    "school district (secondary)": "05970"
+  },
+  {
+    "NAME": "Bloom Township High School District 206, Illinois",
+    "state": "17",
+    "school district (secondary)": "06420"
+  },
+  {
+    "NAME": "Community High School District 218, Illinois",
+    "state": "17",
+    "school district (secondary)": "06540"
+  },
+  {
+    "NAME": "Bradley-Bourbonnais Consolidated High School District 307, Illinois",
+    "state": "17",
+    "school district (secondary)": "06960"
+  },
+  {
+    "NAME": "Bremen Community High School District 228, Illinois",
+    "state": "17",
+    "school district (secondary)": "07050"
+  },
+  {
+    "NAME": "Carbondale Community High School District 165, Illinois",
+    "state": "17",
+    "school district (secondary)": "08370"
+  },
+  {
+    "NAME": "Consolidated High School District 230, Illinois",
+    "state": "17",
+    "school district (secondary)": "08400"
+  },
+  {
+    "NAME": "Centralia High School District 200, Illinois",
+    "state": "17",
+    "school district (secondary)": "09300"
+  },
+  {
+    "NAME": "Chester Non-High School District 122, Illinois",
+    "state": "17",
+    "school district (secondary)": "09780"
+  },
+  {
+    "NAME": "Community High School District 155, Illinois",
+    "state": "17",
+    "school district (secondary)": "11370"
+  },
+  {
+    "NAME": "Community High School District 99, Illinois",
+    "state": "17",
+    "school district (secondary)": "12570"
+  },
+  {
+    "NAME": "Dwight Township High School District 230, Illinois",
+    "state": "17",
+    "school district (secondary)": "12870"
+  },
+  {
+    "NAME": "East Alton-Wood River Community High School District 14, Illinois",
+    "state": "17",
+    "school district (secondary)": "12990"
+  },
+  {
+    "NAME": "East Peoria Community High School District 309, Illinois",
+    "state": "17",
+    "school district (secondary)": "13230"
+  },
+  {
+    "NAME": "DuPage High School District 88, Illinois",
+    "state": "17",
+    "school district (secondary)": "13940"
+  },
+  {
+    "NAME": "United Township High School District 30, Illinois",
+    "state": "17",
+    "school district (secondary)": "39870"
+  },
+  {
+    "NAME": "Vienna High School District 133, Illinois",
+    "state": "17",
+    "school district (secondary)": "40290"
+  },
+  {
+    "NAME": "Community High School District 94, Illinois",
+    "state": "17",
+    "school district (secondary)": "40440"
+  },
+  {
+    "NAME": "Warren Township High School District 121, Illinois",
+    "state": "17",
+    "school district (secondary)": "40800"
+  },
+  {
+    "NAME": "Washington Community High School District 308, Illinois",
+    "state": "17",
+    "school district (secondary)": "40980"
+  },
+  {
+    "NAME": "Zion-Benton Township High School District 126, Illinois",
+    "state": "17",
+    "school district (secondary)": "43890"
+  },
+  {
+    "NAME": "Remainder of Illinois, Illinois",
+    "state": "17",
+    "school district (secondary)": "99999"
+  },
+  {
+    "NAME": "Flanagan-Cornell District 74 in Cornell, Illinois",
+    "state": "17",
+    "school district (secondary)": "17901"
+  },
+  {
+    "NAME": "Flanagan-Cornell District 74 in Pontiac, Illinois",
+    "state": "17",
+    "school district (secondary)": "17902"
+  },
+  {
+    "NAME": "Flanagan-Cornell District 74 in Rooks Creek, Illinois",
+    "state": "17",
+    "school district (secondary)": "17903"
+  },
+  {
+    "NAME": "Bluford Unit School District 318 (9-12) in Farrington, Illinois",
+    "state": "17",
+    "school district (secondary)": "99001"
+  },
+  {
+    "NAME": "Bluford Unit School District 318 (9-12) in Opdyke-Belle Rive, Illinois",
+    "state": "17",
+    "school district (secondary)": "99004"
+  },
+  {
+    "NAME": "Woodlawn Unit District 209 (9-12) in Grand Prairie, Illinois",
+    "state": "17",
+    "school district (secondary)": "99005"
+  },
+  {
+    "NAME": "Woodlawn Unit District 209 (9-12) in Rome, Illinois",
+    "state": "17",
+    "school district (secondary)": "99006"
+  },
+  {
+    "NAME": "Woodlawn Unit District 209 (9-12) in Ashley, Illinois",
+    "state": "17",
+    "school district (secondary)": "99008"
+  },
+  {
+    "NAME": "Evanston Township High School District 202, Illinois",
+    "state": "17",
+    "school district (secondary)": "14490"
+  },
+  {
+    "NAME": "Evergreen Park Community High School District 231, Illinois",
+    "state": "17",
+    "school district (secondary)": "14580"
+  },
+  {
+    "NAME": "Fenton Community High School District 100, Illinois",
+    "state": "17",
+    "school district (secondary)": "15030"
+  },
+  {
+    "NAME": "Freeburg Community High School District 77, Illinois",
+    "state": "17",
+    "school district (secondary)": "15840"
+  },
+  {
+    "NAME": "Laurel County School District for East Bernstadt ISD, Kentucky",
+    "state": "21",
+    "school district (secondary)": "21001"
+  },
+  {
+    "NAME": "Pulaski County School District for Science Hill ISD, Kentucky",
+    "state": "21",
+    "school district (secondary)": "21002"
+  },
+  {
+    "NAME": "Elizabethtown Independent School District for West Point ISD, Kentucky",
+    "state": "21",
+    "school district (secondary)": "21003"
+  },
+  {
+    "NAME": "Remainder of Kentucky, Kentucky",
+    "state": "21",
+    "school district (secondary)": "99999"
+  },
+  {
+    "NAME": "Jefferson County School District in Anchorage ISD, Kentucky",
+    "state": "21",
+    "school district (secondary)": "21004"
+  },
+  {
+    "NAME": "Campbell County School District in Southgate ISD, Kentucky",
+    "state": "21",
+    "school district (secondary)": "21005"
+  },
+  {
+    "NAME": "Bremen, Maine",
+    "state": "23",
+    "school district (secondary)": "03480"
+  },
+  {
+    "NAME": "Damariscotta, Maine",
+    "state": "23",
+    "school district (secondary)": "04830"
+  },
+  {
+    "NAME": "Newcastle, Maine",
+    "state": "23",
+    "school district (secondary)": "08760"
+  },
+  {
+    "NAME": "Five Town Community School District, Maine",
+    "state": "23",
+    "school district (secondary)": "00053"
+  },
+  {
+    "NAME": "Moosabec Community School District, Maine",
+    "state": "23",
+    "school district (secondary)": "08400"
+  },
+  {
+    "NAME": "Mount Desert Community School District, Maine",
+    "state": "23",
+    "school district (secondary)": "08500"
+  },
+  {
+    "NAME": "Remainder of Maine, Maine",
+    "state": "23",
+    "school district (secondary)": "99999"
+  },
+  {
+    "NAME": "Lee/Berkshire Hills in Farmington River Regional (7-12), Massachusetts",
+    "state": "25",
+    "school district (secondary)": "25015"
+  },
+  {
+    "NAME": "Somerset-Berkley School District, Massachusetts",
+    "state": "25",
+    "school district (secondary)": "00541"
+  },
+  {
+    "NAME": "Amherst-Pelham School District, Massachusetts",
+    "state": "25",
+    "school district (secondary)": "01920"
+  },
+  {
+    "NAME": "Berlin-Boylston School District, Massachusetts",
+    "state": "25",
+    "school district (secondary)": "02580"
+  },
+  {
+    "NAME": "Concord-Carlisle School District, Massachusetts",
+    "state": "25",
+    "school district (secondary)": "03870"
+  },
+  {
+    "NAME": "Dover-Sherborn School District, Massachusetts",
+    "state": "25",
+    "school district (secondary)": "04290"
+  },
+  {
+    "NAME": "Nauset School District, Massachusetts",
+    "state": "25",
+    "school district (secondary)": "04560"
+  },
+  {
+    "NAME": "Frontier School District, Massachusetts",
+    "state": "25",
+    "school district (secondary)": "05100"
+  },
+  {
+    "NAME": "Hampshire School District, Massachusetts",
+    "state": "25",
+    "school district (secondary)": "05740"
+  },
+  {
+    "NAME": "King Philip School District, Massachusetts",
+    "state": "25",
+    "school district (secondary)": "06510"
+  },
+  {
+    "NAME": "Lincoln-Sudbury School District, Massachusetts",
+    "state": "25",
+    "school district (secondary)": "06930"
+  },
+  {
+    "NAME": "Martha's Vineyard School District, Massachusetts",
+    "state": "25",
+    "school district (secondary)": "07380"
+  },
+  {
+    "NAME": "Masconomet School District, Massachusetts",
+    "state": "25",
+    "school district (secondary)": "07410"
+  },
+  {
+    "NAME": "Mount Greylock School District, Massachusetts",
+    "state": "25",
+    "school district (secondary)": "08160"
+  },
+  {
+    "NAME": "Northborough-Southborough School District, Massachusetts",
+    "state": "25",
+    "school district (secondary)": "08910"
+  },
+  {
+    "NAME": "Old Rochester School District, Massachusetts",
+    "state": "25",
+    "school district (secondary)": "09150"
+  },
+  {
+    "NAME": "Ralph C. Mahar School District, Massachusetts",
+    "state": "25",
+    "school district (secondary)": "09900"
+  },
+  {
+    "NAME": "Silver Lake School District, Massachusetts",
+    "state": "25",
+    "school district (secondary)": "10830"
+  },
+  {
+    "NAME": "Tantasqua School District, Massachusetts",
+    "state": "25",
+    "school district (secondary)": "11490"
+  },
+  {
+    "NAME": "Mohawk Trail Regional School District in Hawley and Charlemont towns, Massachusetts",
+    "state": "25",
+    "school district (secondary)": "22222"
+  },
+  {
+    "NAME": "North Adams School District in Clarksburg (9-12), Massachusetts",
+    "state": "25",
+    "school district (secondary)": "25002"
+  },
+  {
+    "NAME": "Gill-Montague School District in Erving (7-12), Massachusetts",
+    "state": "25",
+    "school district (secondary)": "25003"
+  },
+  {
+    "NAME": "Swampscott School District in Nahant (7-12), Massachusetts",
+    "state": "25",
+    "school district (secondary)": "25005"
+  },
+  {
+    "NAME": "Pittsfield School District in Richmond (9-12), Massachusetts",
+    "state": "25",
+    "school district (secondary)": "25006"
+  },
+  {
+    "NAME": "Mohawk Trail School District in Rowe (7-12), Massachusetts",
+    "state": "25",
+    "school district (secondary)": "25007"
+  },
+  {
+    "NAME": "Adams-Cheshire School District in Savoy (7-12), Massachusetts",
+    "state": "25",
+    "school district (secondary)": "25008"
+  },
+  {
+    "NAME": "North Adams School District in Florida (9-12), Massachusetts",
+    "state": "25",
+    "school district (secondary)": "25009"
+  },
+  {
+    "NAME": "Fairhaven/New Bedford School Districts in Acushnet (9-12), Massachusetts",
+    "state": "25",
+    "school district (secondary)": "25010"
+  },
+  {
+    "NAME": "Nauset/Provincetown School Districts in Turo (7-12), Massachusetts",
+    "state": "25",
+    "school district (secondary)": "25012"
+  },
+  {
+    "NAME": "Mount Greylock/New Lebanon (NY) School Districts in Hancock (7-12), Massachusetts",
+    "state": "25",
+    "school district (secondary)": "25013"
+  },
+  {
+    "NAME": "North Adams School District in Monroe (9-12), Massachusetts",
+    "state": "25",
+    "school district (secondary)": "25014"
+  },
+  {
+    "NAME": "Remainder of Massachusetts, Massachusetts",
+    "state": "25",
+    "school district (secondary)": "99999"
+  },
+  {
+    "NAME": "Elkton School District 05-3 in Lake Benton (7-12), Minnesota",
+    "state": "27",
+    "school district (secondary)": "99001"
+  },
+  {
+    "NAME": "Heron Lake-Okabena-Fulda-Worthington in Round Lake-Brewster (9-12), Minnesota",
+    "state": "27",
+    "school district (secondary)": "27006"
+  },
+  {
+    "NAME": "St. Louis-Northland in Nett Lake (7-12), Minnesota",
+    "state": "27",
+    "school district (secondary)": "27007"
+  },
+  {
+    "NAME": "Park Rapids Public School District in Pine Point (9-12), Minnesota",
+    "state": "27",
+    "school district (secondary)": "27001"
+  },
+  {
+    "NAME": "Remainder of Minnesota, Minnesota",
+    "state": "27",
+    "school district (secondary)": "99999"
+  },
+  {
+    "NAME": "Clinton-Graceville-Beardsley-Wheaton-Sisseton/Wilmot (SD) in Browns Valley (9-12), Minnesota",
+    "state": "27",
+    "school district (secondary)": "27002"
+  },
+  {
+    "NAME": "Minneota-Ivanhoe Public School Districts in Ivanhoe (7-12), Minnesota",
+    "state": "27",
+    "school district (secondary)": "27003"
+  },
+  {
+    "NAME": "Marshall-Minneota-RTR Public Schools in Lynd (9-12), Minnesota",
+    "state": "27",
+    "school district (secondary)": "27004"
+  },
+  {
+    "NAME": "Marshall-Tracy Public Schools in Milroy (9-12), Minnesota",
+    "state": "27",
+    "school district (secondary)": "27005"
+  },
+  {
+    "NAME": "Reed Point High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "22260"
+  },
+  {
+    "NAME": "Lame Deer High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "00095"
+  },
+  {
+    "NAME": "North Star High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "00097"
+  },
+  {
+    "NAME": "Chester-Joplin-Inverness High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "00101"
+  },
+  {
+    "NAME": "Shields Valley High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "00933"
+  },
+  {
+    "NAME": "Absarokee High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "01740"
+  },
+  {
+    "NAME": "Anaconda High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "02030"
+  },
+  {
+    "NAME": "Arlee High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "02250"
+  },
+  {
+    "NAME": "Augusta High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "02450"
+  },
+  {
+    "NAME": "Beaverhead County High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "03090"
+  },
+  {
+    "NAME": "Belgrade High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "03330"
+  },
+  {
+    "NAME": "Belt High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "03450"
+  },
+  {
+    "NAME": "Bigfork High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "03840"
+  },
+  {
+    "NAME": "Billings High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "03900"
+  },
+  {
+    "NAME": "Box Elder High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "04500"
+  },
+  {
+    "NAME": "Bozeman High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "04590"
+  },
+  {
+    "NAME": "Powder River County High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "04860"
+  },
+  {
+    "NAME": "Broadview High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "04920"
+  },
+  {
+    "NAME": "Brockton High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "05040"
+  },
+  {
+    "NAME": "Browning High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "05190"
+  },
+  {
+    "NAME": "Butte High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "05310"
+  },
+  {
+    "NAME": "Carter County High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "05610"
+  },
+  {
+    "NAME": "Cascade High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "05910"
+  },
+  {
+    "NAME": "Charlo High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "06115"
+  },
+  {
+    "NAME": "Chinook High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "06270"
+  },
+  {
+    "NAME": "Choteau High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "06330"
+  },
+  {
+    "NAME": "Circle High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "06810"
+  },
+  {
+    "NAME": "Colstrip High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "07080"
+  },
+  {
+    "NAME": "Columbia Falls High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "07140"
+  },
+  {
+    "NAME": "Columbus High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "07200"
+  },
+  {
+    "NAME": "Conrad High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "07320"
+  },
+  {
+    "NAME": "Culbertson High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "07860"
+  },
+  {
+    "NAME": "Custer County High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "07930"
+  },
+  {
+    "NAME": "Cut Bank High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "08190"
+  },
+  {
+    "NAME": "Dawson High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "08340"
+  },
+  {
+    "NAME": "Denton High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "08850"
+  },
+  {
+    "NAME": "Drummond High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "09210"
+  },
+  {
+    "NAME": "Fairfield High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "10170"
+  },
+  {
+    "NAME": "Fairview High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "10290"
+  },
+  {
+    "NAME": "Fergus High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "10530"
+  },
+  {
+    "NAME": "Forsyth High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "11190"
+  },
+  {
+    "NAME": "Fort Benton High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "11260"
+  },
+  {
+    "NAME": "Frazer High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "11460"
+  },
+  {
+    "NAME": "Froid High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "11580"
+  },
+  {
+    "NAME": "Gardiner High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "11850"
+  },
+  {
+    "NAME": "Garfield County High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "11880"
+  },
+  {
+    "NAME": "Geyser High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "12300"
+  },
+  {
+    "NAME": "Grass Range High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "12990"
+  },
+  {
+    "NAME": "Great Falls High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "13050"
+  },
+  {
+    "NAME": "Hardin High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "13340"
+  },
+  {
+    "NAME": "Plenty Coups High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "13360"
+  },
+  {
+    "NAME": "Harlem High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "13400"
+  },
+  {
+    "NAME": "Simms High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "24330"
+  },
+  {
+    "NAME": "Stevensville High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "25050"
+  },
+  {
+    "NAME": "Centerville High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "25140"
+  },
+  {
+    "NAME": "Sweet Grass County High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "25560"
+  },
+  {
+    "NAME": "Thompson Falls High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "26100"
+  },
+  {
+    "NAME": "Three Forks High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "26190"
+  },
+  {
+    "NAME": "Troy High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "26580"
+  },
+  {
+    "NAME": "Turner High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "26670"
+  },
+  {
+    "NAME": "Valier High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "27090"
+  },
+  {
+    "NAME": "Whitefish High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "27790"
+  },
+  {
+    "NAME": "Whitehall High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "27840"
+  },
+  {
+    "NAME": "Willow Creek High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "28170"
+  },
+  {
+    "NAME": "Wolf Point High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "28620"
+  },
+  {
+    "NAME": "Rocky Boy High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "28911"
+  },
+  {
+    "NAME": "Remainder of Montana, Montana",
+    "state": "30",
+    "school district (secondary)": "99999"
+  },
+  {
+    "NAME": "Harlowton High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "13470"
+  },
+  {
+    "NAME": "Havre High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "13590"
+  },
+  {
+    "NAME": "Helena High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "13830"
+  },
+  {
+    "NAME": "Hinsdale High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "14370"
+  },
+  {
+    "NAME": "Jefferson High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "15120"
+  },
+  {
+    "NAME": "Joliet High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "15260"
+  },
+  {
+    "NAME": "Judith Gap High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "15390"
+  },
+  {
+    "NAME": "Flathead High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "15420"
+  },
+  {
+    "NAME": "Lambert High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "16020"
+  },
+  {
+    "NAME": "Laurel High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "16230"
+  },
+  {
+    "NAME": "Lincoln County High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "16770"
+  },
+  {
+    "NAME": "Lodge Grass High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "17040"
+  },
+  {
+    "NAME": "Manhattan High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "17640"
+  },
+  {
+    "NAME": "Melstone High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "18270"
+  },
+  {
+    "NAME": "Missoula High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "18540"
+  },
+  {
+    "NAME": "Moore High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "18900"
+  },
+  {
+    "NAME": "Noxon High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "19500"
+  },
+  {
+    "NAME": "Park City High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "20070"
+  },
+  {
+    "NAME": "Park High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "20100"
+  },
+  {
+    "NAME": "Polson High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "21090"
+  },
+  {
+    "NAME": "Poplar High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "21270"
+  },
+  {
+    "NAME": "Powell County High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "21450"
+  },
+  {
+    "NAME": "Power High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "21540"
+  },
+  {
+    "NAME": "Rapelje High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "21900"
+  },
+  {
+    "NAME": "Red Lodge High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "22110"
+  },
+  {
+    "NAME": "Richey High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "22410"
+  },
+  {
+    "NAME": "Ronan High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "22800"
+  },
+  {
+    "NAME": "Roundup High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "23070"
+  },
+  {
+    "NAME": "Saco High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "23400"
+  },
+  {
+    "NAME": "Savage High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "23550"
+  },
+  {
+    "NAME": "Shelby High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "23910"
+  },
+  {
+    "NAME": "Shepherd High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "23970"
+  },
+  {
+    "NAME": "Sheridan High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "24180"
+  },
+  {
+    "NAME": "Sidney High School District, Montana",
+    "state": "30",
+    "school district (secondary)": "24230"
+  },
+  {
+    "NAME": "John Stark Regional School District, New Hampshire",
+    "state": "33",
+    "school district (secondary)": "00003"
+  },
+  {
+    "NAME": "Exeter Regional Cooperative School District, New Hampshire",
+    "state": "33",
+    "school district (secondary)": "00017"
+  },
+  {
+    "NAME": "Prospect Mountain High School Joint Maintenance Agreement District, New Hampshire",
+    "state": "33",
+    "school district (secondary)": "00049"
+  },
+  {
+    "NAME": "Dresden School District, New Hampshire",
+    "state": "33",
+    "school district (secondary)": "02670"
+  },
+  {
+    "NAME": "Hollis-Brookline Cooperative School District, New Hampshire",
+    "state": "33",
+    "school district (secondary)": "03850"
+  },
+  {
+    "NAME": "Profile School District, New Hampshire",
+    "state": "33",
+    "school district (secondary)": "05830"
+  },
+  {
+    "NAME": "Souhegan Cooperative School District, New Hampshire",
+    "state": "33",
+    "school district (secondary)": "06260"
+  },
+  {
+    "NAME": "Winnacunnet Cooperative School District, New Hampshire",
+    "state": "33",
+    "school district (secondary)": "07230"
+  },
+  {
+    "NAME": "Pemi-Baker Regional School District, New Hampshire",
+    "state": "33",
+    "school district (secondary)": "99965"
+  },
+  {
+    "NAME": "Remainder of New Hampshire, New Hampshire",
+    "state": "33",
+    "school district (secondary)": "99999"
+  },
+  {
+    "NAME": "Shore Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "14940"
+  },
+  {
+    "NAME": "Delsea Regional High School School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "15450"
+  },
+  {
+    "NAME": "Southern Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "15480"
+  },
+  {
+    "NAME": "Wallkill Valley Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "16870"
+  },
+  {
+    "NAME": "Warren Hills Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "16970"
+  },
+  {
+    "NAME": "Watchung Hills Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "17220"
+  },
+  {
+    "NAME": "West Essex Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "17460"
+  },
+  {
+    "NAME": "West Morris Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "17550"
+  },
+  {
+    "NAME": "Remainder of New Jersey, New Jersey",
+    "state": "34",
+    "school district (secondary)": "99999"
+  },
+  {
+    "NAME": "Black Horse Pike Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "01770"
+  },
+  {
+    "NAME": "Carlstadt-East Rutherford School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "02800"
+  },
+  {
+    "NAME": "Central Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "02910"
+  },
+  {
+    "NAME": "Clearview Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "03210"
+  },
+  {
+    "NAME": "Cumberland Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "03620"
+  },
+  {
+    "NAME": "Delaware Valley Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "03750"
+  },
+  {
+    "NAME": "Eastern Camden County Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "04380"
+  },
+  {
+    "NAME": "Freehold Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "05610"
+  },
+  {
+    "NAME": "Gateway Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "05820"
+  },
+  {
+    "NAME": "Sterling High School School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "02880"
+  },
+  {
+    "NAME": "Greater Egg Harbor Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "06060"
+  },
+  {
+    "NAME": "Hanover Park Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "06660"
+  },
+  {
+    "NAME": "Henry Hudson Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "07050"
+  },
+  {
+    "NAME": "High Point Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "07140"
+  },
+  {
+    "NAME": "Hunterdon Central Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "07590"
+  },
+  {
+    "NAME": "Kingsway Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "07980"
+  },
+  {
+    "NAME": "Kittatinny Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "08060"
+  },
+  {
+    "NAME": "Lakeland Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "08190"
+  },
+  {
+    "NAME": "Lenape Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "08490"
+  },
+  {
+    "NAME": "Lenape Valley Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "08500"
+  },
+  {
+    "NAME": "Lower Cape May Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "09090"
+  },
+  {
+    "NAME": "Mainland Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "09360"
+  },
+  {
+    "NAME": "North Warren Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "09550"
+  },
+  {
+    "NAME": "Monmouth Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "10440"
+  },
+  {
+    "NAME": "Morris Hills Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "10740"
+  },
+  {
+    "NAME": "North Hunterdon-Voorhees Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "11610"
+  },
+  {
+    "NAME": "Northern Burlington Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "11700"
+  },
+  {
+    "NAME": "Northern Highlands Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "11730"
+  },
+  {
+    "NAME": "Northern Valley Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "11760"
+  },
+  {
+    "NAME": "River Dell Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "12260"
+  },
+  {
+    "NAME": "Pascack Valley Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "12510"
+  },
+  {
+    "NAME": "Passaic Valley Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "12570"
+  },
+  {
+    "NAME": "Passaic County Manchester Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "12600"
+  },
+  {
+    "NAME": "Pinelands Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "13000"
+  },
+  {
+    "NAME": "Ramapo-Indian Hill Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "13560"
+  },
+  {
+    "NAME": "Rancocas Valley Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "13620"
+  },
+  {
+    "NAME": "Red Bank Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "13750"
+  },
+  {
+    "NAME": "Rumson-Fair Haven Regional School District, New Jersey",
+    "state": "34",
+    "school district (secondary)": "14400"
+  },
+  {
+    "NAME": "Bellmore-Merrick Central High School District, New York",
+    "state": "36",
+    "school district (secondary)": "19020"
+  },
+  {
+    "NAME": "Sewanhaka Central High School District, New York",
+    "state": "36",
+    "school district (secondary)": "26520"
+  },
+  {
+    "NAME": "Valley Stream Central High School District, New York",
+    "state": "36",
+    "school district (secondary)": "29520"
+  },
+  {
+    "NAME": "Remainder of New York, New York",
+    "state": "36",
+    "school district (secondary)": "99999"
+  },
+  {
+    "NAME": "Secondary Coverage Area in White Oak Public Schools (9-12), Oklahoma",
+    "state": "40",
+    "school district (secondary)": "40001"
+  },
+  {
+    "NAME": "Remainder of Oklahoma, Oklahoma",
+    "state": "40",
+    "school district (secondary)": "99999"
+  },
+  {
+    "NAME": "Frederick Public Schools in Davidson (9-12), Oklahoma",
+    "state": "40",
+    "school district (secondary)": "99001"
+  },
+  {
+    "NAME": "Harney County Union High School District 1J, Oregon",
+    "state": "41",
+    "school district (secondary)": "03630"
+  },
+  {
+    "NAME": "Remainder of Oregon, Oregon",
+    "state": "41",
+    "school district (secondary)": "99999"
+  },
+  {
+    "NAME": "Foster-Glocester Regional School District, Rhode Island",
+    "state": "44",
+    "school district (secondary)": "00420"
+  },
+  {
+    "NAME": "Remainder of Rhode Island, Rhode Island",
+    "state": "44",
+    "school district (secondary)": "99999"
+  },
+  {
+    "NAME": "Beaufort County School District within Beaufort Marine Corps Air Station, South Carolina",
+    "state": "45",
+    "school district (secondary)": "45013"
+  },
+  {
+    "NAME": "Richland County School District 2 within Fort Jackson, South Carolina",
+    "state": "45",
+    "school district (secondary)": "45079"
+  },
+  {
+    "NAME": "Remainder of South Carolina, South Carolina",
+    "state": "45",
+    "school district (secondary)": "99999"
+  },
+  {
+    "NAME": "Arlington Community Schools in Lakeland (9-12), Tennessee",
+    "state": "47",
+    "school district (secondary)": "47002"
+  },
+  {
+    "NAME": "Anderson County School District in Clinton, Tennessee",
+    "state": "47",
+    "school district (secondary)": "47001"
+  },
+  {
+    "NAME": "Cocke County School District in Newport, Tennessee",
+    "state": "47",
+    "school district (secondary)": "47029"
+  },
+  {
+    "NAME": "Coffee County School District in Manchester, Tennessee",
+    "state": "47",
+    "school district (secondary)": "47031"
+  },
+  {
+    "NAME": "Crockett County School District in Alamo, Tennessee",
+    "state": "47",
+    "school district (secondary)": "47033"
+  },
+  {
+    "NAME": "Crockett County School District in Bells, Tennessee",
+    "state": "47",
+    "school district (secondary)": "47034"
+  },
+  {
+    "NAME": "Hawkins County School District in Rogersville, Tennessee",
+    "state": "47",
+    "school district (secondary)": "47073"
+  },
+  {
+    "NAME": "Henderson County School District in Lexington, Tennessee",
+    "state": "47",
+    "school district (secondary)": "47077"
+  },
+  {
+    "NAME": "Henry County School District in Paris, Tennessee",
+    "state": "47",
+    "school district (secondary)": "47079"
+  },
+  {
+    "NAME": "McMinn County School District in Athens, Tennessee",
+    "state": "47",
+    "school district (secondary)": "47107"
+  },
+  {
+    "NAME": "McMinn County School District in Etowah, Tennessee",
+    "state": "47",
+    "school district (secondary)": "47108"
+  },
+  {
+    "NAME": "Monroe County School District in Sweetwater, Tennessee",
+    "state": "47",
+    "school district (secondary)": "47123"
+  },
+  {
+    "NAME": "Rhea County School District in Dayton, Tennessee",
+    "state": "47",
+    "school district (secondary)": "47143"
+  },
+  {
+    "NAME": "Rutherford County School District in Murfreesboro, Tennessee",
+    "state": "47",
+    "school district (secondary)": "47149"
+  },
+  {
+    "NAME": "Williamson County School District in Franklin, Tennessee",
+    "state": "47",
+    "school district (secondary)": "47187"
+  },
+  {
+    "NAME": "Wilson County School District in Lebanon, Tennessee",
+    "state": "47",
+    "school district (secondary)": "47189"
+  },
+  {
+    "NAME": "Remainder of Tennessee, Tennessee",
+    "state": "47",
+    "school district (secondary)": "99999"
+  },
+  {
+    "NAME": "Mount Pleasant Independent School District (9-12) in Winfield, Texas",
+    "state": "48",
+    "school district (secondary)": "48449"
+  },
+  {
+    "NAME": "Stephenville Independent School District (9-12) in Bluff Dale, Texas",
+    "state": "48",
+    "school district (secondary)": "48143"
+  },
+  {
+    "NAME": "Hallettsville Independent School District (9-12) in Vysehrad, Texas",
+    "state": "48",
+    "school district (secondary)": "48285"
+  },
+  {
+    "NAME": "Remainder of Texas, Texas",
+    "state": "48",
+    "school district (secondary)": "99999"
+  },
+  {
+    "NAME": "Remainder of Vermont, Vermont",
+    "state": "50",
+    "school district (secondary)": "99999"
+  },
+  {
+    "NAME": "Essex Community Education Center, Vermont",
+    "state": "50",
+    "school district (secondary)": "00006"
+  },
+  {
+    "NAME": "Nicolet Union High School District, Wisconsin",
+    "state": "55",
+    "school district (secondary)": "05490"
+  },
+  {
+    "NAME": "Hartford Union High School District, Wisconsin",
+    "state": "55",
+    "school district (secondary)": "06120"
+  },
+  {
+    "NAME": "Arrowhead Union High School District, Wisconsin",
+    "state": "55",
+    "school district (secondary)": "06180"
+  },
+  {
+    "NAME": "Lake Geneva-Genoa City Union High School District, Wisconsin",
+    "state": "55",
+    "school district (secondary)": "07650"
+  },
+  {
+    "NAME": "Lakeland Union High School District, Wisconsin",
+    "state": "55",
+    "school district (secondary)": "09630"
+  },
+  {
+    "NAME": "Westosha Central High School District, Wisconsin",
+    "state": "55",
+    "school district (secondary)": "13290"
+  },
+  {
+    "NAME": "Union Grove Union High School District, Wisconsin",
+    "state": "55",
+    "school district (secondary)": "15150"
+  },
+  {
+    "NAME": "Big Foot Union High School District, Wisconsin",
+    "state": "55",
+    "school district (secondary)": "15480"
+  },
+  {
+    "NAME": "Waterford Union High School District, Wisconsin",
+    "state": "55",
+    "school district (secondary)": "15600"
+  },
+  {
+    "NAME": "Wilmot Union High School District, Wisconsin",
+    "state": "55",
+    "school district (secondary)": "16770"
+  },
+  {
+    "NAME": "Remainder of Wisconsin, Wisconsin",
+    "state": "55",
+    "school district (secondary)": "99999"
+  }
+]

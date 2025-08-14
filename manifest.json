@@ -1,0 +1,2679 @@
+{
+  "dataset": "acs/acs5",
+  "generated_at": "2025-08-14T09:35:15.430532+00:00",
+  "years": [
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "groups": {
+    "00_aiannh_areas": {
+      "00_aiannh_areas__9e0a46ff": {
+        "path": "00_aiannh_areas__9e0a46ff.json",
+        "rows": 656,
+        "sha256": "9e0a46ffe035c067815f7ab185c08cdf0030abd481a2cf13c7e1b442f52ac578",
+        "years": [
+          2009
+        ],
+        "year_ranges": "2009"
+      },
+      "00_aiannh_areas__d4043c70": {
+        "path": "00_aiannh_areas__d4043c70.json",
+        "rows": 692,
+        "sha256": "d4043c703d6cec93706731cbde847cff44641e25644e238bc51b72bd0bda26b0",
+        "years": [
+          2010
+        ],
+        "year_ranges": "2010"
+      },
+      "00_aiannh_areas__b57ab56d": {
+        "path": "00_aiannh_areas__b57ab56d.json",
+        "rows": 692,
+        "sha256": "b57ab56d402ea55c2d9c2fcc1c6680453e8c5457edec49cdebad5acda1b11089",
+        "years": [
+          2011
+        ],
+        "year_ranges": "2011"
+      },
+      "00_aiannh_areas__e9772044": {
+        "path": "00_aiannh_areas__e9772044.json",
+        "rows": 693,
+        "sha256": "e97720440fd37fe81a7f2226fcd29ec68aa2abe000c9cf1e65d7a120983afe44",
+        "years": [
+          2012
+        ],
+        "year_ranges": "2012"
+      },
+      "00_aiannh_areas__606a6b2d": {
+        "path": "00_aiannh_areas__606a6b2d.json",
+        "rows": 693,
+        "sha256": "606a6b2d7a12236da2ce0b90d993a6ff6e2ac522fccb612124f229258f4d5bf4",
+        "years": [
+          2013
+        ],
+        "year_ranges": "2013"
+      },
+      "00_aiannh_areas__bffbbc07": {
+        "path": "00_aiannh_areas__bffbbc07.json",
+        "rows": 693,
+        "sha256": "bffbbc0716fe47c97b4def53039a5126b8e25161505fc65b56920c59f7a4813b",
+        "years": [
+          2014
+        ],
+        "year_ranges": "2014"
+      },
+      "00_aiannh_areas__aeb2ffba": {
+        "path": "00_aiannh_areas__aeb2ffba.json",
+        "rows": 693,
+        "sha256": "aeb2ffbaa6a0172569e53b63004057e4ec38157ebbfe4d7d9413151a3f519411",
+        "years": [
+          2015
+        ],
+        "year_ranges": "2015"
+      },
+      "00_aiannh_areas__0deaf0ac": {
+        "path": "00_aiannh_areas__0deaf0ac.json",
+        "rows": 694,
+        "sha256": "0deaf0ac890552f7daa176de69ec233e5db0b95467b6dcbe46570735dd2141d7",
+        "years": [
+          2016
+        ],
+        "year_ranges": "2016"
+      },
+      "00_aiannh_areas__c2011c14": {
+        "path": "00_aiannh_areas__c2011c14.json",
+        "rows": 695,
+        "sha256": "c2011c14fbd7cbb50c91e596d402d071e5b9db13f19b36c0a5c1da8614f16592",
+        "years": [
+          2017
+        ],
+        "year_ranges": "2017"
+      },
+      "00_aiannh_areas__c8541f8b": {
+        "path": "00_aiannh_areas__c8541f8b.json",
+        "rows": 695,
+        "sha256": "c8541f8b74325813b4c09f6eacb8c1aac7942aab203306d22eae25a1d13db0ee",
+        "years": [
+          2018
+        ],
+        "year_ranges": "2018"
+      },
+      "00_aiannh_areas__392d1f03": {
+        "path": "00_aiannh_areas__392d1f03.json",
+        "rows": 695,
+        "sha256": "392d1f0387b1b7df9af494c10029f1e1a43ad1b5902b1c4c3f0efe15cc8998c2",
+        "years": [
+          2019
+        ],
+        "year_ranges": "2019"
+      },
+      "00_aiannh_areas__9b5dd7dc": {
+        "path": "00_aiannh_areas__9b5dd7dc.json",
+        "rows": 704,
+        "sha256": "9b5dd7dc617f1e6789472630909b983f3f753b5bdb21bf783ae9736e195940af",
+        "years": [
+          2020
+        ],
+        "year_ranges": "2020"
+      },
+      "00_aiannh_areas__7f1b23a9": {
+        "path": "00_aiannh_areas__7f1b23a9.json",
+        "rows": 704,
+        "sha256": "7f1b23a9c211653549d5dffdf8facd72a365903681fb83e67569e0e7cdf2af40",
+        "years": [
+          2021
+        ],
+        "year_ranges": "2021"
+      },
+      "00_aiannh_areas__c6c0b5bf": {
+        "path": "00_aiannh_areas__c6c0b5bf.json",
+        "rows": 704,
+        "sha256": "c6c0b5bf10092e7b2613a3374d505d16346c976fbec69682d2c897f31a60eb3a",
+        "years": [
+          2022
+        ],
+        "year_ranges": "2022"
+      },
+      "00_aiannh_areas__3d6d0868": {
+        "path": "00_aiannh_areas__3d6d0868.json",
+        "rows": 703,
+        "sha256": "3d6d0868a746803279bcb741d2c1c6e9c1b2701c891283d79b12a16a249da34f",
+        "years": [
+          2023
+        ],
+        "year_ranges": "2023"
+      }
+    },
+    "00_csas": {
+      "00_csas__352540f1": {
+        "path": "00_csas__352540f1.json",
+        "rows": 127,
+        "sha256": "352540f1a759bcb218639498ca7f4beb5afb2c9e8d4b3b435b27476d9cd8e3cd",
+        "years": [
+          2009
+        ],
+        "year_ranges": "2009"
+      },
+      "00_csas__21568ed6": {
+        "path": "00_csas__21568ed6.json",
+        "rows": 128,
+        "sha256": "21568ed68c54e2a5fb5bf62127fd10f0bf7162529ce349325cc7260e344a8ea0",
+        "years": [
+          2010
+        ],
+        "year_ranges": "2010"
+      },
+      "00_csas__430f6948": {
+        "path": "00_csas__430f6948.json",
+        "rows": 128,
+        "sha256": "430f69486ae5ef9cc73afe6e17c64c3c29eaa974f19fc60d8bdc415c24d563af",
+        "years": [
+          2011,
+          2012
+        ],
+        "year_ranges": "2011-2012"
+      },
+      "00_csas__4dd2c996": {
+        "path": "00_csas__4dd2c996.json",
+        "rows": 169,
+        "sha256": "4dd2c996c318b4e79ddcb23688cfe343936e2b7a5572e0c1db00a0e49b66c0e0",
+        "years": [
+          2013,
+          2014,
+          2015
+        ],
+        "year_ranges": "2013-2015"
+      },
+      "00_csas__9a030369": {
+        "path": "00_csas__9a030369.json",
+        "rows": 174,
+        "sha256": "9a0303696b91670fe842a6c824eb42529f830512d3d367be5ba0d1518693fbcf",
+        "years": [
+          2016,
+          2017,
+          2018
+        ],
+        "year_ranges": "2016-2018"
+      },
+      "00_csas__ea0c14dc": {
+        "path": "00_csas__ea0c14dc.json",
+        "rows": 175,
+        "sha256": "ea0c14dc5e335d32201df3898392225c9f9246578b1e1cb36923abf5343eb2d0",
+        "years": [
+          2019,
+          2020,
+          2021,
+          2022
+        ],
+        "year_ranges": "2019-2022"
+      },
+      "00_csas__f84366a8": {
+        "path": "00_csas__f84366a8.json",
+        "rows": 184,
+        "sha256": "f84366a8c4fa00964d6eb59d7d90f1c78675e115c907f220cb128be13cbed964",
+        "years": [
+          2023
+        ],
+        "year_ranges": "2023"
+      }
+    },
+    "00_divisions": {
+      "00_divisions__55819ee0": {
+        "path": "00_divisions__55819ee0.json",
+        "rows": 9,
+        "sha256": "55819ee09bfcfc7f65de615d8bb1ca9e8cb223d5b65539a548b7ce8fd6e4872b",
+        "years": [
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023
+        ],
+        "year_ranges": "2009-2023"
+      }
+    },
+    "00_msas": {
+      "00_msas__ac18b017": {
+        "path": "00_msas__ac18b017.json",
+        "rows": 953,
+        "sha256": "ac18b0175ad28fdada84a5b908fbc73b3e726cb7be7a50ec40576eeb591ad648",
+        "years": [
+          2009
+        ],
+        "year_ranges": "2009"
+      },
+      "00_msas__25fcc031": {
+        "path": "00_msas__25fcc031.json",
+        "rows": 955,
+        "sha256": "25fcc031746de0d0ec5bdc6f5e9f1684f6a00de072b4419f4ae7a1e1faa332ac",
+        "years": [
+          2010
+        ],
+        "year_ranges": "2010"
+      },
+      "00_msas__99c565d0": {
+        "path": "00_msas__99c565d0.json",
+        "rows": 955,
+        "sha256": "99c565d0fd2d9f80545a2d7d5d5211b6b246fdd1fd24be4f7418026db5e19aee",
+        "years": [
+          2011,
+          2012
+        ],
+        "year_ranges": "2011-2012"
+      },
+      "00_msas__d7edb2f3": {
+        "path": "00_msas__d7edb2f3.json",
+        "rows": 929,
+        "sha256": "d7edb2f3b7e08eabfc5550fd1df07f72822460b33754e712edb8653e2b923d56",
+        "years": [
+          2013,
+          2014,
+          2015
+        ],
+        "year_ranges": "2013-2015"
+      },
+      "00_msas__40806d52": {
+        "path": "00_msas__40806d52.json",
+        "rows": 945,
+        "sha256": "40806d5278dde64e417f113448a4b8e4c20f493469c9f9081fb7a9b853e64aa9",
+        "years": [
+          2016,
+          2017
+        ],
+        "year_ranges": "2016-2017"
+      },
+      "00_msas__09aa625a": {
+        "path": "00_msas__09aa625a.json",
+        "rows": 945,
+        "sha256": "09aa625a5eda370e080f41daac39a0f9cd8ae5abaac96ce74963211c3c0a633f",
+        "years": [
+          2018
+        ],
+        "year_ranges": "2018"
+      },
+      "00_msas__bee7d537": {
+        "path": "00_msas__bee7d537.json",
+        "rows": 938,
+        "sha256": "bee7d537b5e554e55993f2740816059c34aa0a091725d934b8a2aab26d86a81c",
+        "years": [
+          2019
+        ],
+        "year_ranges": "2019"
+      },
+      "00_msas__22bdf035": {
+        "path": "00_msas__22bdf035.json",
+        "rows": 939,
+        "sha256": "22bdf0356df442f1b5fe027579726b86da2ff6b8c7df42de26abc757ccf0c702",
+        "years": [
+          2020,
+          2021,
+          2022
+        ],
+        "year_ranges": "2020-2022"
+      },
+      "00_msas__6aafad42": {
+        "path": "00_msas__6aafad42.json",
+        "rows": 935,
+        "sha256": "6aafad42f09b4cc7d3d317b8e61a3743b3942a26da470b2f584d96db78fae4ee",
+        "years": [
+          2023
+        ],
+        "year_ranges": "2023"
+      }
+    },
+    "00_regions": {
+      "00_regions__ec50ae7b": {
+        "path": "00_regions__ec50ae7b.json",
+        "rows": 4,
+        "sha256": "ec50ae7b13d750ad98cb8a834ad51c3ab3f3ba6491442cddee856708c39aaf89",
+        "years": [
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023
+        ],
+        "year_ranges": "2009-2023"
+      }
+    },
+    "00_urban_areas": {
+      "00_urban_areas__3971a972": {
+        "path": "00_urban_areas__3971a972.json",
+        "rows": 3625,
+        "sha256": "3971a9729b44b2c24c48370bdadc66e2a788f6a13a3ee03391fee65954bab734",
+        "years": [
+          2009
+        ],
+        "year_ranges": "2009"
+      },
+      "00_urban_areas__f8f2e831": {
+        "path": "00_urban_areas__f8f2e831.json",
+        "rows": 3625,
+        "sha256": "f8f2e83144b2eea399068556b1723b7e7eccbc8eeb09f99e36c5f308aad748ee",
+        "years": [
+          2010
+        ],
+        "year_ranges": "2010"
+      },
+      "00_urban_areas__264328b9": {
+        "path": "00_urban_areas__264328b9.json",
+        "rows": 3625,
+        "sha256": "264328b91e7281e5b727fe8aa142e5b24e1ac07e05bfd0c54c1389c027a2b159",
+        "years": [
+          2011
+        ],
+        "year_ranges": "2011"
+      },
+      "00_urban_areas__4ca8bd70": {
+        "path": "00_urban_areas__4ca8bd70.json",
+        "rows": 3592,
+        "sha256": "4ca8bd70f7d75a3399261af85906e6bdcdcc9253e8273e0e7d0600477d957859",
+        "years": [
+          2012
+        ],
+        "year_ranges": "2012"
+      },
+      "00_urban_areas__c266af38": {
+        "path": "00_urban_areas__c266af38.json",
+        "rows": 3592,
+        "sha256": "c266af38f7132e26f9621c2d413783967604a2f52874000bf54cc18e4c413530",
+        "years": [
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021
+        ],
+        "year_ranges": "2013-2021"
+      },
+      "00_urban_areas__a4adc1a3": {
+        "path": "00_urban_areas__a4adc1a3.json",
+        "rows": 2637,
+        "sha256": "a4adc1a3279b4beae1432fad8ee19ad3c17b792b4db113e41d605f670dbd5581",
+        "years": [
+          2022,
+          2023
+        ],
+        "year_ranges": "2022-2023"
+      }
+    },
+    "00_zctas_zips": {
+      "00_zctas_zips__b98e5d8f": {
+        "path": "00_zctas_zips__b98e5d8f.json",
+        "rows": 33120,
+        "sha256": "b98e5d8f872bfdc38c1060c9f458c599e375ad05e88b921b263efde89907df8a",
+        "years": [
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020
+        ],
+        "year_ranges": "2011-2020"
+      },
+      "00_zctas_zips__3ad87e44": {
+        "path": "00_zctas_zips__3ad87e44.json",
+        "rows": 33774,
+        "sha256": "3ad87e447c8576bfecb59de48489e97ae57a1538147ea776f017ba927bd8b548",
+        "years": [
+          2021,
+          2022
+        ],
+        "year_ranges": "2021-2022"
+      },
+      "00_zctas_zips__44a69618": {
+        "path": "00_zctas_zips__44a69618.json",
+        "rows": 33772,
+        "sha256": "44a69618c0c87f4da606dd810a8a0978bd8e8c535911ef659d2a0496ecc45711",
+        "years": [
+          2023
+        ],
+        "year_ranges": "2023"
+      }
+    },
+    "01_congressional_districts": {
+      "01_congressional_districts__30a8b71f": {
+        "path": "01_congressional_districts__30a8b71f.json",
+        "rows": 437,
+        "sha256": "30a8b71fa2546bb5409a66ef3bc08485a91adfcaf7e3e1242e576931c0cd11d1",
+        "years": [
+          2009,
+          2010
+        ],
+        "year_ranges": "2009-2010"
+      },
+      "01_congressional_districts__bb767ba8": {
+        "path": "01_congressional_districts__bb767ba8.json",
+        "rows": 437,
+        "sha256": "bb767ba8b5c734b096323773750273d13002fc7af07981457491f54a72df4b41",
+        "years": [
+          2011
+        ],
+        "year_ranges": "2011"
+      },
+      "01_congressional_districts__b471bace": {
+        "path": "01_congressional_districts__b471bace.json",
+        "rows": 437,
+        "sha256": "b471bacef77512cfaca93adf3210f9a4982cdc2bb30de85c9504380342775e4b",
+        "years": [
+          2012,
+          2013
+        ],
+        "year_ranges": "2012-2013"
+      },
+      "01_congressional_districts__fd12ec0c": {
+        "path": "01_congressional_districts__fd12ec0c.json",
+        "rows": 437,
+        "sha256": "fd12ec0c3a9a9b864294b805da9c2f02b64caccc34786ae0da47f2a5d2f8a0d1",
+        "years": [
+          2014,
+          2015
+        ],
+        "year_ranges": "2014-2015"
+      },
+      "01_congressional_districts__34c7dc0a": {
+        "path": "01_congressional_districts__34c7dc0a.json",
+        "rows": 437,
+        "sha256": "34c7dc0a1cf8a1b89076a98b0f776e7a4cfa579611bb75394a617101325814d1",
+        "years": [
+          2016,
+          2017
+        ],
+        "year_ranges": "2016-2017"
+      },
+      "01_congressional_districts__3d7a69a6": {
+        "path": "01_congressional_districts__3d7a69a6.json",
+        "rows": 440,
+        "sha256": "3d7a69a6838b98a1f6f88b0121e4c3075ad8d6a22a3b0c1ab33446a673b8b404",
+        "years": [
+          2018,
+          2019,
+          2020,
+          2021
+        ],
+        "year_ranges": "2018-2021"
+      },
+      "01_congressional_districts__4c29a199": {
+        "path": "01_congressional_districts__4c29a199.json",
+        "rows": 440,
+        "sha256": "4c29a19973a7f0fbc26072fd070adf634db65c4ad4f04e39d51b2047e3cfd9f1",
+        "years": [
+          2022,
+          2023
+        ],
+        "year_ranges": "2022-2023"
+      }
+    },
+    "01_counties": {
+      "01_counties__1f8df553": {
+        "path": "01_counties__1f8df553.json",
+        "rows": 3221,
+        "sha256": "1f8df553389eab36b7926f12b0ee42e24815ff66d76c20916d23673546abf384",
+        "years": [
+          2009,
+          2010
+        ],
+        "year_ranges": "2009-2010"
+      },
+      "01_counties__356f3187": {
+        "path": "01_counties__356f3187.json",
+        "rows": 3221,
+        "sha256": "356f3187159912166dfb59bd7ebe0fbde6efbe19769f858c9e092f776d776c64",
+        "years": [
+          2011
+        ],
+        "year_ranges": "2011"
+      },
+      "01_counties__2d388cd1": {
+        "path": "01_counties__2d388cd1.json",
+        "rows": 3221,
+        "sha256": "2d388cd1c120cfa023669b5984f63a67995f95a0972b4dff89b2e3df295fe21e",
+        "years": [
+          2012,
+          2013
+        ],
+        "year_ranges": "2012-2013"
+      },
+      "01_counties__012d68c2": {
+        "path": "01_counties__012d68c2.json",
+        "rows": 3220,
+        "sha256": "012d68c23e9fa8bf9aa5bd9083e72a54f89a69e6e318a2d0c145539d1e2cc302",
+        "years": [
+          2014
+        ],
+        "year_ranges": "2014"
+      },
+      "01_counties__2ee9e5c6": {
+        "path": "01_counties__2ee9e5c6.json",
+        "rows": 3220,
+        "sha256": "2ee9e5c62442f4baee6a144ef350813f22c3c1b9ca7268accb8a0fcf7a7d064a",
+        "years": [
+          2015,
+          2016,
+          2017,
+          2018,
+          2019
+        ],
+        "year_ranges": "2015-2019"
+      },
+      "01_counties__8a07cbc0": {
+        "path": "01_counties__8a07cbc0.json",
+        "rows": 3221,
+        "sha256": "8a07cbc071797e704710b1b181453f455ccf81494d8989e098447ee17cb1672b",
+        "years": [
+          2020,
+          2021
+        ],
+        "year_ranges": "2020-2021"
+      },
+      "01_counties__73fc2543": {
+        "path": "01_counties__73fc2543.json",
+        "rows": 3222,
+        "sha256": "73fc2543516ac1a9d708cfed7516a87a17e9e25d51240c76502abd22859a73fb",
+        "years": [
+          2022,
+          2023
+        ],
+        "year_ranges": "2022-2023"
+      }
+    },
+    "01_county_subdivisions": {
+      "01_county_subdivisions__779c4aaf": {
+        "path": "01_county_subdivisions__779c4aaf.json",
+        "rows": 36646,
+        "sha256": "779c4aafb15efd67ca4a0dd8ab215e48053f8d0fd21ea462df0f187b62d8aecd",
+        "years": [
+          2009
+        ],
+        "year_ranges": "2009"
+      },
+      "01_county_subdivisions__acf15728": {
+        "path": "01_county_subdivisions__acf15728.json",
+        "rows": 36642,
+        "sha256": "acf15728ae7185cbcd0d543e0b131a1e55b3d6987e74e5224fb6a9933f4a1837",
+        "years": [
+          2010
+        ],
+        "year_ranges": "2010"
+      },
+      "01_county_subdivisions__4737c25a": {
+        "path": "01_county_subdivisions__4737c25a.json",
+        "rows": 36644,
+        "sha256": "4737c25a28f770da6b66457b745493d7b01dbaa31c5bca5cc3f1f33881ee21d0",
+        "years": [
+          2011
+        ],
+        "year_ranges": "2011"
+      },
+      "01_county_subdivisions__573185fd": {
+        "path": "01_county_subdivisions__573185fd.json",
+        "rows": 36635,
+        "sha256": "573185fd39bd88d648462f61e15667bfab5d5761fed4c8e7596c03bb68497912",
+        "years": [
+          2012
+        ],
+        "year_ranges": "2012"
+      },
+      "01_county_subdivisions__c78ca6cb": {
+        "path": "01_county_subdivisions__c78ca6cb.json",
+        "rows": 36635,
+        "sha256": "c78ca6cb002f7b8971181bb23e78e3f7c9c0f836510edc744b2bb84c7758e5cb",
+        "years": [
+          2013
+        ],
+        "year_ranges": "2013"
+      },
+      "01_county_subdivisions__530e45e0": {
+        "path": "01_county_subdivisions__530e45e0.json",
+        "rows": 36628,
+        "sha256": "530e45e0bf7cde9769a7c57a44b3a22f159626170c4b4b618ec21b06aa79c7f2",
+        "years": [
+          2014
+        ],
+        "year_ranges": "2014"
+      },
+      "01_county_subdivisions__8893022b": {
+        "path": "01_county_subdivisions__8893022b.json",
+        "rows": 36631,
+        "sha256": "8893022bcdd47967452739fb0965e3924e6e69d438ca7046e5103ab097fa950c",
+        "years": [
+          2015
+        ],
+        "year_ranges": "2015"
+      },
+      "01_county_subdivisions__a982f4d2": {
+        "path": "01_county_subdivisions__a982f4d2.json",
+        "rows": 36635,
+        "sha256": "a982f4d206cb4699bd7f00892a14c8883056064cd6f9cb00652bc4ffcd97a4b2",
+        "years": [
+          2016
+        ],
+        "year_ranges": "2016"
+      },
+      "01_county_subdivisions__d78cdfa2": {
+        "path": "01_county_subdivisions__d78cdfa2.json",
+        "rows": 36631,
+        "sha256": "d78cdfa20fbfe7a11625c5bdab701b152a83a6d510bb6f2c3d0a3cdb1ee3b73c",
+        "years": [
+          2017
+        ],
+        "year_ranges": "2017"
+      },
+      "01_county_subdivisions__d4631aba": {
+        "path": "01_county_subdivisions__d4631aba.json",
+        "rows": 36630,
+        "sha256": "d4631abacd974484f9d14f6a6a0285cae275bcc557db6e661f2eb416b468cf37",
+        "years": [
+          2018
+        ],
+        "year_ranges": "2018"
+      },
+      "01_county_subdivisions__94c89d68": {
+        "path": "01_county_subdivisions__94c89d68.json",
+        "rows": 36622,
+        "sha256": "94c89d68495c3e46ea059c9bedefed05c13c0adea81c05f3dcadff8b3669bb5f",
+        "years": [
+          2019
+        ],
+        "year_ranges": "2019"
+      },
+      "01_county_subdivisions__028b1c80": {
+        "path": "01_county_subdivisions__028b1c80.json",
+        "rows": 36568,
+        "sha256": "028b1c800cd84a95c4f78b9ecafcd96f5910000b83f038279b5d3ba8cf607828",
+        "years": [
+          2020
+        ],
+        "year_ranges": "2020"
+      },
+      "01_county_subdivisions__b97316f5": {
+        "path": "01_county_subdivisions__b97316f5.json",
+        "rows": 36567,
+        "sha256": "b97316f5c31efde2d38592c0abade6f8c252327b1b111ac6c6904be11331d5ae",
+        "years": [
+          2021
+        ],
+        "year_ranges": "2021"
+      },
+      "01_county_subdivisions__21ba7b8e": {
+        "path": "01_county_subdivisions__21ba7b8e.json",
+        "rows": 36529,
+        "sha256": "21ba7b8eb0890ce11181b5706eab14e8ed2cc9aae2460d582e39a9e0d039062a",
+        "years": [
+          2022
+        ],
+        "year_ranges": "2022"
+      },
+      "01_county_subdivisions__223194a3": {
+        "path": "01_county_subdivisions__223194a3.json",
+        "rows": 36434,
+        "sha256": "223194a37b4afbe6faa7624f3b614965c68cfc1fe2722a611813c5889a91c3c9",
+        "years": [
+          2023
+        ],
+        "year_ranges": "2023"
+      }
+    },
+    "01_places": {
+      "01_places__cdb8dc2e": {
+        "path": "01_places__cdb8dc2e.json",
+        "rows": 25302,
+        "sha256": "cdb8dc2eaefa7877b0705a372a6e69780bdbb3f37468b29a18d32afede66b17b",
+        "years": [
+          2009
+        ],
+        "year_ranges": "2009"
+      },
+      "01_places__1644bf13": {
+        "path": "01_places__1644bf13.json",
+        "rows": 29514,
+        "sha256": "1644bf131f7be0488c1f622592d17c622c9ffeabf1d563ce4fad602db1cbbabb",
+        "years": [
+          2010
+        ],
+        "year_ranges": "2010"
+      },
+      "01_places__a03a5d8c": {
+        "path": "01_places__a03a5d8c.json",
+        "rows": 29517,
+        "sha256": "a03a5d8c02dcb3ab583dd0695a5e37e3da46a5b89d498636cf4160570364d762",
+        "years": [
+          2011
+        ],
+        "year_ranges": "2011"
+      },
+      "01_places__d8ded3bd": {
+        "path": "01_places__d8ded3bd.json",
+        "rows": 29509,
+        "sha256": "d8ded3bdc8f7322f2c4f2f506bae7345d0412d0229466cad88062395b0cb6c81",
+        "years": [
+          2012
+        ],
+        "year_ranges": "2012"
+      },
+      "01_places__5d59858c": {
+        "path": "01_places__5d59858c.json",
+        "rows": 29509,
+        "sha256": "5d59858c13c2f8e5ff2b45f3b677248149cbc165094347315c73a5208e1d4558",
+        "years": [
+          2013
+        ],
+        "year_ranges": "2013"
+      },
+      "01_places__e9645571": {
+        "path": "01_places__e9645571.json",
+        "rows": 29549,
+        "sha256": "e9645571deb4dc79b2fc2ee745a44477fbd6edb71371fc747a63df2b2f7c825f",
+        "years": [
+          2014
+        ],
+        "year_ranges": "2014"
+      },
+      "01_places__5f19bd00": {
+        "path": "01_places__5f19bd00.json",
+        "rows": 29574,
+        "sha256": "5f19bd00e28f75e02bbbf6c5af5d018d7dfe8e5bf6020b374703b6bb1db4b003",
+        "years": [
+          2015
+        ],
+        "year_ranges": "2015"
+      },
+      "01_places__5ce3513f": {
+        "path": "01_places__5ce3513f.json",
+        "rows": 29574,
+        "sha256": "5ce3513fabc8533e449ba136e7963b3796b5a3343eb9a93bf1dad22344e58cb5",
+        "years": [
+          2016
+        ],
+        "year_ranges": "2016"
+      },
+      "01_places__3506e4d4": {
+        "path": "01_places__3506e4d4.json",
+        "rows": 29576,
+        "sha256": "3506e4d411e220caab8a8580be80c4c5780ef4846c1eebb736cba65a70275856",
+        "years": [
+          2017
+        ],
+        "year_ranges": "2017"
+      },
+      "01_places__808bef6f": {
+        "path": "01_places__808bef6f.json",
+        "rows": 29573,
+        "sha256": "808bef6f0abf550223b8c3b63036c6f02e76f3565a416959b08d894535323e39",
+        "years": [
+          2018
+        ],
+        "year_ranges": "2018"
+      },
+      "01_places__46000342": {
+        "path": "01_places__46000342.json",
+        "rows": 29573,
+        "sha256": "46000342008d8ed3bd44fc16072d1a52bddd358a691278f2db8d9ff590b7cf0f",
+        "years": [
+          2019
+        ],
+        "year_ranges": "2019"
+      },
+      "01_places__fb37e292": {
+        "path": "01_places__fb37e292.json",
+        "rows": 31908,
+        "sha256": "fb37e292a54c7215edbf23356b5150a1e87f879df925c217bda3ca0e852437c5",
+        "years": [
+          2020
+        ],
+        "year_ranges": "2020"
+      },
+      "01_places__b682e7a2": {
+        "path": "01_places__b682e7a2.json",
+        "rows": 31908,
+        "sha256": "b682e7a27959f2a35819832d51ada1842aa33a4070ad3ff9fcbcec53d0b05330",
+        "years": [
+          2021
+        ],
+        "year_ranges": "2021"
+      },
+      "01_places__031abfed": {
+        "path": "01_places__031abfed.json",
+        "rows": 32186,
+        "sha256": "031abfed03aaed68e78dc7a107e466dd91dae326d40faddac95d5a43aaf35987",
+        "years": [
+          2022
+        ],
+        "year_ranges": "2022"
+      },
+      "01_places__7463de29": {
+        "path": "01_places__7463de29.json",
+        "rows": 32325,
+        "sha256": "7463de294e4952fabfde83197c009af29261e16fe73e1d8939da57ded221a1f4",
+        "years": [
+          2023
+        ],
+        "year_ranges": "2023"
+      }
+    },
+    "01_pumas": {
+      "01_pumas__74a34331": {
+        "path": "01_pumas__74a34331.json",
+        "rows": 2101,
+        "sha256": "74a34331326c7ff790bd16111278c58124a0dafd27ba70bbff6e6e66fedf8beb",
+        "years": [
+          2009,
+          2010
+        ],
+        "year_ranges": "2009-2010"
+      },
+      "01_pumas__a6534f88": {
+        "path": "01_pumas__a6534f88.json",
+        "rows": 2101,
+        "sha256": "a6534f880da6612e030136675fc601d577743c075d5d8cef572cfb6cb3b90ed2",
+        "years": [
+          2011
+        ],
+        "year_ranges": "2011"
+      },
+      "01_pumas__5e38fe09": {
+        "path": "01_pumas__5e38fe09.json",
+        "rows": 2378,
+        "sha256": "5e38fe094d22c5dd48322663c94ddf26146c427d1562329946ae04654815ff2f",
+        "years": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021
+        ],
+        "year_ranges": "2012-2021"
+      },
+      "01_pumas__2b2a97c5": {
+        "path": "01_pumas__2b2a97c5.json",
+        "rows": 2486,
+        "sha256": "2b2a97c5d6babdae76790932c1db2bbb0a3af3f1ee7c9c4eb442ea27d43d06b2",
+        "years": [
+          2022,
+          2023
+        ],
+        "year_ranges": "2022-2023"
+      }
+    },
+    "01_school_dists._elem.": {
+      "01_school_dists._elem.__4c2e9803": {
+        "path": "01_school_dists._elem.__4c2e9803.json",
+        "rows": 2379,
+        "sha256": "4c2e9803b564442303990f0810e36fe6dae0455db001e2a1432eb975fdb8b361",
+        "years": [
+          2009
+        ],
+        "year_ranges": "2009"
+      },
+      "01_school_dists._elem.__da4c623f": {
+        "path": "01_school_dists._elem.__da4c623f.json",
+        "rows": 2328,
+        "sha256": "da4c623febe3df817c62bff58d0971df92227648b38218e4c23d5f7c093f4cfb",
+        "years": [
+          2010,
+          2011
+        ],
+        "year_ranges": "2010-2011"
+      },
+      "01_school_dists._elem.__a3edf37e": {
+        "path": "01_school_dists._elem.__a3edf37e.json",
+        "rows": 2204,
+        "sha256": "a3edf37eec13c7c22e06640734d2399a5b9af2c8c2bfff210e06a24f963998f6",
+        "years": [
+          2012
+        ],
+        "year_ranges": "2012"
+      },
+      "01_school_dists._elem.__ff77729c": {
+        "path": "01_school_dists._elem.__ff77729c.json",
+        "rows": 2204,
+        "sha256": "ff77729c62ab595d8161e950eebb962d2c696957f4910afb93676c7063f5ed21",
+        "years": [
+          2013
+        ],
+        "year_ranges": "2013"
+      },
+      "01_school_dists._elem.__25b73c07": {
+        "path": "01_school_dists._elem.__25b73c07.json",
+        "rows": 2181,
+        "sha256": "25b73c0753f44094f30c820b46d4c3290fa1f70bdcfb32e0a56a4200904057d0",
+        "years": [
+          2014,
+          2015
+        ],
+        "year_ranges": "2014-2015"
+      },
+      "01_school_dists._elem.__a21146ee": {
+        "path": "01_school_dists._elem.__a21146ee.json",
+        "rows": 1995,
+        "sha256": "a21146eee801b1b973519d54117ab275d2af86454d683077044440c56151aaaf",
+        "years": [
+          2016,
+          2017
+        ],
+        "year_ranges": "2016-2017"
+      },
+      "01_school_dists._elem.__d942e65b": {
+        "path": "01_school_dists._elem.__d942e65b.json",
+        "rows": 1985,
+        "sha256": "d942e65bd6dc2e5bc5e57b4d21e6c086c1bb9190ed0aa9609d61f658d10872fb",
+        "years": [
+          2018
+        ],
+        "year_ranges": "2018"
+      },
+      "01_school_dists._elem.__eccf11a6": {
+        "path": "01_school_dists._elem.__eccf11a6.json",
+        "rows": 1973,
+        "sha256": "eccf11a62e15da637ad4d4654f66962efe21acdabc6aa388093b92f910b74556",
+        "years": [
+          2019
+        ],
+        "year_ranges": "2019"
+      },
+      "01_school_dists._elem.__31d540ad": {
+        "path": "01_school_dists._elem.__31d540ad.json",
+        "rows": 1971,
+        "sha256": "31d540ad5d819c67d624547c88796c574c4ac74120b1bfaa37db1283cab99a05",
+        "years": [
+          2020
+        ],
+        "year_ranges": "2020"
+      },
+      "01_school_dists._elem.__bdf446a7": {
+        "path": "01_school_dists._elem.__bdf446a7.json",
+        "rows": 1969,
+        "sha256": "bdf446a7f7b9d469a6b9f4decead10b38c6132e62bc14b4da6bd92c55d9cf6f7",
+        "years": [
+          2021
+        ],
+        "year_ranges": "2021"
+      },
+      "01_school_dists._elem.__35e91dc6": {
+        "path": "01_school_dists._elem.__35e91dc6.json",
+        "rows": 1985,
+        "sha256": "35e91dc6fb1164352189947503f046eb6f61b09c34a3e61fbb0c295fd4c5bc08",
+        "years": [
+          2022
+        ],
+        "year_ranges": "2022"
+      },
+      "01_school_dists._elem.__f11a275a": {
+        "path": "01_school_dists._elem.__f11a275a.json",
+        "rows": 1983,
+        "sha256": "f11a275accf20ef4295b6fa6df393e27ecee158a72f611df5748ec8fb2bc1c96",
+        "years": [
+          2023
+        ],
+        "year_ranges": "2023"
+      }
+    },
+    "01_school_dists._sec.": {
+      "01_school_dists._sec.__bb123876": {
+        "path": "01_school_dists._sec.__bb123876.json",
+        "rows": 532,
+        "sha256": "bb1238765f467303ff9ee5c43d06ea7e2b21f04f89fddca0bb7fa59628594da2",
+        "years": [
+          2009
+        ],
+        "year_ranges": "2009"
+      },
+      "01_school_dists._sec.__0ba5ffa0": {
+        "path": "01_school_dists._sec.__0ba5ffa0.json",
+        "rows": 533,
+        "sha256": "0ba5ffa0d91ac9b7c4fbeaad9097070d3e470293a44155733f2df4792710c907",
+        "years": [
+          2010,
+          2011
+        ],
+        "year_ranges": "2010-2011"
+      },
+      "01_school_dists._sec.__926909e7": {
+        "path": "01_school_dists._sec.__926909e7.json",
+        "rows": 540,
+        "sha256": "926909e7d760b62698f8efc9c28fe5e90a5a1f192b01f5ca348bf7839c8ea125",
+        "years": [
+          2012
+        ],
+        "year_ranges": "2012"
+      },
+      "01_school_dists._sec.__5109cbce": {
+        "path": "01_school_dists._sec.__5109cbce.json",
+        "rows": 540,
+        "sha256": "5109cbce6292cd550eb92332f5be64e4422c51175eb882aa8490abbfde7e38cb",
+        "years": [
+          2013
+        ],
+        "year_ranges": "2013"
+      },
+      "01_school_dists._sec.__3ba47daa": {
+        "path": "01_school_dists._sec.__3ba47daa.json",
+        "rows": 538,
+        "sha256": "3ba47daa7a9761f9aba405e5ba69473a33a2b24a0e0186a26232fbe6465f3cf8",
+        "years": [
+          2014,
+          2015
+        ],
+        "year_ranges": "2014-2015"
+      },
+      "01_school_dists._sec.__ba8b2e36": {
+        "path": "01_school_dists._sec.__ba8b2e36.json",
+        "rows": 509,
+        "sha256": "ba8b2e3661042766e1077b09914ed078e4e754b9061c08c061340ee3d0c827fc",
+        "years": [
+          2016,
+          2017
+        ],
+        "year_ranges": "2016-2017"
+      },
+      "01_school_dists._sec.__e96ace7e": {
+        "path": "01_school_dists._sec.__e96ace7e.json",
+        "rows": 507,
+        "sha256": "e96ace7e6dda6eb1b3c385b6338e6161ca4af0351b2e656c50fa49f908de9f3d",
+        "years": [
+          2018
+        ],
+        "year_ranges": "2018"
+      },
+      "01_school_dists._sec.__cbe6af9b": {
+        "path": "01_school_dists._sec.__cbe6af9b.json",
+        "rows": 502,
+        "sha256": "cbe6af9be849147990be04c4ae401934ec866b02e4d32ef88ce585ea30c0553e",
+        "years": [
+          2019
+        ],
+        "year_ranges": "2019"
+      },
+      "01_school_dists._sec.__afbc4a71": {
+        "path": "01_school_dists._sec.__afbc4a71.json",
+        "rows": 493,
+        "sha256": "afbc4a711dd7317125ab9cfc3db235469e19c8288b329286a99f085939f56745",
+        "years": [
+          2020
+        ],
+        "year_ranges": "2020"
+      },
+      "01_school_dists._sec.__396364ad": {
+        "path": "01_school_dists._sec.__396364ad.json",
+        "rows": 489,
+        "sha256": "396364ad49c71bf759f3df2f915d5cfda4634b6a80f58b44afbbe8f729343523",
+        "years": [
+          2021
+        ],
+        "year_ranges": "2021"
+      },
+      "01_school_dists._sec.__9aee33d4": {
+        "path": "01_school_dists._sec.__9aee33d4.json",
+        "rows": 501,
+        "sha256": "9aee33d46df1c92bc5a7ce7069336dfa46c02192d1b3e436b6e66b1815ed8693",
+        "years": [
+          2022
+        ],
+        "year_ranges": "2022"
+      },
+      "01_school_dists._sec.__fcd4d454": {
+        "path": "01_school_dists._sec.__fcd4d454.json",
+        "rows": 500,
+        "sha256": "fcd4d454b60355120b848547d2ec841891d71d91e79c99e92190d552b57ac671",
+        "years": [
+          2023
+        ],
+        "year_ranges": "2023"
+      }
+    },
+    "01_school_dists._unified": {
+      "01_school_dists._unified__59a8f6b1": {
+        "path": "01_school_dists._unified__59a8f6b1.json",
+        "rows": 10981,
+        "sha256": "59a8f6b15387313855b691cddb2c45d6500148e13ee710699fc1a9f4a22203bb",
+        "years": [
+          2009
+        ],
+        "year_ranges": "2009"
+      },
+      "01_school_dists._unified__f0f598ce": {
+        "path": "01_school_dists._unified__f0f598ce.json",
+        "rows": 10916,
+        "sha256": "f0f598ce33c1009311512bee03a7a04e1c646bf79ec042d888bb5ca952778876",
+        "years": [
+          2010
+        ],
+        "year_ranges": "2010"
+      },
+      "01_school_dists._unified__eb7ef3e5": {
+        "path": "01_school_dists._unified__eb7ef3e5.json",
+        "rows": 10915,
+        "sha256": "eb7ef3e5f4a18feccc0db970a4604325f2f378d35e40d1c51b721c9fa254f29a",
+        "years": [
+          2011
+        ],
+        "year_ranges": "2011"
+      },
+      "01_school_dists._unified__e9fe37f8": {
+        "path": "01_school_dists._unified__e9fe37f8.json",
+        "rows": 10956,
+        "sha256": "e9fe37f823c08913736f0e952b2b23da30f569756aae702367e9adf6b829f66a",
+        "years": [
+          2012
+        ],
+        "year_ranges": "2012"
+      },
+      "01_school_dists._unified__700f692d": {
+        "path": "01_school_dists._unified__700f692d.json",
+        "rows": 10941,
+        "sha256": "700f692dc85f7f2d448aa47e27260051a9b69426a0d89d207b9ec59fd8f7c610",
+        "years": [
+          2013
+        ],
+        "year_ranges": "2013"
+      },
+      "01_school_dists._unified__1dbb7f8e": {
+        "path": "01_school_dists._unified__1dbb7f8e.json",
+        "rows": 10923,
+        "sha256": "1dbb7f8e712fd2057d96f4aac0791a6fbf55b30e8f3586b4e8bcd224320b802e",
+        "years": [
+          2014
+        ],
+        "year_ranges": "2014"
+      },
+      "01_school_dists._unified__d096922a": {
+        "path": "01_school_dists._unified__d096922a.json",
+        "rows": 10923,
+        "sha256": "d096922a88926ac8321b2cb9f38efc38e3b31b6038ccee38786237558dcf0e5a",
+        "years": [
+          2015
+        ],
+        "year_ranges": "2015"
+      },
+      "01_school_dists._unified__3390b664": {
+        "path": "01_school_dists._unified__3390b664.json",
+        "rows": 10902,
+        "sha256": "3390b664b1ea94096b47a875db0118a1a508f4f362ec615d9643f4dcb9fb1985",
+        "years": [
+          2016
+        ],
+        "year_ranges": "2016"
+      },
+      "01_school_dists._unified__3a8b8721": {
+        "path": "01_school_dists._unified__3a8b8721.json",
+        "rows": 10902,
+        "sha256": "3a8b8721cdd3e5a56766d4bdb66aa23f167c47c175eb6bb5519108308b6a25e8",
+        "years": [
+          2017
+        ],
+        "year_ranges": "2017"
+      },
+      "01_school_dists._unified__9428af8e": {
+        "path": "01_school_dists._unified__9428af8e.json",
+        "rows": 10897,
+        "sha256": "9428af8e7f84e6f3c31ba83f62942234c036190352286965037700a0e22e3971",
+        "years": [
+          2018
+        ],
+        "year_ranges": "2018"
+      },
+      "01_school_dists._unified__6ebe5c22": {
+        "path": "01_school_dists._unified__6ebe5c22.json",
+        "rows": 10893,
+        "sha256": "6ebe5c227f5c646ec0fd7be0e68c7a84db900e3c0b5ca47e28a9566c85a2da6b",
+        "years": [
+          2019
+        ],
+        "year_ranges": "2019"
+      },
+      "01_school_dists._unified__90d4924f": {
+        "path": "01_school_dists._unified__90d4924f.json",
+        "rows": 10896,
+        "sha256": "90d4924f942d1d6dd0cfa5e4468d247dbf7addeb01bb5d3e00840faca976cddf",
+        "years": [
+          2020
+        ],
+        "year_ranges": "2020"
+      },
+      "01_school_dists._unified__56ead9b9": {
+        "path": "01_school_dists._unified__56ead9b9.json",
+        "rows": 10889,
+        "sha256": "56ead9b9b81e6f15bb6a52ec9e7157b33bd165b84f503d489ab3b0250a1da30d",
+        "years": [
+          2021
+        ],
+        "year_ranges": "2021"
+      },
+      "01_school_dists._unified__11c43a04": {
+        "path": "01_school_dists._unified__11c43a04.json",
+        "rows": 10913,
+        "sha256": "11c43a04adbc7846115f161f05e552966bef3bddb8657c16aab47e99844f5542",
+        "years": [
+          2022
+        ],
+        "year_ranges": "2022"
+      },
+      "01_school_dists._unified__fa8acf5e": {
+        "path": "01_school_dists._unified__fa8acf5e.json",
+        "rows": 10904,
+        "sha256": "fa8acf5e90b2a470b6d7e771ffd10da19a763ce64ad8268e6389dec997c16648",
+        "years": [
+          2023
+        ],
+        "year_ranges": "2023"
+      }
+    },
+    "01_state_leg._lower": {
+      "01_state_leg._lower__7ab29d7c": {
+        "path": "01_state_leg._lower__7ab29d7c.json",
+        "rows": 4791,
+        "sha256": "7ab29d7c8599f4850e46de0b4821afac0fa3b84962dc11a74e9136f1166cfdb5",
+        "years": [
+          2009
+        ],
+        "year_ranges": "2009"
+      },
+      "01_state_leg._lower__50156d11": {
+        "path": "01_state_leg._lower__50156d11.json",
+        "rows": 4786,
+        "sha256": "50156d11f79f1f85e99e52a0c1e345feffc8c44993718a6d8ad198c104c7b9af",
+        "years": [
+          2010,
+          2011
+        ],
+        "year_ranges": "2010-2011"
+      },
+      "01_state_leg._lower__13e9a165": {
+        "path": "01_state_leg._lower__13e9a165.json",
+        "rows": 4825,
+        "sha256": "13e9a165d9e2319cd159f202650a013e4814a676cd6b337b4185885534a4ea34",
+        "years": [
+          2012,
+          2013
+        ],
+        "year_ranges": "2012-2013"
+      },
+      "01_state_leg._lower__59a261f8": {
+        "path": "01_state_leg._lower__59a261f8.json",
+        "rows": 4825,
+        "sha256": "59a261f8b45616d16a76ca6ec71a81d81277b7a188c6f499fd47d8ee184b888b",
+        "years": [
+          2014,
+          2015
+        ],
+        "year_ranges": "2014-2015"
+      },
+      "01_state_leg._lower__dcaec98d": {
+        "path": "01_state_leg._lower__dcaec98d.json",
+        "rows": 4825,
+        "sha256": "dcaec98dfeed9c77d406e6bddd984fb094e89f3add324f2544b67ad0253df1d9",
+        "years": [
+          2016,
+          2017
+        ],
+        "year_ranges": "2016-2017"
+      },
+      "01_state_leg._lower__f2e28e55": {
+        "path": "01_state_leg._lower__f2e28e55.json",
+        "rows": 4833,
+        "sha256": "f2e28e55ab87fefe9259a302111c9e6b8169f86cad6ef604d175fd3482049c8b",
+        "years": [
+          2018,
+          2019
+        ],
+        "year_ranges": "2018-2019"
+      },
+      "01_state_leg._lower__d6173421": {
+        "path": "01_state_leg._lower__d6173421.json",
+        "rows": 4833,
+        "sha256": "d6173421f83f4bed06ca292894593a3394e88899fecbe00babcbe34beefd46c9",
+        "years": [
+          2020,
+          2021
+        ],
+        "year_ranges": "2020-2021"
+      },
+      "01_state_leg._lower__37ee4db3": {
+        "path": "01_state_leg._lower__37ee4db3.json",
+        "rows": 4880,
+        "sha256": "37ee4db36a518a65913c122f5982e6dbe784300e99c2777f6155050b09a36108",
+        "years": [
+          2022
+        ],
+        "year_ranges": "2022"
+      },
+      "01_state_leg._lower__80b15b76": {
+        "path": "01_state_leg._lower__80b15b76.json",
+        "rows": 4880,
+        "sha256": "80b15b766d57013b0f23b9844f57202e7295d0b1a4eac6cfe6939cfca8e4e27f",
+        "years": [
+          2023
+        ],
+        "year_ranges": "2023"
+      }
+    },
+    "01_state_leg._upper": {
+      "01_state_leg._upper__a45f1dfe": {
+        "path": "01_state_leg._upper__a45f1dfe.json",
+        "rows": 1983,
+        "sha256": "a45f1dfea7c3daa9bb9ea9cc02690714d139ab5113e7d71a7be42a93bd62891a",
+        "years": [
+          2009
+        ],
+        "year_ranges": "2009"
+      },
+      "01_state_leg._upper__8ef4447c": {
+        "path": "01_state_leg._upper__8ef4447c.json",
+        "rows": 1976,
+        "sha256": "8ef4447cad9ff489be44a16510b2eacbb177a8da2a15ce61b915496a23df18dc",
+        "years": [
+          2010,
+          2011
+        ],
+        "year_ranges": "2010-2011"
+      },
+      "01_state_leg._upper__4ab263c4": {
+        "path": "01_state_leg._upper__4ab263c4.json",
+        "rows": 1954,
+        "sha256": "4ab263c4562837769b6d113607ae8ccfeba21e3eb794d81c2ef2ccd1c2f3f86c",
+        "years": [
+          2012,
+          2013
+        ],
+        "year_ranges": "2012-2013"
+      },
+      "01_state_leg._upper__30cfba84": {
+        "path": "01_state_leg._upper__30cfba84.json",
+        "rows": 1954,
+        "sha256": "30cfba84d6d8db7a614312d14c4265ae5e36a8104f3d26dbb6d186ea826c0a95",
+        "years": [
+          2014,
+          2015
+        ],
+        "year_ranges": "2014-2015"
+      },
+      "01_state_leg._upper__4973f529": {
+        "path": "01_state_leg._upper__4973f529.json",
+        "rows": 1954,
+        "sha256": "4973f529d8b576a738bfc9745b393220f68cb6b98789026f8f0c91c00fed024e",
+        "years": [
+          2016,
+          2017
+        ],
+        "year_ranges": "2016-2017"
+      },
+      "01_state_leg._upper__bcd09edf": {
+        "path": "01_state_leg._upper__bcd09edf.json",
+        "rows": 1961,
+        "sha256": "bcd09edfbc96a9c50bb14c4821e820cd11917289def8464fdc5c47f65d4b756d",
+        "years": [
+          2018,
+          2019
+        ],
+        "year_ranges": "2018-2019"
+      },
+      "01_state_leg._upper__52b3be46": {
+        "path": "01_state_leg._upper__52b3be46.json",
+        "rows": 1961,
+        "sha256": "52b3be4615df52308a3425a6e32dd38d1545ea4bd3cb583fd2a717b7f90d4bdc",
+        "years": [
+          2020,
+          2021
+        ],
+        "year_ranges": "2020-2021"
+      },
+      "01_state_leg._upper__6427a4d3": {
+        "path": "01_state_leg._upper__6427a4d3.json",
+        "rows": 1964,
+        "sha256": "6427a4d34af7a120cb3b955a467e5881e9915aa55e8abf45333d48a9607a8019",
+        "years": [
+          2022
+        ],
+        "year_ranges": "2022"
+      },
+      "01_state_leg._upper__74295168": {
+        "path": "01_state_leg._upper__74295168.json",
+        "rows": 1964,
+        "sha256": "7429516876ea955ff9a60ff7e74988dd377bbe81a12205cce85e834708047a75",
+        "years": [
+          2023
+        ],
+        "year_ranges": "2023"
+      }
+    },
+    "02_census_tracts": {
+      "02_census_tracts__d8bc42b2": {
+        "path": "02_census_tracts__d8bc42b2.json",
+        "rows": 66322,
+        "sha256": "d8bc42b2480f49b2eeffe32d3f7b63793877e197e339ad7a6967ee9c14aee114",
+        "years": [
+          2009
+        ],
+        "year_ranges": "2009"
+      },
+      "02_census_tracts__10b70f02": {
+        "path": "02_census_tracts__10b70f02.json",
+        "rows": 74002,
+        "sha256": "10b70f023dfe02eed1c6f0f51221f8ca8d47681addc0b3432912b6b1f782ed5a",
+        "years": [
+          2010
+        ],
+        "year_ranges": "2010"
+      },
+      "02_census_tracts__e848077f": {
+        "path": "02_census_tracts__e848077f.json",
+        "rows": 74001,
+        "sha256": "e848077f346f8fdc9abe772375293d641f0a6343320136759f875d0cb8848a6a",
+        "years": [
+          2011
+        ],
+        "year_ranges": "2011"
+      },
+      "02_census_tracts__8bc97b12": {
+        "path": "02_census_tracts__8bc97b12.json",
+        "rows": 74001,
+        "sha256": "8bc97b12765e956e6293a91e09a6f46e4ecd93e421a612e695eca8adc55de25a",
+        "years": [
+          2012,
+          2013
+        ],
+        "year_ranges": "2012-2013"
+      },
+      "02_census_tracts__ce8f8a9d": {
+        "path": "02_census_tracts__ce8f8a9d.json",
+        "rows": 74001,
+        "sha256": "ce8f8a9d753a12d27cc472be075cf53d2f157795bc3c6c24563af483fb82012a",
+        "years": [
+          2014
+        ],
+        "year_ranges": "2014"
+      },
+      "02_census_tracts__691f5015": {
+        "path": "02_census_tracts__691f5015.json",
+        "rows": 74001,
+        "sha256": "691f5015cd7c5321c63463055339fbee4046ccc8a9184e1038c93f288f4a28fc",
+        "years": [
+          2015,
+          2016,
+          2017,
+          2018,
+          2019
+        ],
+        "year_ranges": "2015-2019"
+      },
+      "02_census_tracts__c734a6fa": {
+        "path": "02_census_tracts__c734a6fa.json",
+        "rows": 85395,
+        "sha256": "c734a6fa5191398d89b77f9c48c737964045f3639706edaad397a3f04db90b32",
+        "years": [
+          2020,
+          2021
+        ],
+        "year_ranges": "2020-2021"
+      },
+      "02_census_tracts__3b488111": {
+        "path": "02_census_tracts__3b488111.json",
+        "rows": 85396,
+        "sha256": "3b48811142d29a0b711f36169e402de468dadb6390f1f1d9a7cdbf735bcb4955",
+        "years": [
+          2022
+        ],
+        "year_ranges": "2022"
+      },
+      "02_census_tracts__706a97dd": {
+        "path": "02_census_tracts__706a97dd.json",
+        "rows": 85381,
+        "sha256": "706a97ddd8de3bd845fc05cb2cee57913d43569fb98a79bfa760adef27d8b301",
+        "years": [
+          2023
+        ],
+        "year_ranges": "2023"
+      }
+    }
+  },
+  "files": {
+    "2009": {
+      "00_aiannh_areas": {
+        "path": "00_aiannh_areas__9e0a46ff.json",
+        "group": "00_aiannh_areas__9e0a46ff"
+      },
+      "00_csas": {
+        "path": "00_csas__352540f1.json",
+        "group": "00_csas__352540f1"
+      },
+      "00_divisions": {
+        "path": "00_divisions__55819ee0.json",
+        "group": "00_divisions__55819ee0"
+      },
+      "00_msas": {
+        "path": "00_msas__ac18b017.json",
+        "group": "00_msas__ac18b017"
+      },
+      "00_regions": {
+        "path": "00_regions__ec50ae7b.json",
+        "group": "00_regions__ec50ae7b"
+      },
+      "00_urban_areas": {
+        "path": "00_urban_areas__3971a972.json",
+        "group": "00_urban_areas__3971a972"
+      },
+      "01_congressional_districts": {
+        "path": "01_congressional_districts__30a8b71f.json",
+        "group": "01_congressional_districts__30a8b71f"
+      },
+      "01_counties": {
+        "path": "01_counties__1f8df553.json",
+        "group": "01_counties__1f8df553"
+      },
+      "01_county_subdivisions": {
+        "path": "01_county_subdivisions__779c4aaf.json",
+        "group": "01_county_subdivisions__779c4aaf"
+      },
+      "01_places": {
+        "path": "01_places__cdb8dc2e.json",
+        "group": "01_places__cdb8dc2e"
+      },
+      "01_pumas": {
+        "path": "01_pumas__74a34331.json",
+        "group": "01_pumas__74a34331"
+      },
+      "01_school_dists._elem.": {
+        "path": "01_school_dists._elem.__4c2e9803.json",
+        "group": "01_school_dists._elem.__4c2e9803"
+      },
+      "01_school_dists._sec.": {
+        "path": "01_school_dists._sec.__bb123876.json",
+        "group": "01_school_dists._sec.__bb123876"
+      },
+      "01_school_dists._unified": {
+        "path": "01_school_dists._unified__59a8f6b1.json",
+        "group": "01_school_dists._unified__59a8f6b1"
+      },
+      "01_state_leg._lower": {
+        "path": "01_state_leg._lower__7ab29d7c.json",
+        "group": "01_state_leg._lower__7ab29d7c"
+      },
+      "01_state_leg._upper": {
+        "path": "01_state_leg._upper__a45f1dfe.json",
+        "group": "01_state_leg._upper__a45f1dfe"
+      },
+      "02_census_tracts": {
+        "path": "02_census_tracts__d8bc42b2.json",
+        "group": "02_census_tracts__d8bc42b2"
+      }
+    },
+    "2010": {
+      "00_aiannh_areas": {
+        "path": "00_aiannh_areas__d4043c70.json",
+        "group": "00_aiannh_areas__d4043c70"
+      },
+      "00_csas": {
+        "path": "00_csas__21568ed6.json",
+        "group": "00_csas__21568ed6"
+      },
+      "00_divisions": {
+        "path": "00_divisions__55819ee0.json",
+        "group": "00_divisions__55819ee0"
+      },
+      "00_msas": {
+        "path": "00_msas__25fcc031.json",
+        "group": "00_msas__25fcc031"
+      },
+      "00_regions": {
+        "path": "00_regions__ec50ae7b.json",
+        "group": "00_regions__ec50ae7b"
+      },
+      "00_urban_areas": {
+        "path": "00_urban_areas__f8f2e831.json",
+        "group": "00_urban_areas__f8f2e831"
+      },
+      "01_congressional_districts": {
+        "path": "01_congressional_districts__30a8b71f.json",
+        "group": "01_congressional_districts__30a8b71f"
+      },
+      "01_counties": {
+        "path": "01_counties__1f8df553.json",
+        "group": "01_counties__1f8df553"
+      },
+      "01_county_subdivisions": {
+        "path": "01_county_subdivisions__acf15728.json",
+        "group": "01_county_subdivisions__acf15728"
+      },
+      "01_places": {
+        "path": "01_places__1644bf13.json",
+        "group": "01_places__1644bf13"
+      },
+      "01_pumas": {
+        "path": "01_pumas__74a34331.json",
+        "group": "01_pumas__74a34331"
+      },
+      "01_school_dists._elem.": {
+        "path": "01_school_dists._elem.__da4c623f.json",
+        "group": "01_school_dists._elem.__da4c623f"
+      },
+      "01_school_dists._sec.": {
+        "path": "01_school_dists._sec.__0ba5ffa0.json",
+        "group": "01_school_dists._sec.__0ba5ffa0"
+      },
+      "01_school_dists._unified": {
+        "path": "01_school_dists._unified__f0f598ce.json",
+        "group": "01_school_dists._unified__f0f598ce"
+      },
+      "01_state_leg._lower": {
+        "path": "01_state_leg._lower__50156d11.json",
+        "group": "01_state_leg._lower__50156d11"
+      },
+      "01_state_leg._upper": {
+        "path": "01_state_leg._upper__8ef4447c.json",
+        "group": "01_state_leg._upper__8ef4447c"
+      },
+      "02_census_tracts": {
+        "path": "02_census_tracts__10b70f02.json",
+        "group": "02_census_tracts__10b70f02"
+      }
+    },
+    "2011": {
+      "00_aiannh_areas": {
+        "path": "00_aiannh_areas__b57ab56d.json",
+        "group": "00_aiannh_areas__b57ab56d"
+      },
+      "00_csas": {
+        "path": "00_csas__430f6948.json",
+        "group": "00_csas__430f6948"
+      },
+      "00_divisions": {
+        "path": "00_divisions__55819ee0.json",
+        "group": "00_divisions__55819ee0"
+      },
+      "00_msas": {
+        "path": "00_msas__99c565d0.json",
+        "group": "00_msas__99c565d0"
+      },
+      "00_regions": {
+        "path": "00_regions__ec50ae7b.json",
+        "group": "00_regions__ec50ae7b"
+      },
+      "00_urban_areas": {
+        "path": "00_urban_areas__264328b9.json",
+        "group": "00_urban_areas__264328b9"
+      },
+      "00_zctas_zips": {
+        "path": "00_zctas_zips__b98e5d8f.json",
+        "group": "00_zctas_zips__b98e5d8f"
+      },
+      "01_congressional_districts": {
+        "path": "01_congressional_districts__bb767ba8.json",
+        "group": "01_congressional_districts__bb767ba8"
+      },
+      "01_counties": {
+        "path": "01_counties__356f3187.json",
+        "group": "01_counties__356f3187"
+      },
+      "01_county_subdivisions": {
+        "path": "01_county_subdivisions__4737c25a.json",
+        "group": "01_county_subdivisions__4737c25a"
+      },
+      "01_places": {
+        "path": "01_places__a03a5d8c.json",
+        "group": "01_places__a03a5d8c"
+      },
+      "01_pumas": {
+        "path": "01_pumas__a6534f88.json",
+        "group": "01_pumas__a6534f88"
+      },
+      "01_school_dists._elem.": {
+        "path": "01_school_dists._elem.__da4c623f.json",
+        "group": "01_school_dists._elem.__da4c623f"
+      },
+      "01_school_dists._sec.": {
+        "path": "01_school_dists._sec.__0ba5ffa0.json",
+        "group": "01_school_dists._sec.__0ba5ffa0"
+      },
+      "01_school_dists._unified": {
+        "path": "01_school_dists._unified__eb7ef3e5.json",
+        "group": "01_school_dists._unified__eb7ef3e5"
+      },
+      "01_state_leg._lower": {
+        "path": "01_state_leg._lower__50156d11.json",
+        "group": "01_state_leg._lower__50156d11"
+      },
+      "01_state_leg._upper": {
+        "path": "01_state_leg._upper__8ef4447c.json",
+        "group": "01_state_leg._upper__8ef4447c"
+      },
+      "02_census_tracts": {
+        "path": "02_census_tracts__e848077f.json",
+        "group": "02_census_tracts__e848077f"
+      }
+    },
+    "2012": {
+      "00_aiannh_areas": {
+        "path": "00_aiannh_areas__e9772044.json",
+        "group": "00_aiannh_areas__e9772044"
+      },
+      "00_csas": {
+        "path": "00_csas__430f6948.json",
+        "group": "00_csas__430f6948"
+      },
+      "00_divisions": {
+        "path": "00_divisions__55819ee0.json",
+        "group": "00_divisions__55819ee0"
+      },
+      "00_msas": {
+        "path": "00_msas__99c565d0.json",
+        "group": "00_msas__99c565d0"
+      },
+      "00_regions": {
+        "path": "00_regions__ec50ae7b.json",
+        "group": "00_regions__ec50ae7b"
+      },
+      "00_urban_areas": {
+        "path": "00_urban_areas__4ca8bd70.json",
+        "group": "00_urban_areas__4ca8bd70"
+      },
+      "00_zctas_zips": {
+        "path": "00_zctas_zips__b98e5d8f.json",
+        "group": "00_zctas_zips__b98e5d8f"
+      },
+      "01_congressional_districts": {
+        "path": "01_congressional_districts__b471bace.json",
+        "group": "01_congressional_districts__b471bace"
+      },
+      "01_counties": {
+        "path": "01_counties__2d388cd1.json",
+        "group": "01_counties__2d388cd1"
+      },
+      "01_county_subdivisions": {
+        "path": "01_county_subdivisions__573185fd.json",
+        "group": "01_county_subdivisions__573185fd"
+      },
+      "01_places": {
+        "path": "01_places__d8ded3bd.json",
+        "group": "01_places__d8ded3bd"
+      },
+      "01_pumas": {
+        "path": "01_pumas__5e38fe09.json",
+        "group": "01_pumas__5e38fe09"
+      },
+      "01_school_dists._elem.": {
+        "path": "01_school_dists._elem.__a3edf37e.json",
+        "group": "01_school_dists._elem.__a3edf37e"
+      },
+      "01_school_dists._sec.": {
+        "path": "01_school_dists._sec.__926909e7.json",
+        "group": "01_school_dists._sec.__926909e7"
+      },
+      "01_school_dists._unified": {
+        "path": "01_school_dists._unified__e9fe37f8.json",
+        "group": "01_school_dists._unified__e9fe37f8"
+      },
+      "01_state_leg._lower": {
+        "path": "01_state_leg._lower__13e9a165.json",
+        "group": "01_state_leg._lower__13e9a165"
+      },
+      "01_state_leg._upper": {
+        "path": "01_state_leg._upper__4ab263c4.json",
+        "group": "01_state_leg._upper__4ab263c4"
+      },
+      "02_census_tracts": {
+        "path": "02_census_tracts__8bc97b12.json",
+        "group": "02_census_tracts__8bc97b12"
+      }
+    },
+    "2013": {
+      "00_aiannh_areas": {
+        "path": "00_aiannh_areas__606a6b2d.json",
+        "group": "00_aiannh_areas__606a6b2d"
+      },
+      "00_csas": {
+        "path": "00_csas__4dd2c996.json",
+        "group": "00_csas__4dd2c996"
+      },
+      "00_divisions": {
+        "path": "00_divisions__55819ee0.json",
+        "group": "00_divisions__55819ee0"
+      },
+      "00_msas": {
+        "path": "00_msas__d7edb2f3.json",
+        "group": "00_msas__d7edb2f3"
+      },
+      "00_regions": {
+        "path": "00_regions__ec50ae7b.json",
+        "group": "00_regions__ec50ae7b"
+      },
+      "00_urban_areas": {
+        "path": "00_urban_areas__c266af38.json",
+        "group": "00_urban_areas__c266af38"
+      },
+      "00_zctas_zips": {
+        "path": "00_zctas_zips__b98e5d8f.json",
+        "group": "00_zctas_zips__b98e5d8f"
+      },
+      "01_congressional_districts": {
+        "path": "01_congressional_districts__b471bace.json",
+        "group": "01_congressional_districts__b471bace"
+      },
+      "01_counties": {
+        "path": "01_counties__2d388cd1.json",
+        "group": "01_counties__2d388cd1"
+      },
+      "01_county_subdivisions": {
+        "path": "01_county_subdivisions__c78ca6cb.json",
+        "group": "01_county_subdivisions__c78ca6cb"
+      },
+      "01_places": {
+        "path": "01_places__5d59858c.json",
+        "group": "01_places__5d59858c"
+      },
+      "01_pumas": {
+        "path": "01_pumas__5e38fe09.json",
+        "group": "01_pumas__5e38fe09"
+      },
+      "01_school_dists._elem.": {
+        "path": "01_school_dists._elem.__ff77729c.json",
+        "group": "01_school_dists._elem.__ff77729c"
+      },
+      "01_school_dists._sec.": {
+        "path": "01_school_dists._sec.__5109cbce.json",
+        "group": "01_school_dists._sec.__5109cbce"
+      },
+      "01_school_dists._unified": {
+        "path": "01_school_dists._unified__700f692d.json",
+        "group": "01_school_dists._unified__700f692d"
+      },
+      "01_state_leg._lower": {
+        "path": "01_state_leg._lower__13e9a165.json",
+        "group": "01_state_leg._lower__13e9a165"
+      },
+      "01_state_leg._upper": {
+        "path": "01_state_leg._upper__4ab263c4.json",
+        "group": "01_state_leg._upper__4ab263c4"
+      },
+      "02_census_tracts": {
+        "path": "02_census_tracts__8bc97b12.json",
+        "group": "02_census_tracts__8bc97b12"
+      }
+    },
+    "2014": {
+      "00_aiannh_areas": {
+        "path": "00_aiannh_areas__bffbbc07.json",
+        "group": "00_aiannh_areas__bffbbc07"
+      },
+      "00_csas": {
+        "path": "00_csas__4dd2c996.json",
+        "group": "00_csas__4dd2c996"
+      },
+      "00_divisions": {
+        "path": "00_divisions__55819ee0.json",
+        "group": "00_divisions__55819ee0"
+      },
+      "00_msas": {
+        "path": "00_msas__d7edb2f3.json",
+        "group": "00_msas__d7edb2f3"
+      },
+      "00_regions": {
+        "path": "00_regions__ec50ae7b.json",
+        "group": "00_regions__ec50ae7b"
+      },
+      "00_urban_areas": {
+        "path": "00_urban_areas__c266af38.json",
+        "group": "00_urban_areas__c266af38"
+      },
+      "00_zctas_zips": {
+        "path": "00_zctas_zips__b98e5d8f.json",
+        "group": "00_zctas_zips__b98e5d8f"
+      },
+      "01_congressional_districts": {
+        "path": "01_congressional_districts__fd12ec0c.json",
+        "group": "01_congressional_districts__fd12ec0c"
+      },
+      "01_counties": {
+        "path": "01_counties__012d68c2.json",
+        "group": "01_counties__012d68c2"
+      },
+      "01_county_subdivisions": {
+        "path": "01_county_subdivisions__530e45e0.json",
+        "group": "01_county_subdivisions__530e45e0"
+      },
+      "01_places": {
+        "path": "01_places__e9645571.json",
+        "group": "01_places__e9645571"
+      },
+      "01_pumas": {
+        "path": "01_pumas__5e38fe09.json",
+        "group": "01_pumas__5e38fe09"
+      },
+      "01_school_dists._elem.": {
+        "path": "01_school_dists._elem.__25b73c07.json",
+        "group": "01_school_dists._elem.__25b73c07"
+      },
+      "01_school_dists._sec.": {
+        "path": "01_school_dists._sec.__3ba47daa.json",
+        "group": "01_school_dists._sec.__3ba47daa"
+      },
+      "01_school_dists._unified": {
+        "path": "01_school_dists._unified__1dbb7f8e.json",
+        "group": "01_school_dists._unified__1dbb7f8e"
+      },
+      "01_state_leg._lower": {
+        "path": "01_state_leg._lower__59a261f8.json",
+        "group": "01_state_leg._lower__59a261f8"
+      },
+      "01_state_leg._upper": {
+        "path": "01_state_leg._upper__30cfba84.json",
+        "group": "01_state_leg._upper__30cfba84"
+      },
+      "02_census_tracts": {
+        "path": "02_census_tracts__ce8f8a9d.json",
+        "group": "02_census_tracts__ce8f8a9d"
+      }
+    },
+    "2015": {
+      "00_aiannh_areas": {
+        "path": "00_aiannh_areas__aeb2ffba.json",
+        "group": "00_aiannh_areas__aeb2ffba"
+      },
+      "00_csas": {
+        "path": "00_csas__4dd2c996.json",
+        "group": "00_csas__4dd2c996"
+      },
+      "00_divisions": {
+        "path": "00_divisions__55819ee0.json",
+        "group": "00_divisions__55819ee0"
+      },
+      "00_msas": {
+        "path": "00_msas__d7edb2f3.json",
+        "group": "00_msas__d7edb2f3"
+      },
+      "00_regions": {
+        "path": "00_regions__ec50ae7b.json",
+        "group": "00_regions__ec50ae7b"
+      },
+      "00_urban_areas": {
+        "path": "00_urban_areas__c266af38.json",
+        "group": "00_urban_areas__c266af38"
+      },
+      "00_zctas_zips": {
+        "path": "00_zctas_zips__b98e5d8f.json",
+        "group": "00_zctas_zips__b98e5d8f"
+      },
+      "01_congressional_districts": {
+        "path": "01_congressional_districts__fd12ec0c.json",
+        "group": "01_congressional_districts__fd12ec0c"
+      },
+      "01_counties": {
+        "path": "01_counties__2ee9e5c6.json",
+        "group": "01_counties__2ee9e5c6"
+      },
+      "01_county_subdivisions": {
+        "path": "01_county_subdivisions__8893022b.json",
+        "group": "01_county_subdivisions__8893022b"
+      },
+      "01_places": {
+        "path": "01_places__5f19bd00.json",
+        "group": "01_places__5f19bd00"
+      },
+      "01_pumas": {
+        "path": "01_pumas__5e38fe09.json",
+        "group": "01_pumas__5e38fe09"
+      },
+      "01_school_dists._elem.": {
+        "path": "01_school_dists._elem.__25b73c07.json",
+        "group": "01_school_dists._elem.__25b73c07"
+      },
+      "01_school_dists._sec.": {
+        "path": "01_school_dists._sec.__3ba47daa.json",
+        "group": "01_school_dists._sec.__3ba47daa"
+      },
+      "01_school_dists._unified": {
+        "path": "01_school_dists._unified__d096922a.json",
+        "group": "01_school_dists._unified__d096922a"
+      },
+      "01_state_leg._lower": {
+        "path": "01_state_leg._lower__59a261f8.json",
+        "group": "01_state_leg._lower__59a261f8"
+      },
+      "01_state_leg._upper": {
+        "path": "01_state_leg._upper__30cfba84.json",
+        "group": "01_state_leg._upper__30cfba84"
+      },
+      "02_census_tracts": {
+        "path": "02_census_tracts__691f5015.json",
+        "group": "02_census_tracts__691f5015"
+      }
+    },
+    "2016": {
+      "00_aiannh_areas": {
+        "path": "00_aiannh_areas__0deaf0ac.json",
+        "group": "00_aiannh_areas__0deaf0ac"
+      },
+      "00_csas": {
+        "path": "00_csas__9a030369.json",
+        "group": "00_csas__9a030369"
+      },
+      "00_divisions": {
+        "path": "00_divisions__55819ee0.json",
+        "group": "00_divisions__55819ee0"
+      },
+      "00_msas": {
+        "path": "00_msas__40806d52.json",
+        "group": "00_msas__40806d52"
+      },
+      "00_regions": {
+        "path": "00_regions__ec50ae7b.json",
+        "group": "00_regions__ec50ae7b"
+      },
+      "00_urban_areas": {
+        "path": "00_urban_areas__c266af38.json",
+        "group": "00_urban_areas__c266af38"
+      },
+      "00_zctas_zips": {
+        "path": "00_zctas_zips__b98e5d8f.json",
+        "group": "00_zctas_zips__b98e5d8f"
+      },
+      "01_congressional_districts": {
+        "path": "01_congressional_districts__34c7dc0a.json",
+        "group": "01_congressional_districts__34c7dc0a"
+      },
+      "01_counties": {
+        "path": "01_counties__2ee9e5c6.json",
+        "group": "01_counties__2ee9e5c6"
+      },
+      "01_county_subdivisions": {
+        "path": "01_county_subdivisions__a982f4d2.json",
+        "group": "01_county_subdivisions__a982f4d2"
+      },
+      "01_places": {
+        "path": "01_places__5ce3513f.json",
+        "group": "01_places__5ce3513f"
+      },
+      "01_pumas": {
+        "path": "01_pumas__5e38fe09.json",
+        "group": "01_pumas__5e38fe09"
+      },
+      "01_school_dists._elem.": {
+        "path": "01_school_dists._elem.__a21146ee.json",
+        "group": "01_school_dists._elem.__a21146ee"
+      },
+      "01_school_dists._sec.": {
+        "path": "01_school_dists._sec.__ba8b2e36.json",
+        "group": "01_school_dists._sec.__ba8b2e36"
+      },
+      "01_school_dists._unified": {
+        "path": "01_school_dists._unified__3390b664.json",
+        "group": "01_school_dists._unified__3390b664"
+      },
+      "01_state_leg._lower": {
+        "path": "01_state_leg._lower__dcaec98d.json",
+        "group": "01_state_leg._lower__dcaec98d"
+      },
+      "01_state_leg._upper": {
+        "path": "01_state_leg._upper__4973f529.json",
+        "group": "01_state_leg._upper__4973f529"
+      },
+      "02_census_tracts": {
+        "path": "02_census_tracts__691f5015.json",
+        "group": "02_census_tracts__691f5015"
+      }
+    },
+    "2017": {
+      "00_aiannh_areas": {
+        "path": "00_aiannh_areas__c2011c14.json",
+        "group": "00_aiannh_areas__c2011c14"
+      },
+      "00_csas": {
+        "path": "00_csas__9a030369.json",
+        "group": "00_csas__9a030369"
+      },
+      "00_divisions": {
+        "path": "00_divisions__55819ee0.json",
+        "group": "00_divisions__55819ee0"
+      },
+      "00_msas": {
+        "path": "00_msas__40806d52.json",
+        "group": "00_msas__40806d52"
+      },
+      "00_regions": {
+        "path": "00_regions__ec50ae7b.json",
+        "group": "00_regions__ec50ae7b"
+      },
+      "00_urban_areas": {
+        "path": "00_urban_areas__c266af38.json",
+        "group": "00_urban_areas__c266af38"
+      },
+      "00_zctas_zips": {
+        "path": "00_zctas_zips__b98e5d8f.json",
+        "group": "00_zctas_zips__b98e5d8f"
+      },
+      "01_congressional_districts": {
+        "path": "01_congressional_districts__34c7dc0a.json",
+        "group": "01_congressional_districts__34c7dc0a"
+      },
+      "01_counties": {
+        "path": "01_counties__2ee9e5c6.json",
+        "group": "01_counties__2ee9e5c6"
+      },
+      "01_county_subdivisions": {
+        "path": "01_county_subdivisions__d78cdfa2.json",
+        "group": "01_county_subdivisions__d78cdfa2"
+      },
+      "01_places": {
+        "path": "01_places__3506e4d4.json",
+        "group": "01_places__3506e4d4"
+      },
+      "01_pumas": {
+        "path": "01_pumas__5e38fe09.json",
+        "group": "01_pumas__5e38fe09"
+      },
+      "01_school_dists._elem.": {
+        "path": "01_school_dists._elem.__a21146ee.json",
+        "group": "01_school_dists._elem.__a21146ee"
+      },
+      "01_school_dists._sec.": {
+        "path": "01_school_dists._sec.__ba8b2e36.json",
+        "group": "01_school_dists._sec.__ba8b2e36"
+      },
+      "01_school_dists._unified": {
+        "path": "01_school_dists._unified__3a8b8721.json",
+        "group": "01_school_dists._unified__3a8b8721"
+      },
+      "01_state_leg._lower": {
+        "path": "01_state_leg._lower__dcaec98d.json",
+        "group": "01_state_leg._lower__dcaec98d"
+      },
+      "01_state_leg._upper": {
+        "path": "01_state_leg._upper__4973f529.json",
+        "group": "01_state_leg._upper__4973f529"
+      },
+      "02_census_tracts": {
+        "path": "02_census_tracts__691f5015.json",
+        "group": "02_census_tracts__691f5015"
+      }
+    },
+    "2018": {
+      "00_aiannh_areas": {
+        "path": "00_aiannh_areas__c8541f8b.json",
+        "group": "00_aiannh_areas__c8541f8b"
+      },
+      "00_csas": {
+        "path": "00_csas__9a030369.json",
+        "group": "00_csas__9a030369"
+      },
+      "00_divisions": {
+        "path": "00_divisions__55819ee0.json",
+        "group": "00_divisions__55819ee0"
+      },
+      "00_msas": {
+        "path": "00_msas__09aa625a.json",
+        "group": "00_msas__09aa625a"
+      },
+      "00_regions": {
+        "path": "00_regions__ec50ae7b.json",
+        "group": "00_regions__ec50ae7b"
+      },
+      "00_urban_areas": {
+        "path": "00_urban_areas__c266af38.json",
+        "group": "00_urban_areas__c266af38"
+      },
+      "00_zctas_zips": {
+        "path": "00_zctas_zips__b98e5d8f.json",
+        "group": "00_zctas_zips__b98e5d8f"
+      },
+      "01_congressional_districts": {
+        "path": "01_congressional_districts__3d7a69a6.json",
+        "group": "01_congressional_districts__3d7a69a6"
+      },
+      "01_counties": {
+        "path": "01_counties__2ee9e5c6.json",
+        "group": "01_counties__2ee9e5c6"
+      },
+      "01_county_subdivisions": {
+        "path": "01_county_subdivisions__d4631aba.json",
+        "group": "01_county_subdivisions__d4631aba"
+      },
+      "01_places": {
+        "path": "01_places__808bef6f.json",
+        "group": "01_places__808bef6f"
+      },
+      "01_pumas": {
+        "path": "01_pumas__5e38fe09.json",
+        "group": "01_pumas__5e38fe09"
+      },
+      "01_school_dists._elem.": {
+        "path": "01_school_dists._elem.__d942e65b.json",
+        "group": "01_school_dists._elem.__d942e65b"
+      },
+      "01_school_dists._sec.": {
+        "path": "01_school_dists._sec.__e96ace7e.json",
+        "group": "01_school_dists._sec.__e96ace7e"
+      },
+      "01_school_dists._unified": {
+        "path": "01_school_dists._unified__9428af8e.json",
+        "group": "01_school_dists._unified__9428af8e"
+      },
+      "01_state_leg._lower": {
+        "path": "01_state_leg._lower__f2e28e55.json",
+        "group": "01_state_leg._lower__f2e28e55"
+      },
+      "01_state_leg._upper": {
+        "path": "01_state_leg._upper__bcd09edf.json",
+        "group": "01_state_leg._upper__bcd09edf"
+      },
+      "02_census_tracts": {
+        "path": "02_census_tracts__691f5015.json",
+        "group": "02_census_tracts__691f5015"
+      }
+    },
+    "2019": {
+      "00_aiannh_areas": {
+        "path": "00_aiannh_areas__392d1f03.json",
+        "group": "00_aiannh_areas__392d1f03"
+      },
+      "00_csas": {
+        "path": "00_csas__ea0c14dc.json",
+        "group": "00_csas__ea0c14dc"
+      },
+      "00_divisions": {
+        "path": "00_divisions__55819ee0.json",
+        "group": "00_divisions__55819ee0"
+      },
+      "00_msas": {
+        "path": "00_msas__bee7d537.json",
+        "group": "00_msas__bee7d537"
+      },
+      "00_regions": {
+        "path": "00_regions__ec50ae7b.json",
+        "group": "00_regions__ec50ae7b"
+      },
+      "00_urban_areas": {
+        "path": "00_urban_areas__c266af38.json",
+        "group": "00_urban_areas__c266af38"
+      },
+      "00_zctas_zips": {
+        "path": "00_zctas_zips__b98e5d8f.json",
+        "group": "00_zctas_zips__b98e5d8f"
+      },
+      "01_congressional_districts": {
+        "path": "01_congressional_districts__3d7a69a6.json",
+        "group": "01_congressional_districts__3d7a69a6"
+      },
+      "01_counties": {
+        "path": "01_counties__2ee9e5c6.json",
+        "group": "01_counties__2ee9e5c6"
+      },
+      "01_county_subdivisions": {
+        "path": "01_county_subdivisions__94c89d68.json",
+        "group": "01_county_subdivisions__94c89d68"
+      },
+      "01_places": {
+        "path": "01_places__46000342.json",
+        "group": "01_places__46000342"
+      },
+      "01_pumas": {
+        "path": "01_pumas__5e38fe09.json",
+        "group": "01_pumas__5e38fe09"
+      },
+      "01_school_dists._elem.": {
+        "path": "01_school_dists._elem.__eccf11a6.json",
+        "group": "01_school_dists._elem.__eccf11a6"
+      },
+      "01_school_dists._sec.": {
+        "path": "01_school_dists._sec.__cbe6af9b.json",
+        "group": "01_school_dists._sec.__cbe6af9b"
+      },
+      "01_school_dists._unified": {
+        "path": "01_school_dists._unified__6ebe5c22.json",
+        "group": "01_school_dists._unified__6ebe5c22"
+      },
+      "01_state_leg._lower": {
+        "path": "01_state_leg._lower__f2e28e55.json",
+        "group": "01_state_leg._lower__f2e28e55"
+      },
+      "01_state_leg._upper": {
+        "path": "01_state_leg._upper__bcd09edf.json",
+        "group": "01_state_leg._upper__bcd09edf"
+      },
+      "02_census_tracts": {
+        "path": "02_census_tracts__691f5015.json",
+        "group": "02_census_tracts__691f5015"
+      }
+    },
+    "2020": {
+      "00_aiannh_areas": {
+        "path": "00_aiannh_areas__9b5dd7dc.json",
+        "group": "00_aiannh_areas__9b5dd7dc"
+      },
+      "00_csas": {
+        "path": "00_csas__ea0c14dc.json",
+        "group": "00_csas__ea0c14dc"
+      },
+      "00_divisions": {
+        "path": "00_divisions__55819ee0.json",
+        "group": "00_divisions__55819ee0"
+      },
+      "00_msas": {
+        "path": "00_msas__22bdf035.json",
+        "group": "00_msas__22bdf035"
+      },
+      "00_regions": {
+        "path": "00_regions__ec50ae7b.json",
+        "group": "00_regions__ec50ae7b"
+      },
+      "00_urban_areas": {
+        "path": "00_urban_areas__c266af38.json",
+        "group": "00_urban_areas__c266af38"
+      },
+      "00_zctas_zips": {
+        "path": "00_zctas_zips__b98e5d8f.json",
+        "group": "00_zctas_zips__b98e5d8f"
+      },
+      "01_congressional_districts": {
+        "path": "01_congressional_districts__3d7a69a6.json",
+        "group": "01_congressional_districts__3d7a69a6"
+      },
+      "01_counties": {
+        "path": "01_counties__8a07cbc0.json",
+        "group": "01_counties__8a07cbc0"
+      },
+      "01_county_subdivisions": {
+        "path": "01_county_subdivisions__028b1c80.json",
+        "group": "01_county_subdivisions__028b1c80"
+      },
+      "01_places": {
+        "path": "01_places__fb37e292.json",
+        "group": "01_places__fb37e292"
+      },
+      "01_pumas": {
+        "path": "01_pumas__5e38fe09.json",
+        "group": "01_pumas__5e38fe09"
+      },
+      "01_school_dists._elem.": {
+        "path": "01_school_dists._elem.__31d540ad.json",
+        "group": "01_school_dists._elem.__31d540ad"
+      },
+      "01_school_dists._sec.": {
+        "path": "01_school_dists._sec.__afbc4a71.json",
+        "group": "01_school_dists._sec.__afbc4a71"
+      },
+      "01_school_dists._unified": {
+        "path": "01_school_dists._unified__90d4924f.json",
+        "group": "01_school_dists._unified__90d4924f"
+      },
+      "01_state_leg._lower": {
+        "path": "01_state_leg._lower__d6173421.json",
+        "group": "01_state_leg._lower__d6173421"
+      },
+      "01_state_leg._upper": {
+        "path": "01_state_leg._upper__52b3be46.json",
+        "group": "01_state_leg._upper__52b3be46"
+      },
+      "02_census_tracts": {
+        "path": "02_census_tracts__c734a6fa.json",
+        "group": "02_census_tracts__c734a6fa"
+      }
+    },
+    "2021": {
+      "00_aiannh_areas": {
+        "path": "00_aiannh_areas__7f1b23a9.json",
+        "group": "00_aiannh_areas__7f1b23a9"
+      },
+      "00_csas": {
+        "path": "00_csas__ea0c14dc.json",
+        "group": "00_csas__ea0c14dc"
+      },
+      "00_divisions": {
+        "path": "00_divisions__55819ee0.json",
+        "group": "00_divisions__55819ee0"
+      },
+      "00_msas": {
+        "path": "00_msas__22bdf035.json",
+        "group": "00_msas__22bdf035"
+      },
+      "00_regions": {
+        "path": "00_regions__ec50ae7b.json",
+        "group": "00_regions__ec50ae7b"
+      },
+      "00_urban_areas": {
+        "path": "00_urban_areas__c266af38.json",
+        "group": "00_urban_areas__c266af38"
+      },
+      "00_zctas_zips": {
+        "path": "00_zctas_zips__3ad87e44.json",
+        "group": "00_zctas_zips__3ad87e44"
+      },
+      "01_congressional_districts": {
+        "path": "01_congressional_districts__3d7a69a6.json",
+        "group": "01_congressional_districts__3d7a69a6"
+      },
+      "01_counties": {
+        "path": "01_counties__8a07cbc0.json",
+        "group": "01_counties__8a07cbc0"
+      },
+      "01_county_subdivisions": {
+        "path": "01_county_subdivisions__b97316f5.json",
+        "group": "01_county_subdivisions__b97316f5"
+      },
+      "01_places": {
+        "path": "01_places__b682e7a2.json",
+        "group": "01_places__b682e7a2"
+      },
+      "01_pumas": {
+        "path": "01_pumas__5e38fe09.json",
+        "group": "01_pumas__5e38fe09"
+      },
+      "01_school_dists._elem.": {
+        "path": "01_school_dists._elem.__bdf446a7.json",
+        "group": "01_school_dists._elem.__bdf446a7"
+      },
+      "01_school_dists._sec.": {
+        "path": "01_school_dists._sec.__396364ad.json",
+        "group": "01_school_dists._sec.__396364ad"
+      },
+      "01_school_dists._unified": {
+        "path": "01_school_dists._unified__56ead9b9.json",
+        "group": "01_school_dists._unified__56ead9b9"
+      },
+      "01_state_leg._lower": {
+        "path": "01_state_leg._lower__d6173421.json",
+        "group": "01_state_leg._lower__d6173421"
+      },
+      "01_state_leg._upper": {
+        "path": "01_state_leg._upper__52b3be46.json",
+        "group": "01_state_leg._upper__52b3be46"
+      },
+      "02_census_tracts": {
+        "path": "02_census_tracts__c734a6fa.json",
+        "group": "02_census_tracts__c734a6fa"
+      }
+    },
+    "2022": {
+      "00_aiannh_areas": {
+        "path": "00_aiannh_areas__c6c0b5bf.json",
+        "group": "00_aiannh_areas__c6c0b5bf"
+      },
+      "00_csas": {
+        "path": "00_csas__ea0c14dc.json",
+        "group": "00_csas__ea0c14dc"
+      },
+      "00_divisions": {
+        "path": "00_divisions__55819ee0.json",
+        "group": "00_divisions__55819ee0"
+      },
+      "00_msas": {
+        "path": "00_msas__22bdf035.json",
+        "group": "00_msas__22bdf035"
+      },
+      "00_regions": {
+        "path": "00_regions__ec50ae7b.json",
+        "group": "00_regions__ec50ae7b"
+      },
+      "00_urban_areas": {
+        "path": "00_urban_areas__a4adc1a3.json",
+        "group": "00_urban_areas__a4adc1a3"
+      },
+      "00_zctas_zips": {
+        "path": "00_zctas_zips__3ad87e44.json",
+        "group": "00_zctas_zips__3ad87e44"
+      },
+      "01_congressional_districts": {
+        "path": "01_congressional_districts__4c29a199.json",
+        "group": "01_congressional_districts__4c29a199"
+      },
+      "01_counties": {
+        "path": "01_counties__73fc2543.json",
+        "group": "01_counties__73fc2543"
+      },
+      "01_county_subdivisions": {
+        "path": "01_county_subdivisions__21ba7b8e.json",
+        "group": "01_county_subdivisions__21ba7b8e"
+      },
+      "01_places": {
+        "path": "01_places__031abfed.json",
+        "group": "01_places__031abfed"
+      },
+      "01_pumas": {
+        "path": "01_pumas__2b2a97c5.json",
+        "group": "01_pumas__2b2a97c5"
+      },
+      "01_school_dists._elem.": {
+        "path": "01_school_dists._elem.__35e91dc6.json",
+        "group": "01_school_dists._elem.__35e91dc6"
+      },
+      "01_school_dists._sec.": {
+        "path": "01_school_dists._sec.__9aee33d4.json",
+        "group": "01_school_dists._sec.__9aee33d4"
+      },
+      "01_school_dists._unified": {
+        "path": "01_school_dists._unified__11c43a04.json",
+        "group": "01_school_dists._unified__11c43a04"
+      },
+      "01_state_leg._lower": {
+        "path": "01_state_leg._lower__37ee4db3.json",
+        "group": "01_state_leg._lower__37ee4db3"
+      },
+      "01_state_leg._upper": {
+        "path": "01_state_leg._upper__6427a4d3.json",
+        "group": "01_state_leg._upper__6427a4d3"
+      },
+      "02_census_tracts": {
+        "path": "02_census_tracts__3b488111.json",
+        "group": "02_census_tracts__3b488111"
+      }
+    },
+    "2023": {
+      "00_aiannh_areas": {
+        "path": "00_aiannh_areas__3d6d0868.json",
+        "group": "00_aiannh_areas__3d6d0868"
+      },
+      "00_csas": {
+        "path": "00_csas__f84366a8.json",
+        "group": "00_csas__f84366a8"
+      },
+      "00_divisions": {
+        "path": "00_divisions__55819ee0.json",
+        "group": "00_divisions__55819ee0"
+      },
+      "00_msas": {
+        "path": "00_msas__6aafad42.json",
+        "group": "00_msas__6aafad42"
+      },
+      "00_regions": {
+        "path": "00_regions__ec50ae7b.json",
+        "group": "00_regions__ec50ae7b"
+      },
+      "00_urban_areas": {
+        "path": "00_urban_areas__a4adc1a3.json",
+        "group": "00_urban_areas__a4adc1a3"
+      },
+      "00_zctas_zips": {
+        "path": "00_zctas_zips__44a69618.json",
+        "group": "00_zctas_zips__44a69618"
+      },
+      "01_congressional_districts": {
+        "path": "01_congressional_districts__4c29a199.json",
+        "group": "01_congressional_districts__4c29a199"
+      },
+      "01_counties": {
+        "path": "01_counties__73fc2543.json",
+        "group": "01_counties__73fc2543"
+      },
+      "01_county_subdivisions": {
+        "path": "01_county_subdivisions__223194a3.json",
+        "group": "01_county_subdivisions__223194a3"
+      },
+      "01_places": {
+        "path": "01_places__7463de29.json",
+        "group": "01_places__7463de29"
+      },
+      "01_pumas": {
+        "path": "01_pumas__2b2a97c5.json",
+        "group": "01_pumas__2b2a97c5"
+      },
+      "01_school_dists._elem.": {
+        "path": "01_school_dists._elem.__f11a275a.json",
+        "group": "01_school_dists._elem.__f11a275a"
+      },
+      "01_school_dists._sec.": {
+        "path": "01_school_dists._sec.__fcd4d454.json",
+        "group": "01_school_dists._sec.__fcd4d454"
+      },
+      "01_school_dists._unified": {
+        "path": "01_school_dists._unified__fa8acf5e.json",
+        "group": "01_school_dists._unified__fa8acf5e"
+      },
+      "01_state_leg._lower": {
+        "path": "01_state_leg._lower__80b15b76.json",
+        "group": "01_state_leg._lower__80b15b76"
+      },
+      "01_state_leg._upper": {
+        "path": "01_state_leg._upper__74295168.json",
+        "group": "01_state_leg._upper__74295168"
+      },
+      "02_census_tracts": {
+        "path": "02_census_tracts__706a97dd.json",
+        "group": "02_census_tracts__706a97dd"
+      }
+    }
+  }
+}
